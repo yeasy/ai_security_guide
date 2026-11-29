@@ -733,7 +733,7 @@
 
 315. Von Arx, S., Chan, L., & Barnes, B. (METR). (2025). *Recent Frontier Models Are Reward Hacking*. [METR](https://metr.org/blog/2025-06-05-recent-reward-hacking/)
 
-316. Anthropic. (2025). *System Card: Claude Opus 4 & Claude Sonnet 4*. [Anthropic](https://www-cdn.anthropic.com/4263b940cabb546aa0e3283f35b686f4f3b2ff47.pdf)
+316. Anthropic. (2025). *System Card: Claude Opus 4 & Claude Sonnet 4*. [Anthropic](https://assets.claude.com/4263b940cabb546aa0e3283f35b686f4f3b2ff47.pdf)
 
 317. Anthropic. (2025). *Claude 3.7 Sonnet System Card*. [Anthropic](https://assets.anthropic.com/m/785e231869ea8b3b/original/claude-3-7-sonnet-system-card.pdf)
 
@@ -783,7 +783,7 @@
 
 336. Board of Governors of the Federal Reserve System. (2026). *SR 26-2: Revised Guidance on Model Risk Management*（替代 SR 11-7；附件脚注 3 排除生成式 AI 与智能体 AI）. [Federal Reserve](https://www.federalreserve.gov/supervisionreg/srletters/SR2602.htm)；[正式附件](https://www.federalreserve.gov/supervisionreg/srletters/SR2602a1.pdf)
 
-337. Anthropic. (2026). *Responsible Scaling Policy, Version 3.4*（Frontier Safety Roadmap、Risk Reports 与 Appendix A 的条件承诺）. [Anthropic PDF](https://www-cdn.anthropic.com/files/4zrzovbb/website/0bacdc8440ea96e62a8766d99ebe1d4eea6d5f3a.pdf)
+337. Anthropic. (2026). *Responsible Scaling Policy, Version 3.4*（Frontier Safety Roadmap、Risk Reports 与 Appendix A 的条件承诺）. [Anthropic PDF](https://assets.claude.com/0bacdc8440ea96e62a8766d99ebe1d4eea6d5f3a.pdf)
 
 ## 动态污点分析与指令—数据分离
 
