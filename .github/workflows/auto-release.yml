@@ -9,7 +9,7 @@ on:
 permissions: {}
 
 jobs:
-  build:
+  build-release:
     permissions:
       contents: read
     runs-on: ubuntu-24.04
@@ -138,7 +138,7 @@ jobs:
       contents: write
       id-token: write
       attestations: write
-    needs: build
+    needs: build-release
     runs-on: ubuntu-24.04
     timeout-minutes: 15
     steps:

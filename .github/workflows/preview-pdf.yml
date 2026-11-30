@@ -1,9 +1,6 @@
 name: Update Preview Publications
 
 on:
-  push:
-    branches:
-      - main
   workflow_dispatch:
 
 permissions: {}
@@ -13,7 +10,7 @@ concurrency:
   cancel-in-progress: true
 
 jobs:
-  build:
+  build-preview:
     permissions:
       contents: read
     runs-on: ubuntu-24.04
@@ -126,7 +123,7 @@ jobs:
   publish:
     permissions:
       contents: write
-    needs: build
+    needs: build-preview
     runs-on: ubuntu-24.04
     timeout-minutes: 15
     env:
@@ -145,7 +142,7 @@ jobs:
       - name: Write release notes
         run: |
           cat > dist/release-notes.md <<EOF
-          Auto-updated preview PDF and HTML reader from \`${GITHUB_SHA::7}\`.
+          Manually generated preview PDF and HTML reader from \`${GITHUB_SHA::7}\`.
 
           - Branch: \`${GITHUB_REF_NAME}\`
           - Commit: https://github.com/${GH_REPO}/commit/${GITHUB_SHA}

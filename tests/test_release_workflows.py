@@ -223,16 +223,16 @@ class ReleaseWorkflowTests(unittest.TestCase):
         auto = self.workflow_text("auto-release.yml")
         preview = self.workflow_text("preview-pdf.yml")
 
-        self.assertRegex(ci, r"(?ms)^  build:\n    permissions:\n      contents: read\b")
-        self.assertRegex(auto, r"(?ms)^  build:\n    permissions:\n      contents: read\b")
+        self.assertRegex(ci, r"(?ms)^  book-ci:\n    permissions:\n      contents: read\b")
+        self.assertRegex(auto, r"(?ms)^  build-release:\n    permissions:\n      contents: read\b")
         self.assertRegex(
             auto,
-            r"(?ms)^  release:.*?permissions:\n      contents: write\n      id-token: write\n      attestations: write\b.*?needs: build",
+            r"(?ms)^  release:.*?permissions:\n      contents: write\n      id-token: write\n      attestations: write\b.*?needs: build-release",
         )
-        self.assertRegex(preview, r"(?ms)^  build:\n    permissions:\n      contents: read\b")
+        self.assertRegex(preview, r"(?ms)^  build-preview:\n    permissions:\n      contents: read\b")
         self.assertRegex(
             preview,
-            r"(?ms)^  publish:.*?permissions:\n      contents: write\b.*?needs: build",
+            r"(?ms)^  publish:.*?permissions:\n      contents: write\b.*?needs: build-preview",
         )
 
     def test_downloads_and_artifacts_have_integrity_gates(self):
@@ -241,8 +241,12 @@ class ReleaseWorkflowTests(unittest.TestCase):
             self.assertIn("checksums.txt", text, name)
             self.assertIn("sha256sum -c -", text, name)
             self.assertIn("PANDOC_SHA256", text, name)
-            self.assertIn("tools/verify_artifacts.py", text, name)
-            self.assertIn("SHA256SUMS", text, name)
+            verification = text
+            if name == "ci.yaml":
+                self.assertIn("bash tools/check_publication_sample.sh", text)
+                verification = (ROOT / "tools/check_publication_sample.sh").read_text()
+            self.assertIn("tools/verify_artifacts.py", verification, name)
+            self.assertIn("SHA256SUMS", verification, name)
             self.assertNotIn("continue-on-error: true", text, name)
         auto = self.workflow_text("auto-release.yml")
         self.assertRegex(
@@ -281,29 +285,38 @@ class ReleaseWorkflowTests(unittest.TestCase):
             text = self.workflow_text(name)
             self.assertIn("npm ci --prefix tools/mermaid --ignore-scripts", text, name)
             self.assertIn("tools/mermaid/node_modules/.bin", text, name)
+            if name == "ci.yaml":
+                self.assertNotIn("actions/upload-artifact", text)
+                text = (ROOT / "tools/check_publication_sample.sh").read_text()
+                self.assertIn('sample="$repo_root/tests/fixtures/publication"', text)
+                self.assertIn('--source-root "$sample"', text)
+            else:
+                self.assertIn("--source-root .", text, name)
+                self.assertRegex(text, r"""ai-security-guide[^\n"']*\.html""")
             self.assertIn("tools/render_mermaid.py", text, name)
             self.assertIn("tools/build_html_reader.py", text, name)
             self.assertIn("--pdf", text, name)
             self.assertIn("--html", text, name)
-            self.assertIn("--source-root .", text, name)
-            self.assertRegex(text, r"ai-security-guide[^\n\"']*\.html")
 
     def test_publication_build_jobs_have_bounded_timeouts(self):
-        for name in ("ci.yaml", "preview-pdf.yml", "auto-release.yml"):
+        for name, job in (
+            ("ci.yaml", "book-ci"),
+            ("preview-pdf.yml", "build-preview"),
+            ("auto-release.yml", "build-release"),
+        ):
             text = self.workflow_text(name)
             build = re.search(
-                r"(?ms)^  build:\n(?P<body>.*?)(?=^  [A-Za-z0-9_-]+:\n|\Z)",
+                rf"(?ms)^  {job}:\n(?P<body>.*?)(?=^  [A-Za-z0-9_-]+:\n|\Z)",
                 text,
             )
             self.assertIsNotNone(build, name)
             self.assertIn("timeout-minutes: 30", build.group("body"), name)
 
     def test_published_bundles_and_formal_attestation_cover_all_artifacts(self):
-        ci = self.workflow_text("ci.yaml")
         preview = self.workflow_text("preview-pdf.yml")
         auto = self.workflow_text("auto-release.yml")
 
-        self.assertIn("dist/ai-security-guide.html", ci)
+        self.assertRegex(preview, r"(?m)^on:\n  workflow_dispatch:\n\n")
         self.assertIn("dist/ai-security-guide.html", preview)
         self.assertRegex(auto, r"dist/ai-security-guide-\*\.html")
         self.assertRegex(auto, r"(?s)subject-path:.*?\.pdf.*?\.html.*?SHA256SUMS")
