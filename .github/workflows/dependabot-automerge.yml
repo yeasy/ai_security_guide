@@ -1,35 +1,43 @@
-name: Dependabot auto-merge
+name: Dependency auto-merge
 
 on:
-  pull_request_target:
-    types:
-      - opened
-      - synchronize
-      - reopened
+  schedule:
+    - cron: '47 11 * * *'
+  workflow_run:
+    workflows: ["CI","Identity Guard"]
+    types: [completed]
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: Report eligibility without merging
+        type: boolean
+        default: true
 
 permissions: {}
 
+concurrency:
+  group: dependency-automerge
+  cancel-in-progress: false
+
 jobs:
-  dependabot:
-    if: github.actor == 'dependabot[bot]'
-    permissions:
-      contents: write
-      pull-requests: write
-      checks: read
+  merge:
+    if: >-
+      github.repository_owner == 'yeasy' &&
+      (github.event_name == 'workflow_dispatch' || github.event_name == 'schedule' ||
+       (github.event.workflow_run.event == 'pull_request' &&
+        github.event.workflow_run.conclusion == 'success'))
     runs-on: ubuntu-latest
     timeout-minutes: 10
+    permissions:
+      actions: read
+      checks: read
+      contents: write
+      pull-requests: write
     steps:
-      - name: Read Dependabot metadata
-        id: metadata
-        uses: dependabot/fetch-metadata@25dd0e34f4fe68f24cc83900b1fe3fe149efef98 # v3.1.0
-        with:
-          github-token: ${{ secrets.GITHUB_TOKEN }}
-
-      - name: Enable auto-merge after required checks
-        if: >
-          steps.metadata.outputs.package-ecosystem == 'github_actions' &&
-          contains(fromJSON('["version-update:semver-patch","version-update:semver-minor"]'), steps.metadata.outputs.update-type)
+      - uses: yeasy/AgentGo/.github/actions/dependency-automerge@f6cdc4e2f401403b574ee628872e7437fe876965
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          PR_URL: ${{ github.event.pull_request.html_url }}
-        run: gh pr merge --auto --merge "$PR_URL"
+        with:
+          required-checks: '["check-commit-identity","book-ci"]'
+          post-merge-workflows: '[]'
+          dry-run: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run && 'true' || 'false' }}
