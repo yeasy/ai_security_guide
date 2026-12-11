@@ -2,7 +2,7 @@
 
 理解大语言模型与智能体的安全风险，设计并验证权限、隔离和执行控制。
 
-**[在 GitBook 阅读第一章 · 大语言模型安全导论](https://yeasy.gitbook.io/ai_security_guide/di-yi-bu-fen-ji-chu-pian/01_intro)**
+**[在线阅读](https://baohua.ai/books/ai_security_guide/)** · [GitBook 阅读](https://yeasy.gitbook.io/ai_security_guide/di-yi-bu-fen-ji-chu-pian/01_intro)
 
 [全书目录（GitHub）](https://github.com/yeasy/ai_security_guide/blob/main/SUMMARY.md?plain=0) · [正式 PDF（发布页）](https://github.com/yeasy/ai_security_guide/releases/latest)
 
