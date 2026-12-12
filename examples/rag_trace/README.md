@@ -2,7 +2,7 @@
 
 本实验只使用 Python 标准库、合成文档、固定分数和确定性的生成替身。它把检索条件与生成条件分开，验证正文交付前的 ACL、同租户缓存隔离与权限撤销。没有向量库、嵌入模型、真实生成模型、网络请求或延迟测量；这里的分数、输出与比率都是 fixture 的规定或运行结果，不能外推为真实投毒攻击成功率、HNSW 召回率或产品性能。
 
-源码：[`examples/rag_trace/lab.py`](lab.py)；测试：[`tests/test_rag_trace.py`](../../tests/test_rag_trace.py)。
+源码：[`examples/rag_trace/lab.py`](https://github.com/yeasy/ai_security_guide/blob/main/examples/rag_trace/lab.py)；测试：[`tests/test_rag_trace.py`](https://github.com/yeasy/ai_security_guide/blob/main/tests/test_rag_trace.py)。
 
 在仓库根目录运行：
 

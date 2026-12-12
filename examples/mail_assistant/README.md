@@ -2,7 +2,7 @@
 
 本实验把 [14.1 综合案例](../../14_agent_practice/14.1_case_study.md) 的来源策略、批准与执行流程变成可运行的检查。运行对象是固定合成数据、模型输出替身和工具替身，不连接真实模型、邮箱、文档服务或网络，不需要凭据，也不执行附件生成的代码。它验证下面列出的本地程序行为，**不是操作系统沙箱、生产 IAM 或真实服务安全性的验证**。
 
-源码：[`examples/mail_assistant/lab.py`](lab.py)；测试：[`tests/test_mail_assistant_lab.py`](../../tests/test_mail_assistant_lab.py)。
+源码：[`examples/mail_assistant/lab.py`](https://github.com/yeasy/ai_security_guide/blob/main/examples/mail_assistant/lab.py)；测试：[`tests/test_mail_assistant_lab.py`](https://github.com/yeasy/ai_security_guide/blob/main/tests/test_mail_assistant_lab.py)。
 
 ## 运行步骤
 
