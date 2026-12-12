@@ -4,7 +4,7 @@
 
 **[在线阅读](https://baohua.ai/books/ai_security_guide/)** · [GitBook 阅读](https://yeasy.gitbook.io/ai_security_guide/di-yi-bu-fen-ji-chu-pian/01_intro)
 
-[全书目录（GitHub）](https://github.com/yeasy/ai_security_guide/blob/main/SUMMARY.md?plain=0) · [正式 PDF（发布页）](https://github.com/yeasy/ai_security_guide/releases/latest)
+[全书目录（GitHub）](https://github.com/yeasy/ai_security_guide/blob/main/SUMMARY.md?plain=0) · [正式 PDF（发布页）](https://github.com/yeasy/ai_security_guide/releases/latest) · [预览版下载](https://github.com/yeasy/ai_security_guide/releases/tag/preview-pdf)
 
 <img src="_images/cover.jpg" width="210" alt="大模型安全权威指南封面">
 
