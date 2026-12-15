@@ -73,6 +73,7 @@ jobs:
           mkdir -p dist
           title=$(python3 -c 'import json; print(json.load(open("book.json"))["title"])')
           mdpress build --format pdf --output dist/ai-security-guide.pdf
+          mdpress build en --format pdf --output dist/ai-security-guide-en.pdf
           python3 tools/render_mermaid.py \
             --book-dir . \
             --svg-out "$RUNNER_TEMP/mermaid-svg" \
@@ -92,6 +93,17 @@ jobs:
             --html dist/ai-security-guide.html \
             --source-root . \
             --checksums dist/SHA256SUMS
+          test -s dist/ai-security-guide-en.pdf
+          en_title=$(sed -n 's/^# //p' en/README.md | sed -n '1p')
+          pdf_title=$(pdfinfo dist/ai-security-guide-en.pdf | sed -n 's/^Title:[[:space:]]*//p')
+          if [ -z "$en_title" ] || [ "$pdf_title" != "$en_title" ]; then
+            echo "::error::English PDF title does not match en/README.md"
+            exit 1
+          fi
+          pdftotext -f 2 -l 20 dist/ai-security-guide-en.pdf "$RUNNER_TEMP/english.txt"
+          grep -Fq 'Chapter 1' "$RUNNER_TEMP/english.txt"
+          cp dist/ai-security-guide.pdf dist/ai_security_guide.pdf
+          (cd dist && sha256sum ai-security-guide-en.pdf ai_security_guide.pdf >> SHA256SUMS)
           (cd dist && sha256sum -c SHA256SUMS)
 
       - name: Upload verified preview bundle
@@ -205,6 +217,8 @@ jobs:
         run: |
           gh release upload preview-pdf \
             dist/ai-security-guide.pdf \
+            dist/ai-security-guide-en.pdf \
+            dist/ai_security_guide.pdf \
             dist/ai-security-guide.html \
             dist/SHA256SUMS \
             --clobber

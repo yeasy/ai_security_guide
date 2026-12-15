@@ -76,6 +76,8 @@ UPLOAD_RELEASE_COMMAND = [
     "upload",
     "preview-pdf",
     "dist/ai-security-guide.pdf",
+    "dist/ai-security-guide-en.pdf",
+    "dist/ai_security_guide.pdf",
     "dist/ai-security-guide.html",
     "dist/SHA256SUMS",
     "--clobber",
@@ -127,7 +129,7 @@ create_release = [
     "--latest=false", "--verify-tag",
 ]
 upload_release = [
-    "release", "upload", "preview-pdf", "dist/ai-security-guide.pdf",
+    "release", "upload", "preview-pdf", "dist/ai-security-guide.pdf", "dist/ai-security-guide-en.pdf", "dist/ai_security_guide.pdf",
     "dist/ai-security-guide.html", "dist/SHA256SUMS", "--clobber",
 ]
 
