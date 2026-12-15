@@ -4,7 +4,7 @@ How to assess risks in large language models and agents, design access controls,
 
 **[Read online](https://baohua.ai/books/ai_security_guide/en/)** · [Chinese edition](https://baohua.ai/books/ai_security_guide/) · [GitBook (Chinese)](https://yeasy.gitbook.io/ai_security_guide/di-yi-bu-fen-ji-chu-pian/01_intro)
 
-[Contents on GitHub](https://github.com/yeasy/ai_security_guide/blob/main/en/SUMMARY.md?plain=0) · [PDF releases (Chinese)](https://github.com/yeasy/ai_security_guide/releases/latest) · [Preview PDF (Chinese)](https://github.com/yeasy/ai_security_guide/releases/tag/preview-pdf)
+[Contents on GitHub](https://github.com/yeasy/ai_security_guide/blob/main/en/SUMMARY.md?plain=0) · [Download PDF](https://github.com/yeasy/ai_security_guide/releases/download/preview-pdf/ai-security-guide-en.pdf)
 
 <img src="cover.png" width="210" alt="AI Security Guide cover">
 
