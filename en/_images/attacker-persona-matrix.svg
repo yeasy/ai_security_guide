@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="660" viewBox="0 0 960 660" role="img" aria-labelledby="ap-title ap-desc">
+  <title id="ap-title">Attacker profiles</title>
+  <desc id="ap-desc">Resources and skills increase from left to right. Potential impact increases from bottom to top. Positions are illustrative. A researcher’s role alone does not imply malicious intent.</desc>
+  <defs>
+    <style>
+      .ap-bg { fill: #fbfaf5; }
+      .ap-axis { stroke: #28323c; stroke-width: 3; }
+      .ap-grid { stroke: #b7c2cd; stroke-width: 1.5; stroke-dasharray: 6 6; }
+      .ap-label { font: 600 20px Arial, sans-serif; fill: #1f2a33; }
+      .ap-small { font: 500 16px Arial, sans-serif; fill: #435466; }
+      .ap-quad { font: 700 18px Arial, sans-serif; fill: #20303c; }
+      .ap-node { stroke: #ffffff; stroke-width: 3; }
+      .ap-node-text { font: 700 12px Arial, sans-serif; fill: #ffffff; text-anchor: middle; }
+      .ap-title { font: 700 30px Arial, sans-serif; fill: #18232c; }
+    </style>
+  </defs>
+  <rect class="ap-bg" width="960" height="660" rx="24"/>
+  <text class="ap-title" x="52" y="56">Attacker profiles</text>
+  <text class="ap-small" x="52" y="88">Assess potential impact separately from resources and skills. Investigate motives independently.</text>
+  <rect x="150" y="145" width="350" height="185" fill="#fff2d8"/>
+  <rect x="500" y="145" width="340" height="185" fill="#fde8e5"/>
+  <rect x="150" y="330" width="350" height="185" fill="#eaf4ea"/>
+  <rect x="500" y="330" width="340" height="185" fill="#eef4fb"/>
+  <line class="ap-grid" x1="500" y1="145" x2="500" y2="515"/>
+  <line class="ap-grid" x1="150" y1="330" x2="840" y2="330"/>
+  <line class="ap-axis" x1="150" y1="515" x2="875" y2="515"/>
+  <line class="ap-axis" x1="150" y1="530" x2="150" y2="120"/>
+  <polygon fill="#28323c" points="875,515 859,507 859,523"/>
+  <polygon fill="#28323c" points="150,120 142,136 158,136"/>
+  <text class="ap-label" x="70" y="330" text-anchor="middle" transform="rotate(-90 70 330)">Potential impact</text>
+  <text class="ap-small" x="110" y="164">High</text>
+  <text class="ap-small" x="110" y="509">Low</text>
+  <text class="ap-label" x="500" y="561" text-anchor="middle">Resources and skills</text>
+  <text class="ap-small" x="160" y="553">Low</text>
+  <text class="ap-small" x="832" y="553">High</text>
+  <text class="ap-quad" x="176" y="179">Few resources · High impact</text>
+  <text class="ap-quad" x="526" y="179">Ample resources · High impact</text>
+  <text class="ap-quad" x="176" y="365">Few resources · Low impact</text>
+  <text class="ap-quad" x="526" y="365">Ample resources · Low impact</text>
+  <circle class="ap-node" cx="265" cy="448" r="39" fill="#4f83cc"/>
+  <text class="ap-node-text" x="265" y="444"><tspan x="265">Curious</tspan><tspan x="265" dy="20">explorer</tspan></text>
+  <circle class="ap-node" cx="390" cy="422" r="40" fill="#a85f18"/>
+  <text class="ap-node-text" x="390" y="418"><tspan x="390">Malicious</tspan><tspan x="390" dy="20">user</tspan></text>
+  <circle class="ap-node" cx="540" cy="226" r="38" fill="#b24a4a"/>
+  <text class="ap-node-text" x="540" y="222"><tspan x="540">Market</tspan><tspan x="540" dy="20">rival</tspan></text>
+  <circle class="ap-node" cx="602" cy="288" r="42" fill="#24735c"/>
+  <text class="ap-node-text" x="602" y="284"><tspan x="602">Security</tspan><tspan x="602" dy="20">researcher</tspan></text>
+  <circle class="ap-node" cx="692" cy="238" r="44" fill="#a93838"/>
+  <text class="ap-node-text" x="692" y="234"><tspan x="692">Cybercrime</tspan><tspan x="692" dy="20">group</tspan></text>
+  <circle class="ap-node" cx="792" cy="224" r="45" fill="#71398a"/>
+  <text class="ap-node-text" x="792" y="220"><tspan x="792">State</tspan><tspan x="792" dy="20">actor</tspan></text>
+  <rect x="120" y="593" width="755" height="45" rx="14" fill="#ffffff"/>
+  <text class="ap-small" x="140" y="610">Positions are illustrative. Targets, access, and deployment conditions determine actual impact.</text>
+  <text class="ap-small" x="140" y="629">Judge researchers by their conduct and authorization. Their role alone does not imply intent.</text>
+</svg>

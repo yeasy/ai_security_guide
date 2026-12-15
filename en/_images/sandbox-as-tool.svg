@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 740 260" style="width:100%;max-width:740px;height:auto;display:block" role="img" aria-labelledby="sb-title sb-desc">
+  <title id="sb-title">Sandboxed code execution with an external credential proxy</title>
+  <desc id="sb-desc">The executor sends code to an isolated runner with no credentials or login session. The external proxy checks requests, substitutes a real token, and forwards the request to a service that makes its own authorization decision. The runner returns a string to the executor. Other tools run outside the sandbox.</desc>
+  <defs>
+    <style>
+      .sb-bg { fill: #f9fbfd; }
+      .sb-grp { fill: #fff5e8; stroke: #ddb57a; stroke-width: 1.5; stroke-dasharray: 7 5; }
+      .sb-grp-title { font: 700 14px Arial, sans-serif; fill: #1f2a33; }
+      .sb-box { fill: #ffffff; stroke-width: 2.2; }
+      .sb-z-enforce { stroke: #4f9a6c; }
+      .sb-z-data { stroke: #9aa9b8; }
+      .sb-z-isolated { stroke: #d8a354; }
+      .sb-f-untrusted { fill: #fff3e0; }
+      .sb-t { font: 700 14px Arial, sans-serif; fill: #16212b; text-anchor: middle; }
+      .sb-b { font: 500 11.5px Arial, sans-serif; fill: #465769; text-anchor: middle; }
+      .sb-line { stroke: #5f7184; stroke-width: 2; fill: none; marker-end: url(#sb-arrow); }
+      .sb-e { font: 500 11.5px Arial, sans-serif; fill: #34495e; text-anchor: middle; }
+      .sb-note { font: 500 11.5px Arial, sans-serif; fill: #6b7a89; }
+    </style>
+    <marker id="sb-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#5f7184" />
+    </marker>
+  </defs>
+
+  <rect class="sb-bg" x="0" y="0" width="740" height="260" rx="12" />
+
+  <rect class="sb-grp" x="165" y="30" width="260" height="190" rx="10" />
+  <text class="sb-grp-title" x="180" y="52">Sandbox boundary</text>
+
+  <rect class="sb-box sb-z-enforce" x="15" y="88" width="120" height="70" rx="8" />
+  <text class="sb-t" x="75" y="112">Tool executor</text>
+  <text class="sb-b" x="75" y="130" style="font-size:10.5px">execute(name, input)</text>
+  <text class="sb-b" x="75" y="147">After approval</text>
+
+  <rect class="sb-box sb-z-enforce sb-f-untrusted" x="185" y="80" width="220" height="86" rx="8" />
+  <text class="sb-t" x="295" y="104">Code runner</text>
+  <text class="sb-b" x="295" y="123">Bash, Python, skill scripts</text>
+  <text class="sb-b" x="295" y="140">Files, processes, system calls, quotas</text>
+  <text class="sb-b" x="295" y="157">Ephemeral. No credentials or sessions.</text>
+  <text class="sb-note" x="180" y="200">Other tools run outside the sandbox (§13.4).</text>
+
+  <rect class="sb-box sb-z-enforce" x="455" y="80" width="130" height="86" rx="8" />
+  <text class="sb-t" x="520" y="104">Egress proxy</text>
+  <text class="sb-b" x="520" y="123">Allowlisted hosts</text>
+  <text class="sb-b" x="520" y="140">Inspect requests</text>
+  <text class="sb-b" x="520" y="157">Replace token stubs</text>
+
+  <rect class="sb-box sb-z-data" x="615" y="80" width="110" height="86" rx="8" />
+  <text class="sb-t" x="670" y="104">Service</text>
+  <text class="sb-b" x="670" y="123">Code hosts, APIs,</text>
+  <text class="sb-b" x="670" y="140">databases</text>
+  <text class="sb-b" x="670" y="157">Authorize locally</text>
+
+  <path class="sb-line" d="M 135 110 L 184 110" />
+  <text class="sb-e" x="160" y="102">Code</text>
+  <path class="sb-line" d="M 185 140 L 136 140" />
+  <text class="sb-e" x="160" y="156">String</text>
+  <path class="sb-line" d="M 405 110 L 454 110" />
+  <text class="sb-e" x="430" y="102">Egress</text>
+  <path class="sb-line" d="M 455 140 L 406 140" />
+  <text class="sb-e" x="430" y="156">Reply</text>
+  <path class="sb-line" d="M 585 123 L 614 123" />
+  <text class="sb-e" x="600" y="115">Token</text>
+
+  <text class="sb-note" x="455" y="184">Proxy, policies, and secrets stay outside.</text>
+  <text class="sb-note" x="15" y="245">The sandbox restricts process access. An external proxy controls network access and credentials (§§13.3.3–13.3.4).</text>
+</svg>
