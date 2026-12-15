@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 740 540" style="width:100%;max-width:740px;height:auto;display:block" role="img" aria-labelledby="as-title as-desc">
+  <title id="as-title">Attack surfaces in an agent system</title>
+  <desc id="as-desc">Five attack surfaces surround the agent runtime. Inputs include files, websites, messages, and media. Context includes prompts, memory, history, search results, and caches. Tools include functions, MCP servers, and third-party APIs. Execution can affect systems and data. Governance covers approval, audit, and recovery. The notes list priorities and controls.</desc>
+  <defs>
+    <style>
+      .as-bg { fill: #f9fbfd; }
+      .as-card { stroke-width: 2; }
+      .as-a { fill: #eef5ff; stroke: #7ba3d9; }
+      .as-b { fill: #f5f0ff; stroke: #9273c9; }
+      .as-c { fill: #eef8f1; stroke: #70a887; }
+      .as-d { fill: #fff5e8; stroke: #d8a354; }
+      .as-e { fill: #fff0ed; stroke: #d67868; }
+      .as-core { fill: #1d3557; }
+      .as-h { font: 700 15px Arial, sans-serif; fill: #1f2a33; text-anchor: middle; }
+      .as-i { font: 500 12.5px Arial, sans-serif; fill: #34495e; text-anchor: middle; }
+      .as-r { font: 500 12.5px Arial, sans-serif; fill: #b0473a; text-anchor: middle; }
+      .as-ct { font: 700 17px Arial, sans-serif; fill: #ffffff; text-anchor: middle; }
+      .as-cb { font: 500 12.5px Arial, sans-serif; fill: #dbe7f3; text-anchor: middle; }
+      .as-note { font: 500 12.5px Arial, sans-serif; fill: #34495e; }
+      .as-line { stroke: #8797a8; stroke-width: 2; fill: none; marker-end: url(#as-arrow); }
+    </style>
+    <marker id="as-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#8797a8" />
+    </marker>
+  </defs>
+
+  <rect class="as-bg" x="0" y="0" width="740" height="540" rx="12" />
+
+  <rect class="as-card as-a" x="190" y="20" width="360" height="96" rx="10" />
+  <text class="as-h" x="370" y="46">Inputs</text>
+  <text class="as-i" x="370" y="70">User input, files, websites, email, voice, images</text>
+  <text class="as-r" x="370" y="94">Injection, adversarial inputs, context overload</text>
+
+  <rect class="as-card as-b" x="15" y="150" width="240" height="150" rx="10" />
+  <text class="as-h" x="135" y="176">Context</text>
+  <text class="as-i" x="135" y="200">System prompt, history, memory</text>
+  <text class="as-i" x="135" y="220">Search results and cache</text>
+  <text class="as-r" x="135" y="252">Memory poisoning, prompt leaks</text>
+  <text class="as-r" x="135" y="272">Session leaks, poisoned results</text>
+
+  <rect class="as-card as-c" x="485" y="150" width="240" height="150" rx="10" />
+  <text class="as-h" x="605" y="176">Tools</text>
+  <text class="as-i" x="605" y="200">Functions, MCP servers, plugins</text>
+  <text class="as-i" x="605" y="220">Third-party APIs</text>
+  <text class="as-r" x="605" y="252">Invalid arguments, excess access</text>
+  <text class="as-r" x="605" y="272">Injected results, compromised tools</text>
+
+  <rect class="as-core" x="285" y="165" width="170" height="120" rx="14" />
+  <text class="as-ct" x="370" y="205">Agent runtime</text>
+  <text class="as-cb" x="370" y="232">Planning, memory, and</text>
+  <text class="as-cb" x="370" y="254">tool use amplify risk</text>
+
+  <rect class="as-card as-e" x="15" y="330" width="345" height="100" rx="10" />
+  <text class="as-h" x="187" y="356">Governance</text>
+  <text class="as-i" x="187" y="380">Reviews, audit, alerts, rollback, policies, release gates</text>
+  <text class="as-r" x="187" y="406">Missing logs, skipped reviews or tests, failed recovery</text>
+
+  <rect class="as-card as-d" x="380" y="330" width="345" height="100" rx="10" />
+  <text class="as-h" x="552" y="356">Execution</text>
+  <text class="as-i" x="552" y="380">Shell, databases, email, payments, networks, file systems</text>
+  <text class="as-r" x="552" y="406">Data loss, leaks, exhaustion of resources, lateral movement</text>
+
+  <path class="as-line" d="M 370 116 L 370 164" />
+  <path class="as-line" d="M 285 225 L 256 225" />
+  <path class="as-line" d="M 455 225 L 484 225" />
+  <path class="as-line" d="M 330 285 L 330 329" />
+  <path class="as-line" d="M 410 285 L 410 329" />
+
+  <text class="as-note" x="15" y="470">Protect tools and execution first, then context and inputs.</text>
+  <text class="as-note" x="15" y="496">Controls include source labels, least privilege, approvals, audit trails, isolated replay, and regression tests.</text>
+  <text class="as-note" x="15" y="522" style="fill:#b0473a">Red indicates key risks</text>
+</svg>

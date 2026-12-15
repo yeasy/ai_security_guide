@@ -1,0 +1,154 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 740 600" style="width:100%;max-width:740px;height:auto;display:block" role="img" aria-labelledby="ca-title ca-desc">
+  <title id="ca-title">Anatomy of an agent call</title>
+  <desc id="ca-desc">The host manages session state, memory, context assembly, the harness loop, policy enforcement, tool execution, and the MCP client. The user, model, and tool implementations sit outside the runtime. Numbers trace the request through the model, policy check, tool call, result, and final response. Orange marks external content, including tool results and material loaded on demand or supplied by users.</desc>
+  <defs>
+    <style>
+      .ca-bg { fill: #f9fbfd; }
+      .ca-grp { fill: #eef5ff; stroke: #9db8dc; stroke-width: 1.5; stroke-dasharray: 7 5; }
+      .ca-grp-title { font: 700 14px Arial, sans-serif; fill: #1f2a33; }
+      .ca-box { fill: #ffffff; stroke-width: 2.2; }
+      .ca-z-isolated { stroke: #d8a354; }
+      .ca-z-decision { stroke: #7ba3d9; }
+      .ca-z-enforce { stroke: #4f9a6c; }
+      .ca-z-data { stroke: #9aa9b8; }
+      .ca-z-model { stroke: #8e6cc9; }
+      .ca-f-untrusted { fill: #fff3e0; }
+      .ca-t { font: 700 14px Arial, sans-serif; fill: #16212b; text-anchor: middle; }
+      .ca-b { font: 500 11.5px Arial, sans-serif; fill: #465769; text-anchor: middle; }
+      .ca-step { fill: #5f7184; }
+      .ca-step-t { font: 700 11px Arial, sans-serif; fill: #ffffff; text-anchor: middle; }
+      .ca-line { stroke: #5f7184; stroke-width: 2; fill: none; marker-end: url(#ca-arrow); }
+      .ca-line2 { stroke: #5f7184; stroke-width: 2; fill: none; marker-end: url(#ca-arrow); marker-start: url(#ca-arrow); }
+      .ca-dash { stroke: #5f7184; stroke-width: 2; fill: none; stroke-dasharray: 6 4; marker-end: url(#ca-arrow); }
+      .ca-line-o { stroke: #d8862e; stroke-width: 2.4; fill: none; marker-end: url(#ca-arrow-o); }
+      .ca-e { font: 500 11.5px Arial, sans-serif; fill: #34495e; }
+      .ca-eo { font: 700 11.5px Arial, sans-serif; fill: #c2701a; }
+      .ca-legend { font: 500 12px Arial, sans-serif; fill: #34495e; }
+      .ca-note { font: 500 11.5px Arial, sans-serif; fill: #6b7a89; }
+      .ca-sw { fill: #ffffff; stroke-width: 2.5; }
+    </style>
+    <marker id="ca-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#5f7184" />
+    </marker>
+    <marker id="ca-arrow-o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#d8862e" />
+    </marker>
+  </defs>
+
+  <rect class="ca-bg" x="0" y="0" width="740" height="600" rx="12" />
+
+  <rect class="ca-grp" x="135" y="28" width="410" height="488" rx="10" />
+  <text class="ca-grp-title" x="150" y="48">Agent runtime / host</text>
+
+  <rect class="ca-box ca-z-data" x="150" y="62" width="125" height="52" rx="8" />
+  <text class="ca-t" x="212" y="84">Memory</text>
+  <text class="ca-b" x="212" y="102">Notes and preferences</text>
+
+  <rect class="ca-box ca-z-isolated ca-f-untrusted" x="350" y="58" width="170" height="60" rx="8" />
+  <text class="ca-t" x="435" y="78">Search, skills, tools</text>
+  <text class="ca-b" x="435" y="94">External content on demand</text>
+  <text class="ca-b" x="435" y="109">Tool metadata from tools/list</text>
+
+  <rect class="ca-box ca-z-data" x="150" y="140" width="125" height="52" rx="8" />
+  <text class="ca-t" x="212" y="162">Session state</text>
+  <text class="ca-b" x="212" y="180">History and status</text>
+
+  <rect class="ca-box ca-z-enforce" x="325" y="140" width="195" height="52" rx="8" />
+  <text class="ca-t" x="422" y="162">Context assembly</text>
+  <text class="ca-b" x="422" y="180">System prompt, tools, history</text>
+
+  <rect class="ca-box ca-z-decision" x="15" y="240" width="95" height="55" rx="8" />
+  <text class="ca-t" x="62" y="264">User</text>
+  <text class="ca-b" x="62" y="282">or application</text>
+
+  <rect class="ca-box ca-z-enforce" x="325" y="240" width="195" height="55" rx="8" />
+  <text class="ca-t" x="422" y="263">Harness loop</text>
+  <text class="ca-b" x="422" y="282">Calls the model and routes requests</text>
+
+  <rect class="ca-box ca-z-model" x="625" y="240" width="100" height="55" rx="8" />
+  <text class="ca-t" x="675" y="263">LLM</text>
+  <text class="ca-b" x="675" y="282">Local or remote</text>
+
+  <rect class="ca-box ca-z-enforce" x="150" y="350" width="125" height="55" rx="8" />
+  <text class="ca-t" x="212" y="373">Policy (PDP)</text>
+  <text class="ca-b" x="212" y="392">Allow, deny, refer</text>
+
+  <rect class="ca-box ca-z-enforce" x="325" y="350" width="195" height="55" rx="8" />
+  <text class="ca-t" x="422" y="373">Tool executor (PEP)</text>
+  <text class="ca-b" x="422" y="392">Validate, route, adapt</text>
+
+  <rect class="ca-box ca-z-data" x="615" y="350" width="110" height="55" rx="8" />
+  <text class="ca-t" x="670" y="373">Local tools</text>
+  <text class="ca-b" x="670" y="392">SDKs and APIs</text>
+
+  <rect class="ca-box ca-z-enforce" x="400" y="440" width="120" height="55" rx="8" />
+  <text class="ca-t" x="460" y="463">MCP client</text>
+  <text class="ca-b" x="460" y="482">Protocol adapter</text>
+
+  <rect class="ca-box ca-z-data" x="615" y="440" width="110" height="55" rx="8" />
+  <text class="ca-t" x="670" y="463">MCP server</text>
+  <text class="ca-b" x="670" y="482">Local or remote</text>
+
+  <path class="ca-line" d="M 275 86 L 335 86 L 335 139" />
+  <text class="ca-e" x="300" y="80" text-anchor="middle">Read</text>
+  <path class="ca-dash" d="M 212 139 L 212 115" />
+  <text class="ca-e" x="220" y="131">Save summary</text>
+  <path class="ca-line-o" d="M 435 118 L 435 139" />
+  <text class="ca-eo" x="443" y="133">Load as needed</text>
+  <path class="ca-line" d="M 275 166 L 324 166" />
+  <text class="ca-e" x="300" y="158" text-anchor="middle">History</text>
+  <path class="ca-dash" d="M 340 239 L 340 215 L 300 215 L 300 182 L 276 182" />
+  <text class="ca-e" x="296" y="210" text-anchor="end">Save state</text>
+
+  <path class="ca-line" d="M 110 262 L 324 262" />
+  <rect class="ca-step" x="200" y="246" width="16" height="16" rx="3" /><text class="ca-step-t" x="208" y="258">1</text>
+  <text class="ca-e" x="222" y="258">Request</text>
+  <text class="ca-eo" x="222" y="273" style="font-size:10.5px">Third-party text</text>
+  <path class="ca-line" d="M 325 282 L 111 282" />
+  <rect class="ca-step" x="188" y="288" width="16" height="16" rx="3" /><text class="ca-step-t" x="196" y="300">8</text>
+  <text class="ca-e" x="210" y="300">Final reply</text>
+
+  <path class="ca-line2" d="M 422 193 L 422 239" />
+  <rect class="ca-step" x="432" y="208" width="16" height="16" rx="3" /><text class="ca-step-t" x="440" y="220">2</text>
+  <text class="ca-e" x="454" y="220">Assemble input</text>
+
+  <path class="ca-line" d="M 520 255 L 624 255" />
+  <rect class="ca-step" x="526" y="229" width="16" height="16" rx="3" /><text class="ca-step-t" x="534" y="241">3</text>
+  <text class="ca-e" x="546" y="241" style="font-size:10.5px">Input + tools</text>
+  <path class="ca-line" d="M 625 280 L 521 280" />
+  <rect class="ca-step" x="526" y="286" width="16" height="16" rx="3" /><text class="ca-step-t" x="534" y="298">4</text>
+  <text class="ca-e" x="546" y="298" style="font-size:10.5px">Text or tool call</text>
+
+  <path class="ca-line" d="M 380 295 L 380 349" />
+  <rect class="ca-step" x="296" y="314" width="16" height="16" rx="3" /><text class="ca-step-t" x="304" y="326">5</text>
+  <text class="ca-e" x="318" y="326">Action</text>
+  <text class="ca-e" x="296" y="342">Tool + args</text>
+  <path class="ca-line-o" d="M 462 350 L 462 296" />
+  <rect class="ca-step" x="472" y="304" width="16" height="16" rx="3" /><text class="ca-step-t" x="480" y="316">7</text>
+  <text class="ca-eo" x="494" y="316">Result</text>
+  <text class="ca-eo" x="467" y="332">Tool output</text>
+  <text class="ca-e" x="467" y="345">Repeat ②</text>
+
+  <path class="ca-line2" d="M 278 377 L 322 377" />
+  <text class="ca-e" x="300" y="369" text-anchor="middle">5a</text>
+  <text class="ca-e" x="300" y="394" text-anchor="middle">Decision</text>
+
+  <path class="ca-line2" d="M 523 377 L 612 377" />
+  <text class="ca-e" x="567" y="369" text-anchor="middle">6A Local call</text>
+
+  <path class="ca-line2" d="M 462 408 L 462 437" />
+  <text class="ca-e" x="470" y="427">6B MCP</text>
+  <path class="ca-line2" d="M 523 467 L 612 467" />
+  <text class="ca-e" x="567" y="459" text-anchor="middle">tools/list</text>
+  <text class="ca-e" x="567" y="483" text-anchor="middle">tools/call</text>
+
+  <rect class="ca-sw ca-z-enforce" x="20" y="540" width="26" height="14" rx="3" />
+  <text class="ca-legend" x="52" y="552">Code (deterministic)</text>
+  <rect class="ca-sw ca-z-model" x="190" y="540" width="26" height="14" rx="3" />
+  <text class="ca-legend" x="222" y="552">Model requests</text>
+  <rect class="ca-sw ca-z-data" x="360" y="540" width="26" height="14" rx="3" />
+  <text class="ca-legend" x="392" y="552">Data and tools</text>
+  <rect class="ca-sw ca-z-isolated ca-f-untrusted" x="510" y="540" width="26" height="14" rx="3" />
+  <text class="ca-legend" x="542" y="552">External input</text>
+  <text class="ca-note" x="20" y="580">Components can share a process or run as services. See Figure 14-2 for controls and §14.2.2 for the 12 steps.</text>
+</svg>

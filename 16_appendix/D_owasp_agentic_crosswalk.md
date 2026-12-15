@@ -28,7 +28,7 @@ OWASP Gen AI Security Project 的 [Agentic AI – Threats and Mitigations](https
 
 ## OWASP Top 10 For Agentic Applications 2026（ASI01–ASI10）
 
-OWASP 智能体安全倡议（Agentic Security Initiative）于 2025 年 12 月发布 *OWASP Top 10 For Agentic Applications 2026*（[附录 C-94](C_references.md)），以 `ASI01`–`ASI10` 列出智能体应用的十大风险。它与 [3.1](../03_frameworks/3.1_owasp_top10.md) 的 LLM Top 10（2026）并行，互不替代。按 LLM Top 10 2026 版的界定，模型作为应用组件时，风险归 LLM 清单；模型成为能调用工具、跨会话保留记忆、在下游引发后果的行动者时，风险归 ASI 清单。下表编号与英文名取自官方 PDF，登记于 [`data/framework_crosswalk.json`](../data/framework_crosswalk.json)，由脚本统一校验。
+OWASP 智能体安全倡议（Agentic Security Initiative）于 2025 年 12 月发布 *OWASP Top 10 For Agentic Applications 2026*（[附录 C-94](C_references.md)），以 `ASI01`–`ASI10` 列出智能体应用的十大风险。它与 [3.1](../03_frameworks/3.1_owasp_top10.md) 的 LLM Top 10（2026）并行，互不替代。按 LLM Top 10 2026 版的界定，模型作为应用组件时，风险归 LLM 清单；模型成为能调用工具、跨会话保留记忆、在下游引发后果的行动者时，风险归 ASI 清单。下表编号与英文名取自官方 PDF，登记于 [框架对照表](https://github.com/yeasy/ai_security_guide/blob/main/data/framework_crosswalk.json)，由脚本统一校验。
 
 | 官方标识符与英文名 | 中文表述 | 本书覆盖位置 |
 |--------------------|----------|--------------|

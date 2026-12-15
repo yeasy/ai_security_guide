@@ -76,6 +76,8 @@ UPLOAD_RELEASE_COMMAND = [
     "upload",
     "preview-pdf",
     "dist/ai-security-guide.pdf",
+    "dist/ai-security-guide-en.pdf",
+    "dist/ai_security_guide.pdf",
     "dist/ai-security-guide.html",
     "dist/SHA256SUMS",
     "--clobber",
@@ -127,7 +129,7 @@ create_release = [
     "--latest=false", "--verify-tag",
 ]
 upload_release = [
-    "release", "upload", "preview-pdf", "dist/ai-security-guide.pdf",
+    "release", "upload", "preview-pdf", "dist/ai-security-guide.pdf", "dist/ai-security-guide-en.pdf", "dist/ai_security_guide.pdf",
     "dist/ai-security-guide.html", "dist/SHA256SUMS", "--clobber",
 ]
 
@@ -210,7 +212,13 @@ class ReleaseWorkflowTests(unittest.TestCase):
                 match = re.search(r"\buses:\s*([^\s#]+)(?:\s+#\s*(\S+))?", line)
                 if match:
                     action, version = match.groups()
-                    if not FULL_ACTION_SHA.fullmatch(action) or not version or not version.startswith("v"):
+                    shared_automerge = (
+                        name == "dependabot-automerge.yml"
+                        and action.startswith("yeasy/AgentGo/.github/actions/dependency-automerge@")
+                    )
+                    if not FULL_ACTION_SHA.fullmatch(action) or (
+                        not shared_automerge and (not version or not version.startswith("v"))
+                    ):
                         failures.append(f"{name}:{number}: {line.strip()}")
                 if "uses: actions/checkout@" in line:
                     step = "\n".join(lines[number - 1 : number + 7])
@@ -238,7 +246,8 @@ class ReleaseWorkflowTests(unittest.TestCase):
     def test_downloads_and_artifacts_have_integrity_gates(self):
         for name in ("ci.yaml", "preview-pdf.yml", "auto-release.yml"):
             text = self.workflow_text(name)
-            self.assertIn("checksums.txt", text, name)
+            install_channel = '"$MDPRESS_CHANNEL"' if name == "ci.yaml" else "locked"
+            self.assertIn(f"bash tools/install-mdpress-ci.sh {install_channel}", text, name)
             self.assertIn("sha256sum -c -", text, name)
             self.assertIn("PANDOC_SHA256", text, name)
             verification = text
@@ -486,7 +495,14 @@ class ReleaseWorkflowTests(unittest.TestCase):
         text = config.read_text(encoding="utf-8")
         self.assertIn("github-actions", text)
         workflow = self.workflow_text("dependabot-automerge.yml")
-        self.assertRegex(workflow, r"dependabot/fetch-metadata@[0-9a-f]{40} # v\d")
+        self.assertRegex(
+            workflow, r"yeasy/AgentGo/\.github/actions/dependency-automerge@[0-9a-f]{40}"
+        )
+        self.assertIn("check-commit-identity", workflow)
+        self.assertIn("book-ci", workflow)
+        self.assertIn("inputs.dry_run", workflow)
+        self.assertIn("default: true", workflow)
+        self.assertIn("github.event.workflow_run.conclusion == 'success'", workflow)
 
 
 if __name__ == "__main__":

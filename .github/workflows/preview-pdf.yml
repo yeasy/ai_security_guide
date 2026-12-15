@@ -31,27 +31,8 @@ jobs:
           sudo apt-get update
           sudo apt-get install -y fonts-noto-cjk fonts-noto-cjk-extra poppler-utils
 
-      - name: Resolve latest mdPress release
-        run: |
-          url="$(curl -fsSL --retry 3 -o /dev/null -w '%{url_effective}' https://github.com/yeasy/mdPress/releases/latest)"
-          version="${url##*/v}"
-          test -n "$version" || { echo "could not resolve latest mdPress release"; exit 1; }
-          echo "MDPRESS_VERSION=$version" >> "$GITHUB_ENV"
-          echo "resolved mdPress $version"
-      - name: Install mdPress (checksum-verified)
-        run: |
-          archive="$RUNNER_TEMP/mdpress_${MDPRESS_VERSION}_linux_amd64.tar.gz"
-          curl -fsSL --retry 3 \
-            "https://github.com/yeasy/mdPress/releases/download/v${MDPRESS_VERSION}/mdpress_${MDPRESS_VERSION}_linux_amd64.tar.gz" \
-            -o "$archive"
-          expected="$(curl -fsSL --retry 3 "https://github.com/yeasy/mdPress/releases/download/v${MDPRESS_VERSION}/checksums.txt" \
-            | awk -v f="mdpress_${MDPRESS_VERSION}_linux_amd64.tar.gz" '$2==f {print $1}')"
-          test -n "$expected" || { echo "no published checksum for mdpress_${MDPRESS_VERSION}_linux_amd64.tar.gz"; exit 1; }
-          echo "${expected}  $archive" | sha256sum -c -
-          tar xzf "$archive" -C "$RUNNER_TEMP" mdpress
-          mkdir -p "$RUNNER_TEMP/bin"
-          install -m 0755 "$RUNNER_TEMP/mdpress" "$RUNNER_TEMP/bin/mdpress"
-          echo "$RUNNER_TEMP/bin" >> "$GITHUB_PATH"
+      - name: Install locked mdPress
+        run: bash tools/install-mdpress-ci.sh locked
 
       - name: Install verified Pandoc 3.5
         env:
@@ -92,6 +73,7 @@ jobs:
           mkdir -p dist
           title=$(python3 -c 'import json; print(json.load(open("book.json"))["title"])')
           mdpress build --format pdf --output dist/ai-security-guide.pdf
+          mdpress build en --format pdf --output dist/ai-security-guide-en.pdf
           python3 tools/render_mermaid.py \
             --book-dir . \
             --svg-out "$RUNNER_TEMP/mermaid-svg" \
@@ -111,6 +93,17 @@ jobs:
             --html dist/ai-security-guide.html \
             --source-root . \
             --checksums dist/SHA256SUMS
+          test -s dist/ai-security-guide-en.pdf
+          en_title=$(sed -n 's/^# //p' en/README.md | sed -n '1p')
+          pdf_title=$(pdfinfo dist/ai-security-guide-en.pdf | sed -n 's/^Title:[[:space:]]*//p')
+          if [ -z "$en_title" ] || [ "$pdf_title" != "$en_title" ]; then
+            echo "::error::English PDF title does not match en/README.md"
+            exit 1
+          fi
+          pdftotext -f 2 -l 20 dist/ai-security-guide-en.pdf "$RUNNER_TEMP/english.txt"
+          grep -Fq 'Chapter 1' "$RUNNER_TEMP/english.txt"
+          cp dist/ai-security-guide.pdf dist/ai_security_guide.pdf
+          (cd dist && sha256sum ai-security-guide-en.pdf ai_security_guide.pdf >> SHA256SUMS)
           (cd dist && sha256sum -c SHA256SUMS)
 
       - name: Upload verified preview bundle
@@ -224,6 +217,8 @@ jobs:
         run: |
           gh release upload preview-pdf \
             dist/ai-security-guide.pdf \
+            dist/ai-security-guide-en.pdf \
+            dist/ai_security_guide.pdf \
             dist/ai-security-guide.html \
             dist/SHA256SUMS \
             --clobber
