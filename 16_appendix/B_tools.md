@@ -43,6 +43,8 @@
 | IBM Granite Guardian 3.3 | 8B 守卫模型，危害与越狱之外还判定 RAG 幻觉（上下文相关性、有据性、答案相关性）与函数调用幻觉，可选输出推理过程 | 活跃维护，Apache 2.0 | [ibm-granite/granite-guardian-3.3-8b](https://huggingface.co/ibm-granite/granite-guardian-3.3-8b) |
 | Google ShieldGemma / ShieldGemma 2 | 2B、9B、27B 文本分类器，判定色情、危险内容、仇恨、骚扰四类；ShieldGemma 2 为 4B 图像分类器 | 活跃维护，Gemma 使用条款 | [google/shieldgemma-2b](https://huggingface.co/google/shieldgemma-2b)、[google/shieldgemma-2-4b-it](https://huggingface.co/google/shieldgemma-2-4b-it) |
 | AI2 WildGuard | 7B，一体判定输入有害性、输出有害性与输出是否拒答 | 研究模型，Apache 2.0 | [allenai/wildguard](https://huggingface.co/allenai/wildguard) |
+| Qwen3Guard | 0.6B、4B、8B，安全、有争议、不安全三级判定；Stream 版在生成过程中逐 token 判定，支持 119 种语言和方言 | 活跃维护，Apache 2.0 | [Qwen/Qwen3Guard](https://github.com/QwenLM/Qwen3Guard) |
+| OpenAI gpt-oss-safeguard | 120b 与 20b 推理模型，推理时读入开发者编写的策略，输出结论与推理过程 | 研究预览，Apache 2.0 | [openai/gpt-oss-safeguard-20b](https://huggingface.co/openai/gpt-oss-safeguard-20b) |
 | Azure AI Content Safety | 微软云端内容安全服务，含 Prompt Shields（区分用户提示攻击与文档攻击） | 活跃维护 | [Microsoft](https://azure.microsoft.com/en-us/products/ai-services/ai-content-safety) |
 | AWS Bedrock Guardrails | AWS 云端护栏服务，含内容过滤、PII 与 prompt attack detection；提示攻击过滤不评估工具结果 | 活跃维护 | [AWS](https://aws.amazon.com/bedrock/guardrails/) |
 | Google Cloud Model Armor | Google Cloud 运行时防护服务，筛查提示、响应与 agent 交互；按单轮检查，不解码编码内容 | 活跃维护 | [Google Cloud](https://cloud.google.com/security/products/model-armor) |

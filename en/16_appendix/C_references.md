@@ -821,6 +821,28 @@ Readers should consult Chinese-language academic databases such as the China Nat
 
 351. Wallace, E., Xiao, K., Leike, R., Weng, L., Heidecke, J., & Beutel, A. (2024). *The Instruction Hierarchy: Training LLMs to Prioritize Privileged Instructions*. [arXiv:2404.13208](https://arxiv.org/abs/2404.13208)
 
+## Supplementary References: Red Teaming Methods, Guard Models, and Policy Engines
+
+352. OWASP GenAI Security Project. (2025). *GenAI Red Teaming Guide*. [OWASP](https://genai.owasp.org/resource/genai-red-teaming-guide/)
+
+353. OWASP GenAI Security Project. (2026). *GenAI Red Teaming Manual Version 1.0*. [OWASP](https://genai.owasp.org/resource/genai-red-teaming-manual-version-1-0/)
+
+354. Cloud Security Alliance. (2025). *Agentic AI Red Teaming Guide*. [CSA](https://cloudsecurityalliance.org/artifacts/agentic-ai-red-teaming-guide)
+
+355. Bullwinkel, B., Minnich, A., Chawla, S., et al. (2025). *Lessons From Red Teaming 100 Generative AI Products*. [arXiv:2501.07238](https://arxiv.org/abs/2501.07238)
+
+356. Google. *AI Vulnerability Reward Program Rules*. [Google Bug Hunters](https://bughunters.google.com/about/rules/google-friends/ai-vulnerability-reward-program-rules)
+
+357. Promptfoo. *How to red team LLM Agents*. [Promptfoo Docs](https://www.promptfoo.dev/docs/red-team/agents/)
+
+358. OpenAI. (2025). *Introducing gpt-oss-safeguard*. [OpenAI](https://openai.com/index/introducing-gpt-oss-safeguard/)
+
+359. Zhao, H., Yuan, C., Huang, F., et al. (2025). *Qwen3Guard Technical Report*. [arXiv:2510.14276](https://arxiv.org/abs/2510.14276)
+
+360. Open Policy Agent. *Bundles: Signing*. [OPA Docs](https://www.openpolicyagent.org/docs/management-bundles#signing)
+
+361. Open Policy Agent. *Decision Logs: Masking Sensitive Data*. [OPA Docs](https://www.openpolicyagent.org/docs/management-decision-logs#masking-sensitive-data)
+
 ---
 
 *References change over time. Future editions will continue to update this list.*
