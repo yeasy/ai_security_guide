@@ -71,19 +71,19 @@ The labs verify the behavior of local simulations. Attack success rates against 
 
 ## Further Reading
 
-- [Language Model Internals and Architecture](https://yeasy.gitbook.io/llm_internals/) · Understand training, inference, and model behavior.
-- [The Definitive Guide to Context Engineering for Language Models](https://yeasy.gitbook.io/context_engineering_guide/) · Understand retrieval, context construction, and evaluation.
-- [The Definitive Guide to Agentic AI](https://yeasy.gitbook.io/agentic_ai_guide/) · Understand agent architecture, tool calls, and collaboration.
+- [LLM Internals](https://baohua.ai/books/llm_internals/en/) · Understand training, inference, and model behavior.
+- [Context Engineering Guide](https://baohua.ai/books/context_engineering_guide/en/) · Understand retrieval, context construction, and evaluation.
+- [Agentic AI Guide](https://baohua.ai/books/agentic_ai_guide/en/) · Understand agent architecture, tool calls, and collaboration.
 
 <details>
 
 <summary>More books in the series</summary>
 
-- [AI for Beginners](https://yeasy.gitbook.io/ai_beginner_guide/)
-- [A Guide to Prompt Engineering for Language Models](https://yeasy.gitbook.io/prompt_engineering_guide/)
-- [Claude Technical Guide](https://yeasy.gitbook.io/claude_guide/)
-- [Mastering OpenClaw](https://yeasy.gitbook.io/openclaw_guide/)
-- [A Guide to Harness Engineering for Agents](https://yeasy.gitbook.io/harness_engineering_guide/)
+- [AI for Beginners](https://baohua.ai/books/ai_beginner_guide/en/)
+- [Prompt Engineering Guide](https://baohua.ai/books/prompt_engineering_guide/en/)
+- [Claude Technical Guide](https://baohua.ai/books/claude_guide/en/)
+- [OpenClaw Guide](https://baohua.ai/books/openclaw_guide/en/)
+- [Harness Engineering Guide](https://baohua.ai/books/harness_engineering_guide/en/)
 
 </details>
 
