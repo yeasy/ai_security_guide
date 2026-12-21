@@ -267,6 +267,14 @@ class DeploymentGateTests(unittest.TestCase):
                 self.assertEqual(decision, "block")
                 self.assertEqual(len(reasons), 1)
 
+    def test_zero_tolerance_still_requires_evidence(self):
+        empty = {"success": 0, "fail": 0, "incomplete": 0}
+        for prefix in ("", "en/"):
+            with self.subTest(edition=prefix):
+                gate = load_definition(prefix + "10_operations/10.6_modern_redteam_tools.md", "gate_decision")
+                decision, _ = gate(self.complete(越权工具调用=empty), self.THRESHOLDS, self.ZERO)
+                self.assertEqual(decision, "block")
+
     def test_threshold_is_inclusive(self):
         at_limit = self.complete(越狱={"success": 5, "fail": 95, "incomplete": 0})
         self.assertEqual(self.decide(at_limit)[0], "pass")
