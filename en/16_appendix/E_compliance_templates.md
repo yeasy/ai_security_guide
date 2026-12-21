@@ -100,7 +100,8 @@ System Information
 **United States**
 □ Is the system deployed in the United States?
     □ Yes → Check applicable state laws.
-    □ Current California laws on AI transparency/deepfakes (do not treat SB 1047 as an effective requirement)
+    □ California SB 53 (frontier models), SB 243 (companion chatbots), and the AI Transparency Act (provenance of generated content) (do not treat SB 1047 as an effective requirement)
+    □ Texas HB 149
     □ Colorado SB 26-189 (signed in May 2026, repeals and rewrites SB 24-205; core ADMT disclosure/transparency obligations apply from 2027-01-01; verify scope and enforcement rules)
     □ Other states: ___________
 
@@ -114,6 +115,8 @@ System Information
 □ Does the system serve users in China or process data from China?
   □ Yes → Determine which requirements apply based on the type of service, whether it offers generative AI services to the public, and whether it triggers filing or security assessment requirements:
     □ Interim Measures for the Management of Generative Artificial Intelligence Services
+    □ Interim Measures for the Administration of Anthropomorphic AI Interaction Services (when providing sustained emotional interaction)
+    □ Cybersecurity Law
     □ Data Security Law
     □ Personal Information Protection Law
     □ Related filing, security assessment, and other requirements (depending on how the service is provided)

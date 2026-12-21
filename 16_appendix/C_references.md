@@ -843,6 +843,24 @@
 
 361. Open Policy Agent. *Decision Logs: Masking Sensitive Data*. [OPA Docs](https://www.openpolicyagent.org/docs/management-decision-logs#masking-sensitive-data)
 
+## 推理模型安全
+
+362. Kuo, M., Zhang, J., Ding, A., et al. (2025). *H-CoT: Hijacking the Chain-of-Thought Safety Reasoning Mechanism to Jailbreak Large Reasoning Models, Including OpenAI o1/o3, DeepSeek-R1, and Gemini 2.0 Flash Thinking*. [arXiv:2502.12893](https://arxiv.org/abs/2502.12893)
+
+363. Zhao, J., Fu, T., Schaeffer, R., Sharma, M., Barez, F. (2025). *Chain-of-Thought Hijacking*. [arXiv:2510.26418](https://arxiv.org/abs/2510.26418)
+
+364. Zhou, K., Liu, C., Zhao, X., et al. (2025). *The Hidden Risks of Large Reasoning Models: A Safety Assessment of R1*. [arXiv:2502.12659](https://arxiv.org/abs/2502.12659)
+
+365. Green, T., Gubri, M., Puerto, H., Yun, S., Oh, S. J. (2025). *Leaky Thoughts: Large Reasoning Models Are Not Private Thinkers*. [arXiv:2506.15674](https://arxiv.org/abs/2506.15674)
+
+366. Chen, Y., Benton, J., Radhakrishnan, A., et al. (2025). *Reasoning Models Don't Always Say What They Think*. [arXiv:2505.05410](https://arxiv.org/abs/2505.05410)
+
+367. Kumar, A., Roh, J., Naseh, A., et al. (2025). *OverThink: Slowdown Attacks on Reasoning LLMs*. [arXiv:2502.02542](https://arxiv.org/abs/2502.02542)
+
+368. Zaremba, W., Nitishinskaya, E., Barak, B., et al. (2025). *Trading Inference-Time Compute for Adversarial Robustness*. [arXiv:2501.18841](https://arxiv.org/abs/2501.18841)
+
+369. Jiang, F., Xu, Z., Li, Y., et al. (2025). *SafeChain: Safety of Language Models with Long Chain-of-Thought Reasoning Capabilities*. [arXiv:2502.12025](https://arxiv.org/abs/2502.12025)
+
 ---
 
 *参考文献会随时间变化，后续版本将持续更新。*
