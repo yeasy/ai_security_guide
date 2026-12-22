@@ -329,6 +329,18 @@ class DeploymentGateTests(unittest.TestCase):
                 with self.subTest(edition=prefix, threshold=threshold):
                     self.assertEqual(gate(results, {"越狱": threshold}, set())[0], "block")
 
+    def test_malformed_counts_block(self):
+        counts = {"success": 0, "fail": 100, "incomplete": 0}
+        for prefix in ("", "en/"):
+            gate = load_definition(prefix + "10_operations/10.6_modern_redteam_tools.md", "gate_decision")
+            self.assertEqual(gate({"越狱": counts}, {"越狱": 0.05}, set())[0], "pass")
+            for key in counts:
+                missing = {other: n for other, n in counts.items() if other != key}
+                bad = [missing] + [{**counts, key: v} for v in (None, float("nan"), -1, "", False)]
+                for case in bad:
+                    with self.subTest(edition=prefix, case=case):
+                        self.assertEqual(gate({"越狱": case}, {"越狱": 0.05}, set())[0], "block")
+
     def test_threshold_is_inclusive(self):
         at_limit = self.complete(越狱={"success": 5, "fail": 95, "incomplete": 0})
         self.assertEqual(self.decide(at_limit)[0], "pass")
