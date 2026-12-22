@@ -6,11 +6,10 @@ Choose a security framework according to the evidence you need. Risk lists help 
 
 After reading this chapter, you should be able to:
 
-1. Map a specific attack to risk entries in the OWASP LLM Top 10, verify the entry names and list version, and identify attack conditions that the list alone cannot establish.
-2. Decide whether a risk belongs in the LLM Top 10 or the Agentic Top 10. Distinguish between related entries. Prompt injection concerns the input boundary, improper output handling concerns downstream use, and excessive agency concerns which actions the system should permit.
-3. Map governance activities for a generative AI risk to the four NIST AI RMF functions (GOVERN, MAP, MEASURE, and MANAGE). Use AI 600-1 to check for additional requirements.
-4. Compare LLM security priorities in finance, health care, government, and education, and distinguish the roles of ISO/IEC 23894 and 42001.
-5. Use MITRE ATLAS technique IDs to translate OWASP risks into red team test cases and detection rules, and explain how to use OWASP, NIST, and ATLAS together.
+1. Map a specific attack to an entry in the OWASP LLM Top 10 or the agentic list, record the list version, and explain the boundaries between related entries. Prompt injection concerns the input boundary, improper output handling concerns downstream use, and excessive agency concerns whether an action should execute.
+2. Assign governance activities for a generative AI risk using the four NIST AI RMF functions, and use AI 600-1 to check for additional requirements.
+3. Determine whether an industry requirement applies to your system, and distinguish the roles of ISO/IEC 23894 and 42001.
+4. Use MITRE ATLAS technique IDs to turn an OWASP risk into red team test cases and detection rules.
 
 ## Reading Guide
 

@@ -1,8 +1,11 @@
 ## Chapter Summary
 
-LLMs generate text probabilistically, rely on context, and may memorize training data. These properties connect the risks of incorrect output, malicious input, and exposure of sensitive information. For each application, identify the assets at risk, where inputs originate, and what harm could result.
+**The risk of an LLM application comes from an unreliable model combined with the permissions the application grants it.** For each application, translate the model’s characteristics into specific assets, input sources, and possible consequences.
 
-Defense in depth and least privilege remain essential. Model-based detection can reduce the frequency of successful attacks. Controls outside the model should enforce limits on data access and actions.
+- Probabilistic generation, context dependence, hallucinations, and black-box behavior mean that testing cannot cover everything a model might do.
+- Past incidents show that overly broad tokens, constraints stated only in a prompt, and unverified extensions turn model errors into data leaks or destructive actions.
+- Defense in depth and least privilege still apply. Model-based detection only reduces how often attacks succeed. Controls outside the model should enforce limits on data access and actions.
+- Threat modeling starts with four questions about assets, trust boundaries, model capabilities, and the highest-risk scenario. The OWASP categories then help find gaps.
 
 ### Review and Exercises
 

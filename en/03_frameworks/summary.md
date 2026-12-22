@@ -1,17 +1,11 @@
 ## Chapter Summary
 
-Each framework addresses a different aspect of the same risk. A risk record identifies what needs protection. Governance assigns responsibility. Adversarial tests assess whether controls work.
+**No single framework covers all security work. Risk lists, governance frameworks, industry requirements, and adversarial matrices produce different kinds of evidence. Use them together, and record entry names and versions.**
 
-Preserve entry names and version numbers when mapping frameworks. For industry and regulatory requirements, also verify which entities and systems they cover. No single framework serves as a universal compliance checklist.
-
-### Roles of the Frameworks
-
-| Scenario | Recommended framework | Primary application |
-|------|----------|----------|
-| Risk identification | OWASP LLM Top 10 (2026) | Systematically review all ten risks |
-| Risk management | NIST AI RMF | Establish a process covering Govern, Map, Measure, and Manage |
-| Industry compliance | Industry standards | Meet specific regulatory requirements |
-| Adversarial exercises / red teaming | MITRE ATLAS | Map risks to attack TTPs that teams can simulate and detect |
+- Use the OWASP LLM Top 10 (2026) to inventory application-level risks. Once a model calls tools autonomously and retains memory across sessions, consult the agentic list as well.
+- The NIST AI RMF assigns responsibility through four functions: Govern, Map, Measure, and Manage. AI 600-1 adds 12 categories of generative AI risk and suggested actions. Both are voluntary, and organizations select the parts that fit their needs.
+- For industry requirements, first check what they cover. SR 26-2, for example, explicitly excludes generative AI and agentic AI. ISO/IEC 23894 provides risk management guidance, while ISO/IEC 42001 specifies an auditable management system.
+- MITRE ATLAS maps risks to attack techniques, which red teams use to design test cases and blue teams use to set detection points. Its case studies include both real incidents and research exercises.
 
 ### Review and Exercises
 

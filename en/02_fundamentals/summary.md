@@ -1,8 +1,11 @@
 ## Chapter Summary
 
-Causal masks, attention, and role markers cannot replace authorization checks. Training requires controls over data provenance, privacy, and model artifacts. Inference requires limits on context, downstream use of outputs, and resource consumption.
+**A model’s own mechanisms influence how it responds. They cannot decide what it is allowed to do.** Causal masks, attention, and role markers cannot replace authorization checks.
 
-Alignment changes which responses the model favors. It may still accept unsafe requests or reject legitimate ones. For reasoning models, check what reasoning content users can see, how the system enforces budgets, and how it handles failures. For open-weight deployments, also determine who can modify templates, weights, and safety wrappers and under what conditions.
+- Training requires controls over data sources, privacy, and model artifacts. Fine-tuning can weaken existing alignment, so evaluate the model again before release.
+- During inference, check arguments and permissions before a tool runs, send high-risk actions to human review, and then limit outputs and resource use.
+- Alignment lowers the probability of harmful output. It can still be bypassed, and it can also reject legitimate requests.
+- For reasoning models, also check whether reasoning content leaks, whether budgets have a hard limit, and whether incomplete responses are rejected. Anyone who holds the open weights can delete a filter shipped with the model.
 
 ### Review and Exercises
 

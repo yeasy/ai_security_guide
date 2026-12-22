@@ -1,15 +1,15 @@
 # Chapter 1 Introduction to Large Language Model Security
 
-A large language model (LLM) generates output from the parameters it learned during training and the context it receives at runtime. Customer support, coding, and question-answering systems that use LLMs must protect data, restrict actions, and handle incorrect outputs. This chapter draws on model behavior and documented incidents to show how to identify assets, trust boundaries, and threats.
+A large language model (LLM) generates text probabilistically. It can make mistakes on its own, and content in its input can steer it. Once an LLM is part of a customer support, coding, or question-answering system, the consequences depend on what data it can read and what actions it can take. This chapter therefore starts with assets, trust boundaries, and permissions, and then examines how attackers exploit the model.
 
 ## Learning Objectives
 
 After reading this chapter, you should be able to:
 
-1. Explain four core technical characteristics of LLMs (probabilistic generation, context dependence, fixed knowledge and hallucinations, and black-box behavior) and identify the security risks associated with each.
-2. Use real incidents and vulnerability disclosures to explain the financial, reputational, legal, and social consequences of LLM security incidents and the trade-offs between security and usability.
-3. Distinguish traditional security principles that still apply to LLMs (defense in depth, least privilege, and others) from challenges specific to LLMs (ambiguous input boundaries, confusion between instructions and data, probabilistic output, and others).
-4. Analyze a specific threat along three dimensions—attack stage, security objective, and attack vector—map it to an OWASP risk category, and identify the attack conditions that still need verification.
+1. Explain the security risks that follow from each of four technical characteristics of LLMs.
+2. Distinguish incidents, vulnerability disclosures, and research demonstrations, and state how strong a conclusion each supports.
+3. Judge whether a traditional security control still works in an LLM system and, if it does not, explain why.
+4. Analyze a specific threat by attack stage, security objective, and attack vector, map it to an OWASP risk category, and identify the attack conditions that still need verification.
 5. Answer four threat modeling questions about an LLM application. What are its core assets? Where are its trust boundaries? What can the model do? Which scenarios pose the greatest risk?
 
 ## Reading Path

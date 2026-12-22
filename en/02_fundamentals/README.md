@@ -1,16 +1,16 @@
 # Chapter 2 Fundamentals of Large Language Model Security
 
-Causal masks, role markers, and safety alignment influence model behavior. Authorization requires separate controls. Understanding what each mechanism does helps identify where training data, inference inputs, and outputs need independent protection.
+Causal masks, role markers, and safety alignment all influence how a model behaves, but none of them is an authorization boundary. They determine what the model can see and how it tends to respond. Controls outside the model must decide who can read data and call tools. This chapter examines what each mechanism does and what it cannot guarantee, and uses that to show where training data, inference inputs, and outputs need separate protection.
 
 ## Learning Objectives
 
 After reading this chapter, you should be able to:
 
-1. Explain why neither causal masks nor attention mechanisms establish security boundaries. Describe the representation mismatches and special-token risks that tokenization introduces, and identify the boundaries outside the model where defenses should operate.
-2. List the main risks during pretraining and fine-tuning, including data poisoning and backdoors, privacy breaches, alignment degradation, and supply chain attacks. Map each risk to the appropriate data security controls.
-3. Describe how the system processes an inference request. Identify risks in prompt construction, tokenization, output generation, and resource consumption, as well as the protective layers in an inference security architecture.
-4. Compare SFT, RLHF, DPO, ORPO, Constitutional AI, and RLAIF. Explain why alignment is a probabilistic defense and cannot be presented as a security guarantee.
-5. Identify what to check when deploying reasoning models. Determine what reasoning content the platform exposes, how it controls reasoning budgets and handles failures, and which risks software wrappers cannot eliminate when teams deploy open-weight models locally.
+1. Explain why causal masks and attention are not security boundaries, and distinguish representation mismatches, visually confusable characters, and special tokens.
+2. Map the main risks of pretraining and fine-tuning to specific controls.
+3. Mark the risks and controls on a diagram of an inference request, especially the authorization check that precedes tool execution.
+4. Compare the preference sources and training requirements of SFT, RLHF, DPO, ORPO, Constitutional AI, and RLAIF, and explain why alignment cannot be presented as a security guarantee.
+5. State what to check when deploying a reasoning model, including reasoning exposure, budgets, and failure paths, and identify the risks that software shipped with a model cannot remove.
 
 ## Reading Path
 
