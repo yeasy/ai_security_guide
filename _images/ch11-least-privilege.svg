@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="300" viewBox="0 0 720 300" id="ch11-least-privilege" role="img" aria-labelledby="ch11-least-privilege-title ch11-least-privilege-desc">
+  <title id="ch11-least-privilege-title">最小权限的实施流程</title>
+  <desc id="ch11-least-privilege-desc">横轴是一次任务的时间。智能体的全部能力只是上限，不直接生效；任务开始时识别并授予所需的最小权限，任务结束即收回；高风险权限绑定到具体操作，单次有效或分钟级过期；全程记录审计。</desc>
+  <style>
+    #ch11-least-privilege { max-width: 100%; height: auto }
+    #ch11-least-privilege text { font: 14px PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif; fill: #161616 }
+    #ch11-least-privilege .c { text-anchor: middle }
+    #ch11-least-privilege .r { text-anchor: end }
+    #ch11-least-privilege .s { font-size: 13px }
+    #ch11-least-privilege .g { font-size: 12.5px; fill: #525252 }
+    #ch11-least-privilege .z { font-size: 12px; fill: #525252 }
+    #ch11-least-privilege .t { font-weight: 600 }
+    #ch11-least-privilege .rd { fill: #A2191F }
+    #ch11-least-privilege .n { fill: #FFFFFF; stroke: #A8A8A8 }
+    #ch11-least-privilege .p { fill: #F7F8FA; stroke: #DDE1E6 }
+    #ch11-least-privilege .w { fill: #F7F8FA; stroke: #8D8D8D; stroke-dasharray: 6 4 }
+    #ch11-least-privilege .m { fill: #F2F4F8; stroke: #A8A8A8 }
+    #ch11-least-privilege .o { fill: #FFFFFF; stroke: #A8A8A8; stroke-dasharray: 4 3 }
+    #ch11-least-privilege .b { fill: #EDF5FF; stroke: #4589FF }
+    #ch11-least-privilege .x { fill: #FFF1F1; stroke: #FA4D56 }
+    #ch11-least-privilege .xo { fill: #FFFFFF; stroke: #FA4D56 }
+    #ch11-least-privilege .e { fill: none; stroke: #8D8D8D; stroke-width: 1.2 }
+    #ch11-least-privilege .d { stroke-dasharray: 5 4 }
+    #ch11-least-privilege .er { stroke: #FA4D56; stroke-width: 1.4 }
+    #ch11-least-privilege .eb { stroke: #4589FF }
+    #ch11-least-privilege .f { fill: none; stroke: #DDE1E6 }
+  </style>
+  <defs>
+    <marker id="ch11-least-privilege-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5Z" fill="#8D8D8D"/></marker>
+    <marker id="ch11-least-privilege-ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5Z" fill="#FA4D56"/></marker>
+    <marker id="ch11-least-privilege-ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5Z" fill="#4589FF"/></marker>
+  </defs>
+  <rect width="720" height="300" fill="#FFFFFF"/>
+  <path class="e" d="M150 30L706 30" marker-end="url(#ch11-least-privilege-a)"/>
+  <text class="c s" x="214" y="21.6">任务开始</text>
+  <text class="c s" x="650" y="21.6">任务结束</text>
+  <path class="e d" d="M214 30L214 286"/>
+  <path class="e d" d="M650 30L650 286"/>
+  <text class="c t" x="76" y="57.3">全部能力</text>
+  <text class="c s" x="76" y="76.3">不直接生效</text>
+  <text class="c t" x="76" y="117.3">任务权限</text>
+  <text class="c s" x="76" y="136.3">识别后授予</text>
+  <text class="c t" x="76" y="177.3">高风险权限</text>
+  <text class="c s" x="76" y="196.3">绑定具体操作</text>
+  <text class="c t" x="76" y="241.3">操作审计</text>
+  <text class="c s" x="76" y="260.3">记录每次使用</text>
+  <rect class="o" x="150" y="46" width="552" height="32" rx="6"/>
+  <text class="c g" x="426" y="66.5">智能体能用的全部工具与数据范围</text>
+  <rect class="b" x="214" y="104" width="436" height="36" rx="6"/>
+  <text class="c s" x="432" y="126.6">只授予本任务所需的工具、数据与操作范围</text>
+  <rect class="b" x="380" y="164" width="64" height="36" rx="6"/>
+  <text class="c s" x="412" y="186.6">限时</text>
+  <text class="s" x="454" y="186.6">单次有效，或几分钟内过期</text>
+  <text class="s" x="658" y="126.6">收回</text>
+  <rect class="n" x="214" y="232" width="436" height="28" rx="6"/>
+  <circle cx="236" cy="246" r="4" fill="#8D8D8D"/>
+  <circle cx="276" cy="246" r="4" fill="#8D8D8D"/>
+  <circle cx="330" cy="246" r="4" fill="#8D8D8D"/>
+  <circle cx="412" cy="246" r="4" fill="#8D8D8D"/>
+  <circle cx="470" cy="246" r="4" fill="#8D8D8D"/>
+  <circle cx="540" cy="246" r="4" fill="#8D8D8D"/>
+  <circle cx="612" cy="246" r="4" fill="#8D8D8D"/>
+  <path class="eb e" d="M412 200L412 240"/>
+  <text class="c g" x="432" y="280.6">可追溯，可随时回收</text>
+</svg>

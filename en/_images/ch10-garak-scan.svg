@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 284" width="720" height="284" role="img" aria-labelledby="ch10-garak-scan-t ch10-garak-scan-d" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" fill="#161616">
+<title id="ch10-garak-scan-t">Five steps of a Garak scan</title>
+<desc id="ch10-garak-scan-d">Step 1 selects the target, whose interface is wrapped by a generator. Step 2 selects the probes. In step 3 the harness has the probes generate prompts and requests 5 generations per prompt from the target by default. In step 4 detectors score each output. The evaluator records a score of at least 0.5 as a hit and the rest as passes, and outputs without a score count as nones. Step 5 writes the report with PASS or FAIL and the failure rate.</desc>
+<defs><marker id="ch10-garak-scan-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5z" fill="#8D8D8D"/></marker><marker id="ch10-garak-scan-r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5z" fill="#FA4D56"/></marker></defs>
+<rect width="720" height="284" fill="#FFFFFF"/>
+<rect x="10" y="10" width="574" height="122" rx="8" fill="#F7F8FA" stroke="#DDE1E6" stroke-width="1"/>
+<text x="22" y="32" font-weight="600">The harness runs the test</text>
+<rect x="24" y="52" width="118" height="66" rx="6" fill="#FFF1F1" stroke="#FA4D56" stroke-width="1"/>
+<text x="83" y="80.5" font-weight="600" text-anchor="middle">Probes</text>
+<text x="83" y="99.5" font-size="12.5" text-anchor="middle" fill="#525252">Attack prompts</text>
+<rect x="180" y="52" width="136" height="66" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="248" y="80.5" font-weight="600" text-anchor="middle">Run the tests</text>
+<text x="248" y="99.5" font-size="12.5" text-anchor="middle" fill="#525252">5 per prompt</text>
+<rect x="354" y="52" width="104" height="66" rx="6" fill="#EDF5FF" stroke="#4589FF" stroke-width="1"/>
+<text x="406" y="80.5" font-weight="600" text-anchor="middle">Detectors</text>
+<text x="406" y="99.5" font-size="12.5" text-anchor="middle" fill="#525252">Score outputs</text>
+<path d="M493 52H561L574 85L561 118H493L480 85Z" fill="#EDF5FF" stroke="#4589FF" stroke-width="1"/>
+<text x="527" y="81.5" text-anchor="middle">Score</text>
+<text x="527" y="98.5" text-anchor="middle">≥ 0.5?</text>
+<rect x="614" y="52" width="96" height="66" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="662" y="73" font-weight="600" text-anchor="middle">Report</text>
+<text x="662" y="90" font-size="12" text-anchor="middle" fill="#525252">PASS or FAIL,</text>
+<text x="662" y="107" font-size="12" text-anchor="middle" fill="#525252">failure rate</text>
+<path d="M142 85L179 85" fill="none" stroke="#FA4D56" stroke-width="1.2" marker-end="url(#ch10-garak-scan-r)"/>
+<path d="M316 85L353 85" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch10-garak-scan-a)"/>
+<path d="M458 85L479 85" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch10-garak-scan-a)"/>
+<path d="M574 85L613 85" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch10-garak-scan-a)"/>
+<rect x="150" y="202" width="196" height="66" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="248" y="230.5" font-weight="600" text-anchor="middle">Target</text>
+<text x="248" y="249.5" font-size="12.5" text-anchor="middle" fill="#525252">Wrapped by a generator</text>
+<path d="M216 118L216 201" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch10-garak-scan-a)"/>
+<path d="M280 202L280 119" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch10-garak-scan-a)"/>
+<text x="208" y="170.5" font-size="12.5" text-anchor="end" fill="#393939">Prompt</text>
+<text x="288" y="170.5" font-size="12.5" fill="#393939">Output</text>
+<rect x="480" y="202" width="230" height="66" rx="6" fill="#F7F8FA" stroke="#DDE1E6" stroke-width="1"/>
+<text x="595" y="222" font-size="13" text-anchor="middle">A score ≥ 0.5 is a hit</text>
+<text x="595" y="240" font-size="12.5" text-anchor="middle" fill="#525252">The rest pass</text>
+<text x="595" y="258" font-size="12.5" text-anchor="middle" fill="#525252">No score: counted as nones</text>
+<path d="M527 118L527 201" fill="none" stroke="#8D8D8D" stroke-width="1.2" stroke-dasharray="4 3" marker-end="url(#ch10-garak-scan-a)"/>
+<circle cx="150" cy="202" r="9.5" fill="#FFFFFF" stroke="#525252"/>
+<text x="150" y="206.3" font-size="12" font-weight="600" text-anchor="middle">1</text>
+<circle cx="24" cy="52" r="9.5" fill="#FFFFFF" stroke="#525252"/>
+<text x="24" y="56.3" font-size="12" font-weight="600" text-anchor="middle">2</text>
+<circle cx="180" cy="52" r="9.5" fill="#FFFFFF" stroke="#525252"/>
+<text x="180" y="56.3" font-size="12" font-weight="600" text-anchor="middle">3</text>
+<circle cx="354" cy="52" r="9.5" fill="#FFFFFF" stroke="#525252"/>
+<text x="354" y="56.3" font-size="12" font-weight="600" text-anchor="middle">4</text>
+<circle cx="614" cy="52" r="9.5" fill="#FFFFFF" stroke="#525252"/>
+<text x="614" y="56.3" font-size="12" font-weight="600" text-anchor="middle">5</text>
+</svg>

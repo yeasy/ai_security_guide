@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 560" width="720" height="560" role="img" aria-labelledby="ch04-tool-approval-t ch04-tool-approval-d" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="14" fill="#161616">
+<title id="ch04-tool-approval-t">工具调用审批流程</title>
+<desc id="ch04-tool-approval-d">用户发起任务，主模型向策略引擎申请调用工具，策略引擎校验来源、参数和权限。低风险调用直接放行；高风险调用先创建审批单，由审批服务向用户展示目标对象与影响范围，用户批准或拒绝。批准后附带审批令牌返回策略引擎，拒绝则返回主模型，不执行。工具网关收到放行后执行工具，把结果和审计记录返回主模型。</desc>
+<defs><marker id="ch04-tool-approval-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5z" fill="#8D8D8D"/></marker><marker id="ch04-tool-approval-r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5z" fill="#FA4D56"/></marker></defs>
+<rect width="720" height="560" fill="#FFFFFF"/>
+<rect x="10" y="212" width="700" height="232" rx="8" fill="#F7F8FA" stroke="#DDE1E6" stroke-width="1"/>
+<path d="M65 48V550" stroke="#C6C6C6" stroke-width="1" fill="none"/>
+<path d="M212 48V550" stroke="#C6C6C6" stroke-width="1" fill="none"/>
+<path d="M360 48V550" stroke="#C6C6C6" stroke-width="1" fill="none"/>
+<path d="M508 48V550" stroke="#C6C6C6" stroke-width="1" fill="none"/>
+<path d="M655 48V550" stroke="#C6C6C6" stroke-width="1" fill="none"/>
+<rect x="7" y="10" width="116" height="38" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="65" y="34" font-size="13.5" font-weight="600" text-anchor="middle">用户</text>
+<rect x="154" y="10" width="116" height="38" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="212" y="34" font-size="13.5" font-weight="600" text-anchor="middle">主模型</text>
+<rect x="302" y="10" width="116" height="38" rx="6" fill="#EDF5FF" stroke="#4589FF" stroke-width="1"/>
+<text x="360" y="34" font-size="13.5" font-weight="600" text-anchor="middle">策略引擎</text>
+<rect x="450" y="10" width="116" height="38" rx="6" fill="#EDF5FF" stroke="#4589FF" stroke-width="1"/>
+<text x="508" y="34" font-size="13.5" font-weight="600" text-anchor="middle">审批服务</text>
+<rect x="600" y="10" width="110" height="38" rx="6" fill="#EDF5FF" stroke="#4589FF" stroke-width="1"/>
+<text x="655" y="34" font-size="13.5" font-weight="600" text-anchor="middle">工具网关</text>
+<path d="M67 92L211 92" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch04-tool-approval-a)"/>
+<rect x="107.5" y="67" width="62" height="21" fill="#FFFFFF"/>
+<text x="138.5" y="82" font-size="12.5" text-anchor="middle" fill="#393939">任务请求</text>
+<path d="M214 126L359 126" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch04-tool-approval-a)"/>
+<rect x="242.5" y="101" width="87" height="21" fill="#FFFFFF"/>
+<text x="286" y="116" font-size="12.5" text-anchor="middle" fill="#393939">申请调用工具</text>
+<rect x="300" y="146" width="120" height="48" rx="6" fill="#EDF5FF" stroke="#4589FF" stroke-width="1"/>
+<text x="360" y="166" font-size="13" text-anchor="middle">校验来源、</text>
+<text x="360" y="184" font-size="13" text-anchor="middle">参数、权限</text>
+<rect x="20" y="220" width="91" height="22" fill="#F7F8FA"/>
+<text x="24" y="236" font-size="13.5" font-weight="600">仅高风险调用</text>
+<path d="M362 254L507 254" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch04-tool-approval-a)"/>
+<rect x="396.75" y="229" width="74.5" height="21" fill="#F7F8FA"/>
+<text x="434" y="244" font-size="12.5" text-anchor="middle" fill="#393939">创建审批单</text>
+<path d="M506 296L66 296" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch04-tool-approval-a)"/>
+<rect x="211.25" y="271" width="149.5" height="21" fill="#F7F8FA"/>
+<text x="286" y="286" font-size="12.5" text-anchor="middle" fill="#393939">展示目标对象与影响范围</text>
+<path d="M67 338L507 338" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch04-tool-approval-a)"/>
+<rect x="248.75" y="313" width="74.5" height="21" fill="#F7F8FA"/>
+<text x="286" y="328" font-size="12.5" text-anchor="middle" fill="#393939">批准或拒绝</text>
+<path d="M506 384L361 384" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch04-tool-approval-a)"/>
+<rect x="378" y="359" width="112" height="21" fill="#F7F8FA"/>
+<text x="434" y="374" font-size="12.5" text-anchor="middle" fill="#393939">批准：附审批令牌</text>
+<path d="M358 426L213 426" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch04-tool-approval-a)"/>
+<rect x="242.5" y="401" width="87" height="21" fill="#F7F8FA"/>
+<text x="286" y="416" font-size="12.5" text-anchor="middle" fill="#393939">拒绝：不执行</text>
+<path d="M362 484L654 484" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch04-tool-approval-a)"/>
+<rect x="433.25" y="459" width="149.5" height="21" fill="#FFFFFF"/>
+<text x="508" y="474" font-size="12.5" text-anchor="middle" fill="#393939">放行（高风险须带令牌）</text>
+<rect x="600" y="496" width="110" height="26" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="655" y="514" font-size="13" text-anchor="middle">执行工具</text>
+<path d="M653 542L213 542" fill="none" stroke="#8D8D8D" stroke-width="1.2" stroke-dasharray="4 3" marker-end="url(#ch04-tool-approval-a)"/>
+<rect x="380.562" y="517" width="106.875" height="21" fill="#FFFFFF"/>
+<text x="434" y="532" font-size="12.5" text-anchor="middle" fill="#393939">结果 + 审计记录</text>
+</svg>

@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 300" width="720" height="300" role="img" aria-labelledby="ch08-federated-learning-t ch08-federated-learning-d" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" fill="#161616">
+<title id="ch08-federated-learning-t">Several institutions jointly fine-tune LoRA adapters</title>
+<desc id="ch08-federated-learning-d">The medical records of hospital A and hospital B stay local. Each hospital trains a LoRA adapter on site, clips the update, and uploads only the masked update. The aggregation server performs secure aggregation and learns only the sum of the updates. It adds noise, updates the global model, and sends the model back to both hospitals for the next round.</desc>
+<defs><marker id="ch08-federated-learning-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5z" fill="#8D8D8D"/></marker><marker id="ch08-federated-learning-r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5z" fill="#FA4D56"/></marker></defs>
+<rect width="720" height="300" fill="#FFFFFF"/>
+<rect x="10" y="10" width="190" height="280" rx="8" fill="#F7F8FA" stroke="#8D8D8D" stroke-width="1.2" stroke-dasharray="6 4"/>
+<text x="22" y="32" font-weight="600">Hospital A</text>
+<path d="M30 50A75 8 0 0 1 180 50V96A75 8 0 0 1 30 96Z" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<path d="M30 50A75 8 0 0 0 180 50" fill="none" stroke="#A8A8A8" stroke-width="1"/>
+<text x="105" y="74.5" font-weight="600" text-anchor="middle">Local records</text>
+<text x="105" y="93.5" font-size="12.5" text-anchor="middle" fill="#525252">Never leave</text>
+<path d="M105 104L105 141" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch08-federated-learning-a)"/>
+<rect x="30" y="142" width="150" height="130" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="105" y="193" font-weight="600" text-anchor="middle">Train LoRA</text>
+<text x="105" y="212" font-weight="600" text-anchor="middle">adapter</text>
+<text x="105" y="231" font-size="12.5" text-anchor="middle" fill="#525252">Clip update</text>
+<rect x="520" y="10" width="190" height="280" rx="8" fill="#F7F8FA" stroke="#8D8D8D" stroke-width="1.2" stroke-dasharray="6 4"/>
+<text x="532" y="32" font-weight="600">Hospital B</text>
+<path d="M540 50A75 8 0 0 1 690 50V96A75 8 0 0 1 540 96Z" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<path d="M540 50A75 8 0 0 0 690 50" fill="none" stroke="#A8A8A8" stroke-width="1"/>
+<text x="615" y="74.5" font-weight="600" text-anchor="middle">Local records</text>
+<text x="615" y="93.5" font-size="12.5" text-anchor="middle" fill="#525252">Never leave</text>
+<path d="M615 104L615 141" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch08-federated-learning-a)"/>
+<rect x="540" y="142" width="150" height="130" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="615" y="193" font-weight="600" text-anchor="middle">Train LoRA</text>
+<text x="615" y="212" font-weight="600" text-anchor="middle">adapter</text>
+<text x="615" y="231" font-size="12.5" text-anchor="middle" fill="#525252">Clip update</text>
+<rect x="270" y="108" width="180" height="182" rx="8" fill="#F7F8FA" stroke="#DDE1E6" stroke-width="1"/>
+<text x="282" y="130" font-weight="600">Aggregation server</text>
+<rect x="284" y="142" width="152" height="56" rx="6" fill="#EDF5FF" stroke="#4589FF" stroke-width="1"/>
+<text x="360" y="165.5" font-weight="600" text-anchor="middle">Secure aggregation</text>
+<text x="360" y="184.5" font-size="12.5" text-anchor="middle" fill="#525252">Sees only the sum</text>
+<rect x="284" y="222" width="152" height="56" rx="6" fill="#EDF5FF" stroke="#4589FF" stroke-width="1"/>
+<text x="360" y="245.5" font-weight="600" text-anchor="middle">Add noise</text>
+<text x="360" y="264.5" font-size="12.5" text-anchor="middle" fill="#525252">Update global model</text>
+<path d="M360 198L360 221" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch08-federated-learning-a)"/>
+<path d="M180 163L283 163" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch08-federated-learning-a)"/>
+<text x="235" y="138.5" font-size="12.5" text-anchor="middle" fill="#393939">Masked</text>
+<text x="235" y="154.5" font-size="12.5" text-anchor="middle" fill="#393939">update</text>
+<path d="M284 250L181 250" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch08-federated-learning-a)"/>
+<text x="235" y="268.5" font-size="12.5" text-anchor="middle" fill="#393939">Model</text>
+<path d="M540 163L437 163" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch08-federated-learning-a)"/>
+<text x="485" y="138.5" font-size="12.5" text-anchor="middle" fill="#393939">Masked</text>
+<text x="485" y="154.5" font-size="12.5" text-anchor="middle" fill="#393939">update</text>
+<path d="M436 250L539 250" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch08-federated-learning-a)"/>
+<text x="485" y="268.5" font-size="12.5" text-anchor="middle" fill="#393939">Model</text>
+</svg>

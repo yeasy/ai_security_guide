@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="442" viewBox="0 0 720 442" id="ch15-eu-ai-act-timeline" role="img" aria-labelledby="ch15-eu-ai-act-timeline-title ch15-eu-ai-act-timeline-desc">
+  <title id="ch15-eu-ai-act-timeline-title">EU AI Act 分阶段生效时间线</title>
+  <desc id="ch15-eu-ai-act-timeline-desc">2024-08-01 法案生效。2025-02-02 禁止实践与 AI 素养开始适用，2025-08-02 GPAI 义务开始适用，2026-08-02 第 50 条通常开始适用，对 GPAI 提供者的罚款同日适用，2026-12-02 新增两类禁止实践，特定既有系统须在此日前落实第 50(2) 条，2027-08-02 前既有 GPAI 模型须合规，2027-12-02 附件 III 高风险系统、2028-08-02 附件 I 高风险系统开始适用。</desc>
+  <style>
+    #ch15-eu-ai-act-timeline { max-width: 100%; height: auto }
+    #ch15-eu-ai-act-timeline text { font: 14px PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif; fill: #161616 }
+    #ch15-eu-ai-act-timeline .c { text-anchor: middle }
+    #ch15-eu-ai-act-timeline .r { text-anchor: end }
+    #ch15-eu-ai-act-timeline .s { font-size: 13px }
+    #ch15-eu-ai-act-timeline .g { font-size: 12.5px; fill: #525252 }
+    #ch15-eu-ai-act-timeline .z { font-size: 12px; fill: #525252 }
+    #ch15-eu-ai-act-timeline .t { font-weight: 600 }
+    #ch15-eu-ai-act-timeline .rd { fill: #A2191F }
+    #ch15-eu-ai-act-timeline .n { fill: #FFFFFF; stroke: #A8A8A8 }
+    #ch15-eu-ai-act-timeline .p { fill: #F7F8FA; stroke: #DDE1E6 }
+    #ch15-eu-ai-act-timeline .w { fill: #F7F8FA; stroke: #8D8D8D; stroke-dasharray: 6 4 }
+    #ch15-eu-ai-act-timeline .m { fill: #F2F4F8; stroke: #A8A8A8 }
+    #ch15-eu-ai-act-timeline .o { fill: #FFFFFF; stroke: #A8A8A8; stroke-dasharray: 4 3 }
+    #ch15-eu-ai-act-timeline .b { fill: #EDF5FF; stroke: #4589FF }
+    #ch15-eu-ai-act-timeline .x { fill: #FFF1F1; stroke: #FA4D56 }
+    #ch15-eu-ai-act-timeline .xo { fill: #FFFFFF; stroke: #FA4D56 }
+    #ch15-eu-ai-act-timeline .e { fill: none; stroke: #8D8D8D; stroke-width: 1.2 }
+    #ch15-eu-ai-act-timeline .d { stroke-dasharray: 5 4 }
+    #ch15-eu-ai-act-timeline .er { stroke: #FA4D56; stroke-width: 1.4 }
+    #ch15-eu-ai-act-timeline .eb { stroke: #4589FF }
+    #ch15-eu-ai-act-timeline .f { fill: none; stroke: #DDE1E6 }
+  </style>
+  <defs>
+    <marker id="ch15-eu-ai-act-timeline-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5Z" fill="#8D8D8D"/></marker>
+    <marker id="ch15-eu-ai-act-timeline-ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5Z" fill="#FA4D56"/></marker>
+    <marker id="ch15-eu-ai-act-timeline-ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5Z" fill="#4589FF"/></marker>
+  </defs>
+  <rect width="720" height="442" fill="#FFFFFF"/>
+  <rect class="p" x="14" y="44" width="692" height="36" rx="6"/>
+  <rect class="p" x="14" y="86" width="692" height="66" rx="6"/>
+  <rect class="p" x="14" y="158" width="692" height="96" rx="6"/>
+  <rect class="p" x="14" y="260" width="692" height="66" rx="6"/>
+  <rect class="p" x="14" y="332" width="692" height="66" rx="6"/>
+  <path d="M372.5 34V398" fill="none" stroke="#C6C6C6" stroke-dasharray="2 3"/>
+  <text class="c s t" x="372.5" y="26">2025</text>
+  <path d="M460.1 34V398" fill="none" stroke="#C6C6C6" stroke-dasharray="2 3"/>
+  <text class="c s t" x="460.1" y="26">2026</text>
+  <path d="M547.7 34V398" fill="none" stroke="#C6C6C6" stroke-dasharray="2 3"/>
+  <text class="c s t" x="547.7" y="26">2027</text>
+  <path d="M635.3 34V398" fill="none" stroke="#C6C6C6" stroke-dasharray="2 3"/>
+  <text class="c s t" x="635.3" y="26">2028</text>
+  <text class="t" x="24" y="66.8">AI Act</text>
+  <text class="s" x="122" y="66.6">法案生效</text>
+  <rect class="m" x="336" y="51" width="364" height="22" rx="4" style="fill:#DDE1E6"/>
+  <text class="s" x="344" y="66.4">2024-08-01</text>
+  <text class="t" x="24" y="115.3">禁止实践</text>
+  <text class="t" x="24" y="132.3">与 AI 素养</text>
+  <text class="s" x="122" y="108.6">禁止实践、AI 素养</text>
+  <rect class="m" x="379.8" y="93" width="320.2" height="22" rx="4" style="fill:#DDE1E6"/>
+  <text class="s" x="387.8" y="108.4">2025-02-02 起</text>
+  <text class="s" x="122" y="138.6">新增两类禁止实践</text>
+  <rect class="m" x="540.4" y="123" width="159.6" height="22" rx="4" style="fill:#DDE1E6"/>
+  <text class="s" x="548.4" y="138.4">2026-12-02 起</text>
+  <text class="t" x="24" y="202.3">通用目的模型</text>
+  <text class="t" x="24" y="219.3">GPAI</text>
+  <text class="s" x="122" y="180.6">GPAI 义务</text>
+  <rect class="m" x="423.6" y="165" width="276.4" height="22" rx="4" style="fill:#DDE1E6"/>
+  <text class="s" x="431.6" y="180.4">2025-08-02 起</text>
+  <text class="s" x="122" y="210.6">对提供者的罚款（第 101 条）</text>
+  <rect class="m" x="511.2" y="195" width="188.8" height="22" rx="4" style="fill:#DDE1E6"/>
+  <text class="s" x="519.2" y="210.4">2026-08-02 起</text>
+  <text class="s" x="122" y="240.6">既有 GPAI 模型合规</text>
+  <rect class="o" x="598.8" y="225" width="101.2" height="22" rx="4"/>
+  <rect x="501.05" y="227" width="91.75" height="18" fill="#F7F8FA"/>
+  <text class="s r" x="591.8" y="240.4">2027-08-02 前</text>
+  <text class="t" x="24" y="289.3">透明度</text>
+  <text class="t" x="24" y="306.3">第 50 条</text>
+  <text class="s" x="122" y="282.6">通常开始适用</text>
+  <rect class="m" x="511.2" y="267" width="188.8" height="22" rx="4" style="fill:#DDE1E6"/>
+  <text class="s" x="519.2" y="282.4">2026-08-02 起</text>
+  <text class="s" x="122" y="312.6">特定既有系统落实第 50(2) 条</text>
+  <rect class="o" x="540.4" y="297" width="159.6" height="22" rx="4"/>
+  <text class="s" x="548.4" y="312.4">2026-12-02 前</text>
+  <text class="t" x="24" y="369.8">高风险系统</text>
+  <text class="s" x="122" y="354.6">附件 III 所列用途</text>
+  <rect class="m" x="628" y="339" width="72" height="22" rx="4" style="fill:#DDE1E6"/>
+  <rect x="530.25" y="341" width="91.75" height="18" fill="#F7F8FA"/>
+  <text class="s r" x="621" y="354.4">2027-12-02 起</text>
+  <text class="s" x="122" y="384.6">附件 I 所列受监管产品</text>
+  <rect class="m" x="686.4" y="369" width="13.6" height="22" rx="4" style="fill:#DDE1E6"/>
+  <rect x="588.65" y="371" width="91.75" height="18" fill="#F7F8FA"/>
+  <text class="s r" x="679.4" y="384.4">2028-08-02 起</text>
+  <rect class="m" x="14" y="411" width="22" height="14" rx="3" style="fill:#DDE1E6"/>
+  <text class="g" x="42" y="422.4">从该日起适用</text>
+  <rect class="o" x="137" y="411" width="22" height="14" rx="3"/>
+  <text class="g" x="165" y="422.4">须在该日前合规</text>
+</svg>

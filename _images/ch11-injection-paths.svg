@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="262" viewBox="0 0 720 262" id="ch11-injection-paths" role="img" aria-labelledby="ch11-injection-paths-title ch11-injection-paths-desc">
+  <title id="ch11-injection-paths-title">直接注入与间接注入的典型路径</title>
+  <desc id="ch11-injection-paths-desc">攻击者的指令经三条路径进入智能体：自己输入属于直接注入；事先埋入外部数据或工具返回的内容，由智能体在执行任务时读到，属于间接注入。</desc>
+  <style>
+    #ch11-injection-paths { max-width: 100%; height: auto }
+    #ch11-injection-paths text { font: 14px PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif; fill: #161616 }
+    #ch11-injection-paths .c { text-anchor: middle }
+    #ch11-injection-paths .r { text-anchor: end }
+    #ch11-injection-paths .s { font-size: 13px }
+    #ch11-injection-paths .g { font-size: 12.5px; fill: #525252 }
+    #ch11-injection-paths .z { font-size: 12px; fill: #525252 }
+    #ch11-injection-paths .t { font-weight: 600 }
+    #ch11-injection-paths .rd { fill: #A2191F }
+    #ch11-injection-paths .n { fill: #FFFFFF; stroke: #A8A8A8 }
+    #ch11-injection-paths .p { fill: #F7F8FA; stroke: #DDE1E6 }
+    #ch11-injection-paths .w { fill: #F7F8FA; stroke: #8D8D8D; stroke-dasharray: 6 4 }
+    #ch11-injection-paths .m { fill: #F2F4F8; stroke: #A8A8A8 }
+    #ch11-injection-paths .o { fill: #FFFFFF; stroke: #A8A8A8; stroke-dasharray: 4 3 }
+    #ch11-injection-paths .b { fill: #EDF5FF; stroke: #4589FF }
+    #ch11-injection-paths .x { fill: #FFF1F1; stroke: #FA4D56 }
+    #ch11-injection-paths .xo { fill: #FFFFFF; stroke: #FA4D56 }
+    #ch11-injection-paths .e { fill: none; stroke: #8D8D8D; stroke-width: 1.2 }
+    #ch11-injection-paths .d { stroke-dasharray: 5 4 }
+    #ch11-injection-paths .er { stroke: #FA4D56; stroke-width: 1.4 }
+    #ch11-injection-paths .eb { stroke: #4589FF }
+    #ch11-injection-paths .f { fill: none; stroke: #DDE1E6 }
+  </style>
+  <defs>
+    <marker id="ch11-injection-paths-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5Z" fill="#8D8D8D"/></marker>
+    <marker id="ch11-injection-paths-ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5Z" fill="#FA4D56"/></marker>
+    <marker id="ch11-injection-paths-ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5Z" fill="#4589FF"/></marker>
+  </defs>
+  <rect width="720" height="262" fill="#FFFFFF"/>
+  <rect class="x" x="14" y="112" width="84" height="44" rx="22"/>
+  <text class="c t" x="56" y="138.8">攻击者</text>
+  <rect class="p" x="166" y="16" width="270" height="74" rx="8"/>
+  <text class="t" x="180" y="38">直接注入</text>
+  <rect class="p" x="166" y="102" width="270" height="146" rx="8"/>
+  <text class="t" x="180" y="124">间接注入</text>
+  <rect class="n" x="304" y="28" width="120" height="50" rx="6"/>
+  <text class="c t" x="364" y="57.8">用户输入</text>
+  <rect class="n" x="304" y="114" width="120" height="54" rx="6"/>
+  <text class="c t" x="364" y="136.3">外部数据</text>
+  <text class="c s" x="364" y="155.3">网页、邮件、文档</text>
+  <rect class="n" x="304" y="182" width="120" height="54" rx="6"/>
+  <text class="c t" x="364" y="204.3">工具返回</text>
+  <text class="c s" x="364" y="223.3">工具交回的结果</text>
+  <path class="e er" d="M56 112L56 60Q56 53 63 53L304 53" marker-end="url(#ch11-injection-paths-ar)"/>
+  <rect x="82" y="44" width="60" height="18" fill="#FFFFFF"/>
+  <text class="c s" x="112" y="57.6">自己输入</text>
+  <path class="e er" d="M98 134L304 134" marker-end="url(#ch11-injection-paths-ar)"/>
+  <path class="e er" d="M56 156L56 202Q56 209 63 209L304 209" marker-end="url(#ch11-injection-paths-ar)"/>
+  <rect x="101" y="125" width="60" height="18" fill="#FFFFFF"/>
+  <text class="c s" x="131" y="138.6">事先埋入</text>
+  <rect x="82" y="200" width="60" height="18" fill="#FFFFFF"/>
+  <text class="c s" x="112" y="213.6">事先埋入</text>
+  <rect class="n" x="530" y="106" width="84" height="56" rx="6"/>
+  <text class="c t" x="572" y="138.8">智能体</text>
+  <path class="e er" d="M424 53L565 53Q572 53 572 60L572 106" marker-end="url(#ch11-injection-paths-ar)"/>
+  <path class="e er" d="M424 134L530 134" marker-end="url(#ch11-injection-paths-ar)"/>
+  <path class="e er" d="M424 209L565 209Q572 209 572 202L572 162" marker-end="url(#ch11-injection-paths-ar)"/>
+  <path class="e er" d="M614 134L642 134" marker-end="url(#ch11-injection-paths-ar)"/>
+  <rect class="x" x="642" y="106" width="64" height="56" rx="6"/>
+  <text class="c t" x="674" y="129.3">执行</text>
+  <text class="c t" x="674" y="148.3">操作</text>
+  <path class="e d" d="M484 36L484 248"/>
+  <text class="c s" x="486" y="28.6">信任边界</text>
+</svg>

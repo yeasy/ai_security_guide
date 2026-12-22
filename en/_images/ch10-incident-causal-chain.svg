@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 282" width="720" height="282" role="img" aria-labelledby="ch10-incident-causal-chain-t ch10-incident-causal-chain-d" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" fill="#161616">
+<title id="ch10-incident-causal-chain-t">Causal chain of a runtime incident and where to look</title>
+<desc id="ch10-incident-causal-chain-d">The attack path is in red. The attack payload enters the system, initial controls miss it or allow it during a phased rollout, the model deviates from the original task, a high-risk tool call occurs, and data is accessed or sent out without authorization. There are three places to look: missed detection at the initial controls, failed access control at the tool call, and tool execution at the data access. When monitoring detects an anomaly, SecOps initiates the response.</desc>
+<defs><marker id="ch10-incident-causal-chain-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5z" fill="#8D8D8D"/></marker><marker id="ch10-incident-causal-chain-r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5z" fill="#FA4D56"/></marker></defs>
+<rect width="720" height="282" fill="#FFFFFF"/>
+<text x="10" y="30" font-size="12.5" fill="#525252">Where to look</text>
+<rect x="10" y="92" width="124" height="74" rx="6" fill="#FFF1F1" stroke="#FA4D56" stroke-width="1"/>
+<text x="72" y="125.5" font-size="13" text-anchor="middle">Attack payload</text>
+<text x="72" y="142.5" font-size="13" text-anchor="middle">enters</text>
+<path d="M134 129L153 129" fill="none" stroke="#FA4D56" stroke-width="1.2" marker-end="url(#ch10-incident-causal-chain-r)"/>
+<rect x="154" y="92" width="124" height="74" rx="6" fill="#FFF1F1" stroke="#FA4D56" stroke-width="1"/>
+<text x="216" y="117" font-size="13" text-anchor="middle">Controls miss it,</text>
+<text x="216" y="134" font-size="13" text-anchor="middle">or phased rollout</text>
+<text x="216" y="151" font-size="13" text-anchor="middle">lets it through</text>
+<path d="M278 129L297 129" fill="none" stroke="#FA4D56" stroke-width="1.2" marker-end="url(#ch10-incident-causal-chain-r)"/>
+<rect x="160" y="12" width="112" height="42" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1" stroke-dasharray="4 3"/>
+<text x="216" y="30" font-size="13" text-anchor="middle">Detection</text>
+<text x="216" y="46" font-size="13" text-anchor="middle">missed it?</text>
+<path d="M216 54L216 91" fill="none" stroke="#8D8D8D" stroke-width="1.2" stroke-dasharray="4 3" marker-end="url(#ch10-incident-causal-chain-a)"/>
+<rect x="298" y="92" width="124" height="74" rx="6" fill="#FFF1F1" stroke="#FA4D56" stroke-width="1"/>
+<text x="360" y="125.5" font-size="13" text-anchor="middle">Model leaves</text>
+<text x="360" y="142.5" font-size="13" text-anchor="middle">original task</text>
+<path d="M422 129L441 129" fill="none" stroke="#FA4D56" stroke-width="1.2" marker-end="url(#ch10-incident-causal-chain-r)"/>
+<rect x="442" y="92" width="124" height="74" rx="6" fill="#FFF1F1" stroke="#FA4D56" stroke-width="1"/>
+<text x="504" y="125.5" font-size="13" text-anchor="middle">High-risk</text>
+<text x="504" y="142.5" font-size="13" text-anchor="middle">tool call</text>
+<path d="M566 129L585 129" fill="none" stroke="#FA4D56" stroke-width="1.2" marker-end="url(#ch10-incident-causal-chain-r)"/>
+<rect x="448" y="12" width="112" height="42" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1" stroke-dasharray="4 3"/>
+<text x="504" y="30" font-size="13" text-anchor="middle">Access control</text>
+<text x="504" y="46" font-size="13" text-anchor="middle">failed?</text>
+<path d="M504 54L504 91" fill="none" stroke="#8D8D8D" stroke-width="1.2" stroke-dasharray="4 3" marker-end="url(#ch10-incident-causal-chain-a)"/>
+<rect x="586" y="92" width="124" height="74" rx="6" fill="#FFF1F1" stroke="#FA4D56" stroke-width="1"/>
+<text x="648" y="117" font-size="13" text-anchor="middle">Unauthorized</text>
+<text x="648" y="134" font-size="13" text-anchor="middle">data access</text>
+<text x="648" y="151" font-size="13" text-anchor="middle">or transfer</text>
+<rect x="592" y="12" width="112" height="42" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1" stroke-dasharray="4 3"/>
+<text x="648" y="30" font-size="13" text-anchor="middle">Tool</text>
+<text x="648" y="46" font-size="13" text-anchor="middle">execution?</text>
+<path d="M648 54L648 91" fill="none" stroke="#8D8D8D" stroke-width="1.2" stroke-dasharray="4 3" marker-end="url(#ch10-incident-causal-chain-a)"/>
+<rect x="442" y="212" width="268" height="54" rx="6" fill="#EDF5FF" stroke="#4589FF" stroke-width="1"/>
+<text x="576" y="244" font-size="13.5" font-weight="600" text-anchor="middle">Monitoring detects an anomaly</text>
+<path d="M648 166L648 211" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch10-incident-causal-chain-a)"/>
+<rect x="154" y="212" width="268" height="54" rx="6" fill="#EDF5FF" stroke="#4589FF" stroke-width="1"/>
+<text x="288" y="244" font-size="13.5" font-weight="600" text-anchor="middle">SecOps initiates the response</text>
+<path d="M442 239L423 239" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch10-incident-causal-chain-a)"/>
+</svg>

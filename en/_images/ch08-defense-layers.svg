@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 398" width="720" height="398" role="img" aria-labelledby="ch08-defense-layers-t ch08-defense-layers-d" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" fill="#161616">
+<title id="ch08-defense-layers-t">The seven layers of defense for LLM applications</title>
+<desc id="ch08-defense-layers-d">The user is on the left of the trust boundary and the application is on the right. A request passes through layer 1, perimeter protection, layer 2, input security, and layer 3, context security, to layer 4, model security. Tool calls proposed by the model run only after layer 5, tool security, checks them, and the results return to the model. The answer passes layer 6, output security, before it reaches the user or a downstream system. Layer 7, operational security, covers all the other layers with monitoring, auditing, and response.</desc>
+<defs><marker id="ch08-defense-layers-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5z" fill="#8D8D8D"/></marker><marker id="ch08-defense-layers-r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5z" fill="#FA4D56"/></marker></defs>
+<rect width="720" height="398" fill="#FFFFFF"/>
+<rect x="118" y="30" width="130" height="104" rx="6" fill="#EDF5FF" stroke="#4589FF" stroke-width="1"/>
+<text x="183" y="51" font-size="12" text-anchor="middle" fill="#525252">Layer 1</text>
+<text x="183" y="72" font-size="12.5" font-weight="600" text-anchor="middle">Perimeter protection</text>
+<text x="183" y="91" font-size="12" text-anchor="middle" fill="#525252">WAF, API gateway</text>
+<text x="183" y="107" font-size="12" text-anchor="middle" fill="#525252">rate limiting</text>
+<rect x="272" y="30" width="130" height="104" rx="6" fill="#EDF5FF" stroke="#4589FF" stroke-width="1"/>
+<text x="337" y="51" font-size="12" text-anchor="middle" fill="#525252">Layer 2</text>
+<text x="337" y="72" font-size="12.5" font-weight="600" text-anchor="middle">Input security</text>
+<text x="337" y="91" font-size="12" text-anchor="middle" fill="#525252">Format validation</text>
+<text x="337" y="107" font-size="12" text-anchor="middle" fill="#525252">injection detection</text>
+<text x="337" y="123" font-size="12" text-anchor="middle" fill="#525252">content filtering</text>
+<rect x="426" y="30" width="130" height="104" rx="6" fill="#EDF5FF" stroke="#4589FF" stroke-width="1"/>
+<text x="491" y="51" font-size="12" text-anchor="middle" fill="#525252">Layer 3</text>
+<text x="491" y="72" font-size="12.5" font-weight="600" text-anchor="middle">Context security</text>
+<text x="491" y="91" font-size="12" text-anchor="middle" fill="#525252">Prompt hardening</text>
+<text x="491" y="107" font-size="12" text-anchor="middle" fill="#525252">source labeling</text>
+<rect x="580" y="30" width="130" height="104" rx="6" fill="#EDF5FF" stroke="#4589FF" stroke-width="1"/>
+<text x="645" y="51" font-size="12" text-anchor="middle" fill="#525252">Layer 4</text>
+<text x="645" y="72" font-size="12.5" font-weight="600" text-anchor="middle">Model security</text>
+<text x="645" y="91" font-size="12" text-anchor="middle" fill="#525252">Safety alignment</text>
+<text x="645" y="107" font-size="12" text-anchor="middle" fill="#525252">capability limits</text>
+<rect x="580" y="208" width="130" height="104" rx="6" fill="#EDF5FF" stroke="#4589FF" stroke-width="1"/>
+<text x="645" y="229" font-size="12" text-anchor="middle" fill="#525252">Layer 5</text>
+<text x="645" y="250" font-size="12.5" font-weight="600" text-anchor="middle">Tool security</text>
+<text x="645" y="269" font-size="12" text-anchor="middle" fill="#525252">Access control</text>
+<text x="645" y="285" font-size="12" text-anchor="middle" fill="#525252">parameter validation</text>
+<rect x="272" y="208" width="130" height="104" rx="6" fill="#EDF5FF" stroke="#4589FF" stroke-width="1"/>
+<text x="337" y="229" font-size="12" text-anchor="middle" fill="#525252">Layer 6</text>
+<text x="337" y="250" font-size="12.5" font-weight="600" text-anchor="middle">Output security</text>
+<text x="337" y="269" font-size="12" text-anchor="middle" fill="#525252">Content moderation</text>
+<text x="337" y="285" font-size="12" text-anchor="middle" fill="#525252">sensitive data filter</text>
+<path d="M106 8L106 322" fill="none" stroke="#525252" stroke-width="1.2" stroke-dasharray="7 5"/>
+<text x="10" y="18.5" font-size="12.5" fill="#393939">Outside the</text>
+<text x="10" y="33.5" font-size="12.5" fill="#393939">trust boundary</text>
+<rect x="10" y="57" width="84" height="46" rx="23" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="52" y="76.5" text-anchor="middle">User</text>
+<text x="52" y="93.5" text-anchor="middle">request</text>
+<rect x="10" y="235" width="84" height="46" rx="23" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="52" y="254.5" font-size="13.5" text-anchor="middle">User or</text>
+<text x="52" y="271.5" font-size="13.5" text-anchor="middle">downstream</text>
+<path d="M94 80L117 80" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch08-defense-layers-a)"/>
+<path d="M248 80L271 80" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch08-defense-layers-a)"/>
+<path d="M402 80L425 80" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch08-defense-layers-a)"/>
+<path d="M556 80L579 80" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch08-defense-layers-a)"/>
+<path d="M600 134L600 163Q600 171 592 171L345 171Q337 171 337 179L337 207" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch08-defense-layers-a)"/>
+<rect x="443.125" y="161.5" width="49.75" height="19" fill="#FFFFFF"/>
+<text x="468" y="175.5" font-size="12.5" text-anchor="middle" fill="#393939">Answer</text>
+<path d="M640 134L640 207" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch08-defense-layers-a)"/>
+<path d="M684 208L684 135" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch08-defense-layers-a)"/>
+<rect x="621.75" y="161.5" width="36.5" height="19" fill="#FFFFFF"/>
+<text x="640" y="175.5" font-size="12.5" text-anchor="middle" fill="#393939">Call</text>
+<rect x="659.125" y="161.5" width="49.75" height="19" fill="#FFFFFF"/>
+<text x="684" y="175.5" font-size="12.5" text-anchor="middle" fill="#393939">Result</text>
+<path d="M272 258L95 258" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch08-defense-layers-a)"/>
+<rect x="122.062" y="248.5" width="135.875" height="19" fill="#FFFFFF"/>
+<text x="190" y="262.5" font-size="12.5" text-anchor="middle" fill="#393939">Return after review</text>
+<rect x="10" y="336" width="700" height="50" rx="6" fill="#EDF5FF" stroke="#4589FF" stroke-width="1"/>
+<text x="24" y="365.5" font-size="12" fill="#525252">Layer 7</text>
+<text x="74" y="365.5" font-weight="600">Operational security</text>
+<text x="226" y="365.5" font-size="12.5" fill="#525252">Monitoring, auditing, and response across every layer above</text>
+</svg>

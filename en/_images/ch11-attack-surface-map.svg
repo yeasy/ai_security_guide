@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="406" viewBox="0 0 720 406" id="ch11-attack-surface-map" role="img" aria-labelledby="ch11-attack-surface-map-title ch11-attack-surface-map-desc">
+  <title id="ch11-attack-surface-map-title">Attack surface map for an agent system</title>
+  <desc id="ch11-attack-surface-map-desc">Inputs, context, the agent runtime, tools, and execution connect in sequence, with governance across all of them. Each lists its components and main risks. Circled numbers give the hardening order: tools and execution first, then context and inputs.</desc>
+  <style>
+    #ch11-attack-surface-map { max-width: 100%; height: auto }
+    #ch11-attack-surface-map text { font: 14px Inter, Helvetica, Arial, sans-serif; fill: #161616 }
+    #ch11-attack-surface-map .c { text-anchor: middle }
+    #ch11-attack-surface-map .r { text-anchor: end }
+    #ch11-attack-surface-map .s { font-size: 13px }
+    #ch11-attack-surface-map .g { font-size: 12.5px; fill: #525252 }
+    #ch11-attack-surface-map .z { font-size: 12px; fill: #525252 }
+    #ch11-attack-surface-map .t { font-weight: 600 }
+    #ch11-attack-surface-map .rd { fill: #A2191F }
+    #ch11-attack-surface-map .n { fill: #FFFFFF; stroke: #A8A8A8 }
+    #ch11-attack-surface-map .p { fill: #F7F8FA; stroke: #DDE1E6 }
+    #ch11-attack-surface-map .w { fill: #F7F8FA; stroke: #8D8D8D; stroke-dasharray: 6 4 }
+    #ch11-attack-surface-map .m { fill: #F2F4F8; stroke: #A8A8A8 }
+    #ch11-attack-surface-map .o { fill: #FFFFFF; stroke: #A8A8A8; stroke-dasharray: 4 3 }
+    #ch11-attack-surface-map .b { fill: #EDF5FF; stroke: #4589FF }
+    #ch11-attack-surface-map .x { fill: #FFF1F1; stroke: #FA4D56 }
+    #ch11-attack-surface-map .xo { fill: #FFFFFF; stroke: #FA4D56 }
+    #ch11-attack-surface-map .e { fill: none; stroke: #8D8D8D; stroke-width: 1.2 }
+    #ch11-attack-surface-map .d { stroke-dasharray: 5 4 }
+    #ch11-attack-surface-map .er { stroke: #FA4D56; stroke-width: 1.4 }
+    #ch11-attack-surface-map .eb { stroke: #4589FF }
+    #ch11-attack-surface-map .f { fill: none; stroke: #DDE1E6 }
+  </style>
+  <defs>
+    <marker id="ch11-attack-surface-map-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5Z" fill="#8D8D8D"/></marker>
+    <marker id="ch11-attack-surface-map-ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5Z" fill="#FA4D56"/></marker>
+    <marker id="ch11-attack-surface-map-ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5Z" fill="#4589FF"/></marker>
+  </defs>
+  <rect width="720" height="406" fill="#FFFFFF"/>
+  <rect class="n" x="14" y="16" width="128" height="224" rx="6"/>
+  <text class="c t" x="78" y="41.8">Inputs</text>
+  <path class="f" d="M24 54L132 54"/>
+  <text class="c s" x="78" y="82.8">User input, files</text>
+  <text class="c s" x="78" y="101.8">Web pages, email</text>
+  <text class="c s" x="78" y="120.8">Voice, images</text>
+  <rect class="x" x="20" y="140" width="116" height="92" rx="4"/>
+  <text class="c s" x="78" y="171.8">Injection</text>
+  <text class="c s" x="78" y="190.8">Adversarial input</text>
+  <text class="c s" x="78" y="209.8">Context overload</text>
+  <circle cx="128" cy="30" r="9" fill="#FFFFFF" stroke="#525252"/>
+  <text class="c z t" x="128" y="34.3">2</text>
+  <rect class="n" x="155" y="16" width="128" height="224" rx="6"/>
+  <text class="c t" x="219" y="41.8">Context</text>
+  <path class="f" d="M165 54L273 54"/>
+  <text class="c s" x="219" y="82.8">System prompt</text>
+  <text class="c s" x="219" y="101.8">History, memory</text>
+  <text class="c s" x="219" y="120.8">Retrieval, cache</text>
+  <rect class="x" x="161" y="140" width="116" height="92" rx="4"/>
+  <text class="c s" x="219" y="162.3">Poisoned memory</text>
+  <text class="c s" x="219" y="181.3">Poisoned results</text>
+  <text class="c s" x="219" y="200.3">Prompt leaks</text>
+  <text class="c s" x="219" y="219.3">Session crosstalk</text>
+  <circle cx="269" cy="30" r="9" fill="#FFFFFF" stroke="#525252"/>
+  <text class="c z t" x="269" y="34.3">2</text>
+  <path class="e" d="M142 37L155 37" marker-end="url(#ch11-attack-surface-map-a)"/>
+  <rect class="n" x="296" y="16" width="128" height="224" rx="6"/>
+  <text class="c t" x="360" y="41.8">Agent runtime</text>
+  <path class="f" d="M306 54L414 54"/>
+  <text class="c s" x="360" y="92.3">Plans, reasons</text>
+  <text class="c s" x="360" y="111.3">Memory, dispatch</text>
+  <rect class="x" x="302" y="140" width="116" height="92" rx="4"/>
+  <text class="c s" x="360" y="181.3">Risks meet and</text>
+  <text class="c s" x="360" y="200.3">amplify here</text>
+  <path class="e" d="M283 37L296 37" marker-end="url(#ch11-attack-surface-map-a)"/>
+  <rect class="n" x="437" y="16" width="128" height="224" rx="6"/>
+  <text class="c t" x="501" y="41.8">Tools</text>
+  <path class="f" d="M447 54L555 54"/>
+  <text class="c s" x="501" y="82.8">Function calls</text>
+  <text class="c s" x="501" y="101.8">MCP servers</text>
+  <text class="c s" x="501" y="120.8">Plugins, APIs</text>
+  <rect class="x" x="443" y="140" width="116" height="92" rx="4"/>
+  <text class="c s" x="501" y="162.3">Invalid arguments</text>
+  <text class="c s" x="501" y="181.3">Excess access</text>
+  <text class="c s" x="501" y="200.3">Injected results</text>
+  <text class="c s" x="501" y="219.3">Supply chain</text>
+  <circle cx="551" cy="30" r="9" fill="#FFFFFF" stroke="#525252"/>
+  <text class="c z t" x="551" y="34.3">1</text>
+  <path class="e" d="M424 37L437 37" marker-end="url(#ch11-attack-surface-map-a)"/>
+  <rect class="n" x="578" y="16" width="128" height="224" rx="6"/>
+  <text class="c t" x="642" y="41.8">Execution</text>
+  <path class="f" d="M588 54L696 54"/>
+  <text class="c s" x="642" y="82.8">Shell, databases</text>
+  <text class="c s" x="642" y="101.8">Files, network</text>
+  <text class="c s" x="642" y="120.8">Email, payments</text>
+  <rect class="x" x="584" y="140" width="116" height="92" rx="4"/>
+  <text class="c s" x="642" y="162.3">Data destruction</text>
+  <text class="c s" x="642" y="181.3">Data leaks</text>
+  <text class="c s" x="642" y="200.3">Exhaustion</text>
+  <text class="c s" x="642" y="219.3">Lateral movement</text>
+  <circle cx="692" cy="30" r="9" fill="#FFFFFF" stroke="#525252"/>
+  <text class="c z t" x="692" y="34.3">1</text>
+  <path class="e" d="M565 37L578 37" marker-end="url(#ch11-attack-surface-map-a)"/>
+  <rect class="n" x="14" y="254" width="692" height="58" rx="6"/>
+  <text class="c t" x="70" y="287.8">Governance</text>
+  <text class="c s" x="262" y="278.3">Approvals, audit, alerts, rollback</text>
+  <text class="c s" x="262" y="297.3">Policy versions, release gates</text>
+  <rect class="x" x="420" y="261" width="279" height="44" rx="4"/>
+  <text class="c s" x="559" y="278.3">Missing logs, bypassed approvals</text>
+  <text class="c s" x="559" y="297.3">Test gaps, failed recovery</text>
+  <rect class="b" x="14" y="326" width="692" height="42" rx="6"/>
+  <text class="c s" x="360" y="351.8">Controls: source labels, least privilege, approval gates, audit trails, isolated replay, regression tests</text>
+  <rect class="x" x="14" y="383" width="22" height="14" rx="3"/>
+  <text class="g" x="42" y="394.4">Main risks</text>
+  <rect class="b" x="124.875" y="383" width="22" height="14" rx="3"/>
+  <text class="g" x="152.875" y="394.4">Controls</text>
+  <circle cx="220" cy="390" r="9" fill="#FFFFFF" stroke="#525252"/>
+  <text class="c z t" x="220" y="394.3">1</text>
+  <circle cx="242" cy="390" r="9" fill="#FFFFFF" stroke="#525252"/>
+  <text class="c z t" x="242" y="394.3">2</text>
+  <text class="g" x="258" y="394.4">Hardening order</text>
+</svg>

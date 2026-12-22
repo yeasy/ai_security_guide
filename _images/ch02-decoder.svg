@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 376" width="720" height="376" role="img" aria-labelledby="ch02-decoder-t ch02-decoder-d" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="14" fill="#161616">
+<title id="ch02-decoder-t">Transformer 解码器架构</title>
+<desc id="ch02-decoder-d">已有的 Token 序列先经词嵌入转为向量，再加上位置编码，进入重复 N 次的解码器层。每层依次是掩码自注意力、残差与归一化、前馈网络、残差与归一化，残差连接绕过自注意力和前馈网络。掩码自注意力只看自身和之前的 Token，不区分指令与数据。最后由输出层预测下一个 Token，追加到序列末尾后继续生成。</desc>
+<defs><marker id="ch02-decoder-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5z" fill="#8D8D8D"/></marker><marker id="ch02-decoder-r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5z" fill="#FA4D56"/></marker></defs>
+<rect width="720" height="376" fill="#FFFFFF"/>
+<rect x="28" y="20" width="164" height="58" rx="29" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="110" y="45" text-anchor="middle">Token 序列</text>
+<text x="110" y="63" font-size="12.5" text-anchor="middle" fill="#525252">提示词与已生成的内容</text>
+<rect x="28" y="128" width="164" height="58" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="110" y="153" text-anchor="middle">词嵌入</text>
+<text x="110" y="171" font-size="12.5" text-anchor="middle" fill="#525252">转为向量</text>
+<rect x="28" y="236" width="164" height="58" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="110" y="261" text-anchor="middle">位置编码</text>
+<text x="110" y="279" font-size="12.5" text-anchor="middle" fill="#525252">加入顺序信息</text>
+<path d="M110 78L110 127" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch02-decoder-a)"/>
+<path d="M110 186L110 235" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch02-decoder-a)"/>
+<rect x="220" y="10" width="282" height="322" rx="8" fill="#F7F8FA" stroke="#DDE1E6" stroke-width="1"/>
+<text x="361" y="34" font-weight="600" text-anchor="middle">解码器层（重复 N 次）</text>
+<rect x="238" y="48" width="196" height="38" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="336" y="72" text-anchor="middle">残差与归一化</text>
+<rect x="238" y="110" width="196" height="38" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="336" y="134" text-anchor="middle">前馈网络</text>
+<rect x="238" y="172" width="196" height="38" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="336" y="196" text-anchor="middle">残差与归一化</text>
+<rect x="238" y="234" width="196" height="72" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="336" y="257" text-anchor="middle">掩码自注意力</text>
+<text x="336" y="275" font-size="12.5" text-anchor="middle" fill="#525252">只看自身和之前的 Token</text>
+<text x="336" y="293" font-size="12.5" text-anchor="middle" fill="#525252">不区分指令与数据</text>
+<path d="M192 265L199 265Q206 265 206 273L206 312Q206 320 214 320L328 320Q336 320 336 313.5L336 307" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch02-decoder-a)"/>
+<path d="M336 234L336 211" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch02-decoder-a)"/>
+<path d="M336 172L336 149" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch02-decoder-a)"/>
+<path d="M336 110L336 87" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch02-decoder-a)"/>
+<path d="M336 320L460 320Q468 320 468 312L468 199Q468 191 460 191L435 191" fill="none" stroke="#8D8D8D" stroke-width="1.2" stroke-dasharray="4 3" marker-end="url(#ch02-decoder-a)"/>
+<rect x="449.5" y="245" width="37" height="21" fill="#F7F8FA"/>
+<text x="468" y="260" font-size="12.5" text-anchor="middle" fill="#393939">残差</text>
+<path d="M336 160L460 160Q468 160 468 152L468 75Q468 67 460 67L435 67" fill="none" stroke="#8D8D8D" stroke-width="1.2" stroke-dasharray="4 3" marker-end="url(#ch02-decoder-a)"/>
+<rect x="449.5" y="103" width="37" height="21" fill="#F7F8FA"/>
+<text x="468" y="118" font-size="12.5" text-anchor="middle" fill="#393939">残差</text>
+<path d="M434 58L539 58" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch02-decoder-a)"/>
+<rect x="540" y="29" width="170" height="58" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="625" y="54" text-anchor="middle">输出层</text>
+<text x="625" y="72" font-size="12.5" text-anchor="middle" fill="#525252">计算各 Token 的概率</text>
+<rect x="540" y="236" width="170" height="58" rx="29" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="625" y="270" text-anchor="middle">下一个 Token</text>
+<path d="M625 87L625 235" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch02-decoder-a)"/>
+<path d="M625 294L625 352Q625 360 617 360L19 360Q11 360 11 352L11 57Q11 49 19 49L27 49" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch02-decoder-a)"/>
+<rect x="280" y="349.5" width="162" height="21" fill="#FFFFFF"/>
+<text x="361" y="364.5" font-size="12.5" text-anchor="middle" fill="#393939">追加到序列末尾，继续生成</text>
+</svg>

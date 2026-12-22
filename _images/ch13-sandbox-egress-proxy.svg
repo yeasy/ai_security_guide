@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="292" viewBox="0 0 720 292" id="ch13-sandbox-egress-proxy" role="img" aria-labelledby="ch13-sandbox-egress-proxy-title ch13-sandbox-egress-proxy-desc">
+  <title id="ch13-sandbox-egress-proxy-title">沙箱网络出口的代理模型</title>
+  <desc id="ch13-sandbox-egress-proxy-desc">沙箱内的命令没有直接出网的路由，唯一出口是沙箱外的宿主侧代理。代理按域名白名单判断：在名单内则放行，必要时注入凭据；不在名单内则拒绝或转人工确认。出站请求写入审计日志。</desc>
+  <style>
+    #ch13-sandbox-egress-proxy { max-width: 100%; height: auto }
+    #ch13-sandbox-egress-proxy text { font: 14px PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif; fill: #161616 }
+    #ch13-sandbox-egress-proxy .c { text-anchor: middle }
+    #ch13-sandbox-egress-proxy .r { text-anchor: end }
+    #ch13-sandbox-egress-proxy .s { font-size: 13px }
+    #ch13-sandbox-egress-proxy .g { font-size: 12.5px; fill: #525252 }
+    #ch13-sandbox-egress-proxy .z { font-size: 12px; fill: #525252 }
+    #ch13-sandbox-egress-proxy .t { font-weight: 600 }
+    #ch13-sandbox-egress-proxy .rd { fill: #A2191F }
+    #ch13-sandbox-egress-proxy .n { fill: #FFFFFF; stroke: #A8A8A8 }
+    #ch13-sandbox-egress-proxy .p { fill: #F7F8FA; stroke: #DDE1E6 }
+    #ch13-sandbox-egress-proxy .w { fill: #F7F8FA; stroke: #8D8D8D; stroke-dasharray: 6 4 }
+    #ch13-sandbox-egress-proxy .m { fill: #F2F4F8; stroke: #A8A8A8 }
+    #ch13-sandbox-egress-proxy .o { fill: #FFFFFF; stroke: #A8A8A8; stroke-dasharray: 4 3 }
+    #ch13-sandbox-egress-proxy .b { fill: #EDF5FF; stroke: #4589FF }
+    #ch13-sandbox-egress-proxy .x { fill: #FFF1F1; stroke: #FA4D56 }
+    #ch13-sandbox-egress-proxy .xo { fill: #FFFFFF; stroke: #FA4D56 }
+    #ch13-sandbox-egress-proxy .e { fill: none; stroke: #8D8D8D; stroke-width: 1.2 }
+    #ch13-sandbox-egress-proxy .d { stroke-dasharray: 5 4 }
+    #ch13-sandbox-egress-proxy .er { stroke: #FA4D56; stroke-width: 1.4 }
+    #ch13-sandbox-egress-proxy .eb { stroke: #4589FF }
+    #ch13-sandbox-egress-proxy .f { fill: none; stroke: #DDE1E6 }
+  </style>
+  <defs>
+    <marker id="ch13-sandbox-egress-proxy-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5Z" fill="#8D8D8D"/></marker>
+    <marker id="ch13-sandbox-egress-proxy-ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5Z" fill="#FA4D56"/></marker>
+    <marker id="ch13-sandbox-egress-proxy-ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5Z" fill="#4589FF"/></marker>
+  </defs>
+  <rect width="720" height="292" fill="#FFFFFF"/>
+  <rect class="w" x="14" y="92" width="176" height="126" rx="8"/>
+  <text class="t" x="28" y="114">沙箱</text>
+  <rect class="n" x="28" y="128" width="148" height="64" rx="6"/>
+  <text class="c t" x="102" y="155.3">智能体执行的命令</text>
+  <text class="c s" x="102" y="174.3">及其子进程</text>
+  <rect class="m" x="576" y="14" width="130" height="40" rx="6"/>
+  <text class="c t" x="641" y="38.8">外部网络</text>
+  <path class="e er d" d="M140 128L140 41Q140 34 147 34L576 34" marker-end="url(#ch13-sandbox-egress-proxy-ar)"/>
+  <circle cx="140" cy="92" r="9" fill="#FFFFFF" stroke="#FA4D56" stroke-width="1.5"/><path d="M136.5 88.5L143.5 95.5M143.5 88.5L136.5 95.5" stroke="#FA4D56" stroke-width="1.8" stroke-linecap="round"/>
+  <text class="s" x="154" y="80.6">没有直接出网的路由</text>
+  <path class="e" d="M176 160L258 160" marker-end="url(#ch13-sandbox-egress-proxy-a)"/>
+  <text class="c s" x="224" y="153.6">唯一出口</text>
+  <rect class="b" x="258" y="128" width="122" height="64" rx="6"/>
+  <text class="c t" x="319" y="155.3">宿主侧代理</text>
+  <text class="c s" x="319" y="174.3">在沙箱之外</text>
+  <path class="e" d="M380 160L406 160" marker-end="url(#ch13-sandbox-egress-proxy-a)"/>
+  <path class="b" d="M422 126H526L542 160L526 194H422L406 160Z"/>
+  <text class="c t" x="474" y="155.3">目标域名</text>
+  <text class="c t" x="474" y="174.3">在白名单内？</text>
+  <rect class="n" x="576" y="96" width="130" height="52" rx="6"/>
+  <text class="c t" x="641" y="117.3">放行</text>
+  <text class="c s" x="641" y="136.3">必要时注入凭据</text>
+  <rect class="x" x="576" y="174" width="130" height="52" rx="6"/>
+  <text class="c t" x="641" y="195.3">拒绝，</text>
+  <text class="c t" x="641" y="214.3">或转人工确认</text>
+  <path class="e" d="M534 143L551 143Q556 143 556 138L556 127Q556 122 561 122L576 122" marker-end="url(#ch13-sandbox-egress-proxy-a)"/>
+  <path class="e er" d="M534 177L551 177Q556 177 556 182L556 195Q556 200 561 200L576 200" marker-end="url(#ch13-sandbox-egress-proxy-ar)"/>
+  <text class="r s" x="552" y="117.6">是</text>
+  <text class="r s" x="552" y="214.6">否</text>
+  <path class="e" d="M641 96L641 54" marker-end="url(#ch13-sandbox-egress-proxy-a)"/>
+  <path class="n" d="M258 240A61 8 0 0 1 380 240V272A61 8 0 0 1 258 272Z"/>
+  <path class="n" style="fill:none" d="M258 240A61 8 0 0 0 380 240"/>
+  <text class="c t" x="319" y="265.8">出站审计日志</text>
+  <path class="e" d="M318 192L318 232" marker-end="url(#ch13-sandbox-egress-proxy-a)"/>
+  <text class="s" x="326" y="216.6">记录</text>
+</svg>

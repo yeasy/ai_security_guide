@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 232" width="720" height="232" role="img" aria-labelledby="ch04-attack-surface-t ch04-attack-surface-d" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" fill="#161616">
+<title id="ch04-attack-surface-t">Attack surfaces of an LLM application</title>
+<desc id="ch04-attack-surface-d">The user-side attack surface covers chat input, file uploads, and API calls, all submitted by users. The data-side attack surface covers knowledge bases, search results, third-party APIs, and email and calendars, all read by the application. Inputs from both sides reach the model during inference.</desc>
+<defs><marker id="ch04-attack-surface-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5z" fill="#8D8D8D"/></marker><marker id="ch04-attack-surface-r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5z" fill="#FA4D56"/></marker></defs>
+<rect width="720" height="232" fill="#FFFFFF"/>
+<rect x="10" y="10" width="180" height="212" rx="8" fill="#F7F8FA" stroke="#DDE1E6" stroke-width="1"/>
+<text x="100" y="34" font-weight="600" text-anchor="middle">User side</text>
+<rect x="24" y="46" width="152" height="46" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="100" y="74" text-anchor="middle">Chat input</text>
+<rect x="24" y="104" width="152" height="46" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="100" y="132" text-anchor="middle">File uploads</text>
+<rect x="24" y="162" width="152" height="46" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="100" y="190" text-anchor="middle">API calls</text>
+<rect x="530" y="10" width="180" height="212" rx="8" fill="#F7F8FA" stroke="#DDE1E6" stroke-width="1"/>
+<text x="620" y="34" font-weight="600" text-anchor="middle">Data side</text>
+<rect x="544" y="46" width="152" height="36" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="620" y="69" text-anchor="middle">Knowledge bases</text>
+<rect x="544" y="90" width="152" height="36" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="620" y="113" text-anchor="middle">Search results</text>
+<rect x="544" y="134" width="152" height="36" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="620" y="157" text-anchor="middle">Third-party APIs</text>
+<rect x="544" y="178" width="152" height="36" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="620" y="201" text-anchor="middle">Email and calendar</text>
+<rect x="280" y="10" width="160" height="212" rx="8" fill="#F7F8FA" stroke="#DDE1E6" stroke-width="1"/>
+<text x="360" y="34" font-weight="600" text-anchor="middle">LLM application</text>
+<rect x="292" y="84" width="136" height="64" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="360" y="121" font-weight="600" text-anchor="middle">Model inference</text>
+<text x="360" y="178" font-size="12.5" text-anchor="middle">Any entry point may</text>
+<text x="360" y="196" font-size="12.5" text-anchor="middle">carry malicious text</text>
+<path d="M190 116L291 116" fill="none" stroke="#FA4D56" stroke-width="1.8" marker-end="url(#ch04-attack-surface-r)"/>
+<text x="235" y="106.5" font-size="12.5" text-anchor="middle" fill="#A2191F">Submitted</text>
+<path d="M530 116L429 116" fill="none" stroke="#FA4D56" stroke-width="1.8" marker-end="url(#ch04-attack-surface-r)"/>
+<text x="485" y="106.5" font-size="12.5" text-anchor="middle" fill="#A2191F">Read by app</text>
+</svg>

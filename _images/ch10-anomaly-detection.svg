@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 322" width="720" height="322" role="img" aria-labelledby="ch10-anomaly-detection-t ch10-anomaly-detection-d" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="14" fill="#161616">
+<title id="ch10-anomaly-detection-t">三类异常检测方法</title>
+<desc id="ch10-anomaly-detection-d">同一份监控数据可以交给三类方法。基于规则的检测看指标是否满足预定义条件，请求数过少时不评估。基于统计的检测比较当前值与历史基线，Z-score 大于 3 视为异常，历史不足时记为无法判定，不算正常。基于 ML 的检测先做特征工程，再由异常检测模型给出异常评分。满足条件、偏离基线或评分过高时触发告警。</desc>
+<defs><marker id="ch10-anomaly-detection-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5z" fill="#8D8D8D"/></marker><marker id="ch10-anomaly-detection-r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5z" fill="#FA4D56"/></marker></defs>
+<rect width="720" height="322" fill="#FFFFFF"/>
+<rect x="10" y="12" width="56" height="298" rx="10" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="38" y="156.5" text-anchor="middle">监控</text>
+<text x="38" y="175.5" text-anchor="middle">数据</text>
+<rect x="646" y="12" width="64" height="298" rx="10" fill="#EDF5FF" stroke="#4589FF" stroke-width="1"/>
+<text x="678" y="166" font-weight="600" text-anchor="middle">告警</text>
+<rect x="100" y="12" width="510" height="94" rx="8" fill="#F7F8FA" stroke="#DDE1E6" stroke-width="1"/>
+<text x="112" y="34" font-weight="600">基于规则</text>
+<text x="180" y="34" font-size="12.5" fill="#525252">请求数过少时不评估</text>
+<path d="M66 74L113 74" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch10-anomaly-detection-a)"/>
+<rect x="114" y="52" width="250" height="44" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="239" y="70.5" text-anchor="middle">各项指标</text>
+<text x="239" y="87.5" font-size="12.5" text-anchor="middle" fill="#525252">拒绝率、请求量等</text>
+<path d="M364 74L399 74" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch10-anomaly-detection-a)"/>
+<path d="M416 52H580L596 74L580 96H416L400 74Z" fill="#EDF5FF" stroke="#4589FF" stroke-width="1"/>
+<text x="498" y="79" text-anchor="middle">满足预定义条件？</text>
+<path d="M596 74L645 74" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch10-anomaly-detection-a)"/>
+<text x="628" y="67.5" font-size="12" text-anchor="middle" fill="#393939">是</text>
+<rect x="100" y="114" width="510" height="94" rx="8" fill="#F7F8FA" stroke="#DDE1E6" stroke-width="1"/>
+<text x="112" y="136" font-weight="600">基于统计</text>
+<text x="180" y="136" font-size="12.5" fill="#525252">历史不足时记为“无法判定”，不算正常</text>
+<path d="M66 176L113 176" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch10-anomaly-detection-a)"/>
+<rect x="114" y="154" width="250" height="44" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="239" y="172.5" text-anchor="middle">当前值与历史基线</text>
+<text x="239" y="189.5" font-size="12.5" text-anchor="middle" fill="#525252">均值与标准差</text>
+<path d="M364 176L399 176" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch10-anomaly-detection-a)"/>
+<path d="M416 154H580L596 176L580 198H416L400 176Z" fill="#EDF5FF" stroke="#4589FF" stroke-width="1"/>
+<text x="498" y="181" text-anchor="middle">Z-score &gt; 3？</text>
+<path d="M596 176L645 176" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch10-anomaly-detection-a)"/>
+<text x="628" y="169.5" font-size="12" text-anchor="middle" fill="#393939">是</text>
+<rect x="100" y="216" width="510" height="94" rx="8" fill="#F7F8FA" stroke="#DDE1E6" stroke-width="1"/>
+<text x="112" y="238" font-weight="600">基于 ML</text>
+<text x="174.26" y="238" font-size="12.5" fill="#525252">据异常评分决定是否告警</text>
+<path d="M66 278L113 278" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch10-anomaly-detection-a)"/>
+<rect x="114" y="256" width="116" height="44" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="172" y="283" text-anchor="middle">特征工程</text>
+<rect x="248" y="256" width="116" height="44" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="306" y="283" text-anchor="middle">异常检测模型</text>
+<path d="M230 278L247 278" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch10-anomaly-detection-a)"/>
+<path d="M364 278L399 278" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch10-anomaly-detection-a)"/>
+<path d="M416 256H580L596 278L580 300H416L400 278Z" fill="#EDF5FF" stroke="#4589FF" stroke-width="1"/>
+<text x="498" y="283" text-anchor="middle">异常评分过高？</text>
+<path d="M596 278L645 278" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch10-anomaly-detection-a)"/>
+<text x="628" y="271.5" font-size="12" text-anchor="middle" fill="#393939">是</text>
+</svg>

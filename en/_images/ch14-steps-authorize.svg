@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="553" viewBox="0 0 720 553" id="ch14-steps-authorize" role="img" aria-labelledby="ch14-steps-authorize-title ch14-steps-authorize-desc">
+  <title id="ch14-steps-authorize-title">Request authorization and action planning</title>
+  <desc id="ch14-steps-authorize-desc">The request and identity reach the runtime, which sets up task authorization and a session, reads events from the log, and sends the request and variable table to the planning model. The model returns an action template. The runtime fills in arguments and decides. For ASK, it shows the user the actual arguments and side effects. Allowed or approved calls go to step 6. Denied or rejected calls are not run and go to step 10.</desc>
+  <style>
+    #ch14-steps-authorize { max-width: 100%; height: auto }
+    #ch14-steps-authorize text { font: 14px Inter, Helvetica, Arial, sans-serif; fill: #161616 }
+    #ch14-steps-authorize .c { text-anchor: middle }
+    #ch14-steps-authorize .r { text-anchor: end }
+    #ch14-steps-authorize .s { font-size: 13px }
+    #ch14-steps-authorize .g { font-size: 12.5px; fill: #525252 }
+    #ch14-steps-authorize .z { font-size: 12px; fill: #525252 }
+    #ch14-steps-authorize .t { font-weight: 600 }
+    #ch14-steps-authorize .rd { fill: #A2191F }
+    #ch14-steps-authorize .n { fill: #FFFFFF; stroke: #A8A8A8 }
+    #ch14-steps-authorize .p { fill: #F7F8FA; stroke: #DDE1E6 }
+    #ch14-steps-authorize .w { fill: #F7F8FA; stroke: #8D8D8D; stroke-dasharray: 6 4 }
+    #ch14-steps-authorize .m { fill: #F2F4F8; stroke: #A8A8A8 }
+    #ch14-steps-authorize .o { fill: #FFFFFF; stroke: #A8A8A8; stroke-dasharray: 4 3 }
+    #ch14-steps-authorize .b { fill: #EDF5FF; stroke: #4589FF }
+    #ch14-steps-authorize .x { fill: #FFF1F1; stroke: #FA4D56 }
+    #ch14-steps-authorize .xo { fill: #FFFFFF; stroke: #FA4D56 }
+    #ch14-steps-authorize .e { fill: none; stroke: #8D8D8D; stroke-width: 1.2 }
+    #ch14-steps-authorize .d { stroke-dasharray: 5 4 }
+    #ch14-steps-authorize .er { stroke: #FA4D56; stroke-width: 1.4 }
+    #ch14-steps-authorize .eb { stroke: #4589FF }
+    #ch14-steps-authorize .f { fill: none; stroke: #DDE1E6 }
+  </style>
+  <defs>
+    <marker id="ch14-steps-authorize-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5Z" fill="#8D8D8D"/></marker>
+    <marker id="ch14-steps-authorize-ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5Z" fill="#FA4D56"/></marker>
+    <marker id="ch14-steps-authorize-ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5Z" fill="#4589FF"/></marker>
+  </defs>
+  <rect width="720" height="553" fill="#FFFFFF"/>
+  <rect class="p" x="14" y="327" width="692" height="132" rx="8"/>
+  <path d="M62 50V459" fill="none" stroke="#C6C6C6"/>
+  <path d="M262 50V459" fill="none" stroke="#C6C6C6"/>
+  <path d="M464 50V459" fill="none" stroke="#C6C6C6"/>
+  <path d="M646 50V459" fill="none" stroke="#C6C6C6"/>
+  <rect class="n" x="18" y="14" width="88" height="36" rx="5"/>
+  <text class="c t" x="62" y="36.8">User</text>
+  <rect class="n" x="214" y="14" width="96" height="36" rx="5"/>
+  <text class="c t" x="262" y="36.8">Runtime</text>
+  <rect class="n" x="412" y="14" width="104" height="36" rx="5"/>
+  <text class="c t" x="464" y="36.8">Session log</text>
+  <rect class="n" x="586" y="14" width="120" height="36" rx="5"/>
+  <text class="c t" x="646" y="36.8">Planning model</text>
+  <rect x="87.28" y="65" width="149.44" height="18" fill="#FFFFFF"/>
+  <text class="c s" x="162" y="78.6">1 Request and identity</text>
+  <path class="e" d="M64 84L260 84" marker-end="url(#ch14-steps-authorize-a)"/>
+  <rect x="284.738" y="99" width="156.525" height="18" fill="#FFFFFF"/>
+  <text class="c s" x="363" y="112.6">Set up task and session</text>
+  <path class="e" d="M264 118L462 118" marker-end="url(#ch14-steps-authorize-a)"/>
+  <rect x="289.873" y="133" width="146.255" height="18" fill="#FFFFFF"/>
+  <text class="c s" x="363" y="146.6">2 Read slice of events</text>
+  <path class="e" d="M264 152L462 152" marker-end="url(#ch14-steps-authorize-a)"/>
+  <rect x="277.652" y="167" width="170.695" height="18" fill="#FFFFFF"/>
+  <text class="c s" x="363" y="180.6">Events, provenance labels</text>
+  <path class="e d" d="M462 186L264 186" marker-end="url(#ch14-steps-authorize-a)"/>
+  <rect x="270.21" y="201" width="185.58" height="18" fill="#FFFFFF"/>
+  <text class="c s" x="363" y="214.6">3 Request and variable table</text>
+  <path class="e" d="M264 220L644 220" marker-end="url(#ch14-steps-authorize-a)"/>
+  <rect x="309.892" y="235" width="106.215" height="18" fill="#FFFFFF"/>
+  <text class="c s" x="363" y="248.6">Action template</text>
+  <path class="e d" d="M644 254L264 254" marker-end="url(#ch14-steps-authorize-a)"/>
+  <rect class="b" x="142" y="268" width="240" height="49" rx="5"/>
+  <text class="c t" x="262" y="287.8">4 Fill in arguments,</text>
+  <text class="c t" x="262" y="306.8">decide ALLOW, ASK, or DENY</text>
+  <rect x="24" y="334" width="57.7174" height="18" fill="#F7F8FA"/>
+  <text class="t" x="26" y="347">If ASK</text>
+  <rect x="76.6525" y="360" width="170.695" height="18" fill="#F7F8FA"/>
+  <text class="c s" x="162" y="373.6">5 Arguments, side effects</text>
+  <path class="e" d="M260 379L64 379" marker-end="url(#ch14-steps-authorize-a)"/>
+  <rect x="100.215" y="394" width="123.57" height="18" fill="#F7F8FA"/>
+  <text class="c s" x="162" y="407.6">Approve or reject</text>
+  <path class="e d" d="M64 413L260 413" marker-end="url(#ch14-steps-authorize-a)"/>
+  <rect x="286.33" y="428" width="153.34" height="18" fill="#F7F8FA"/>
+  <text class="c s" x="363" y="441.6">Log digest and decision</text>
+  <path class="e" d="M264 447L462 447" marker-end="url(#ch14-steps-authorize-a)"/>
+  <path class="e" d="M206 459L206 493" marker-end="url(#ch14-steps-authorize-a)"/>
+  <path class="e er" d="M318 459L318 469Q318 476 325 476L523 476Q530 476 530 483L530 493" marker-end="url(#ch14-steps-authorize-ar)"/>
+  <rect class="n" x="96" y="493" width="220" height="46" rx="6"/>
+  <text class="c t" x="206" y="511.3">ALLOW or approved</text>
+  <text class="c s" x="206" y="530.3">Go to step 6</text>
+  <rect class="x" x="420" y="493" width="220" height="46" rx="6"/>
+  <text class="c t" x="530" y="511.3">DENY or rejected</text>
+  <text class="c s" x="530" y="530.3">Not run, go to step 10</text>
+</svg>

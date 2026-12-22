@@ -1,0 +1,216 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="890" viewBox="0 0 720 890" id="ch14-reference-architecture" role="img" aria-labelledby="ch14-reference-architecture-title ch14-reference-architecture-desc">
+  <title id="ch14-reference-architecture-title">智能体参考架构：多轮闭环与安全边界</title>
+  <desc id="ch14-reference-architecture-desc">十二个运行步骤分为三个阶段。授权与规划：身份与任务授权、上下文组装、规划模型、参数绑定与策略、人工确认。执行与隔离：先记意图再执行、凭据与出站网关、隔离模型、类型校验与值存储。循环与结束：更新状态并判定停止、答复模型、出口检查与终态提交。不停止时回到上下文组装。策略拒绝、人工否决与结束提议都转入第 10 步。上方是供应链准入、工具注册表、记忆知识库与配置、会话事件日志。红色箭头是不可信内容的流向。</desc>
+  <style>
+    #ch14-reference-architecture { max-width: 100%; height: auto }
+    #ch14-reference-architecture text { font: 14px PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif; fill: #161616 }
+    #ch14-reference-architecture .c { text-anchor: middle }
+    #ch14-reference-architecture .r { text-anchor: end }
+    #ch14-reference-architecture .s { font-size: 13px }
+    #ch14-reference-architecture .g { font-size: 12.5px; fill: #525252 }
+    #ch14-reference-architecture .z { font-size: 12px; fill: #525252 }
+    #ch14-reference-architecture .t { font-weight: 600 }
+    #ch14-reference-architecture .rd { fill: #A2191F }
+    #ch14-reference-architecture .n { fill: #FFFFFF; stroke: #A8A8A8 }
+    #ch14-reference-architecture .p { fill: #F7F8FA; stroke: #DDE1E6 }
+    #ch14-reference-architecture .w { fill: #F7F8FA; stroke: #8D8D8D; stroke-dasharray: 6 4 }
+    #ch14-reference-architecture .m { fill: #F2F4F8; stroke: #A8A8A8 }
+    #ch14-reference-architecture .o { fill: #FFFFFF; stroke: #A8A8A8; stroke-dasharray: 4 3 }
+    #ch14-reference-architecture .b { fill: #EDF5FF; stroke: #4589FF }
+    #ch14-reference-architecture .x { fill: #FFF1F1; stroke: #FA4D56 }
+    #ch14-reference-architecture .xo { fill: #FFFFFF; stroke: #FA4D56 }
+    #ch14-reference-architecture .e { fill: none; stroke: #8D8D8D; stroke-width: 1.2 }
+    #ch14-reference-architecture .d { stroke-dasharray: 5 4 }
+    #ch14-reference-architecture .er { stroke: #FA4D56; stroke-width: 1.4 }
+    #ch14-reference-architecture .eb { stroke: #4589FF }
+    #ch14-reference-architecture .f { fill: none; stroke: #DDE1E6 }
+  </style>
+  <defs>
+    <marker id="ch14-reference-architecture-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5Z" fill="#8D8D8D"/></marker>
+    <marker id="ch14-reference-architecture-ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5Z" fill="#FA4D56"/></marker>
+    <marker id="ch14-reference-architecture-ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5Z" fill="#4589FF"/></marker>
+  </defs>
+  <rect width="720" height="890" fill="#FFFFFF"/>
+  <rect class="p" x="14" y="136" width="692" height="248" rx="8"/>
+  <rect class="p" x="14" y="398" width="692" height="250" rx="8"/>
+  <rect class="p" x="14" y="668" width="692" height="144" rx="8"/>
+  <rect class="o" x="36" y="14" width="146" height="84" rx="6"/>
+  <text class="c t" x="109" y="33.8">供应链准入</text>
+  <text class="c g" x="109" y="51.8">审核来源、权限、签名</text>
+  <text class="c g" x="109" y="69.8">固定版本</text>
+  <text class="c g" x="109" y="87.8">变更比对后审批</text>
+  <path class="n" d="M206 22A73 8 0 0 1 352 22V90A73 8 0 0 1 206 90Z"/>
+  <path class="n" style="fill:none" d="M206 22A73 8 0 0 0 352 22"/>
+  <text class="c t" x="279" y="47.8">工具注册表</text>
+  <text class="c g" x="279" y="65.8">只存已批准的版本</text>
+  <text class="c g" x="279" y="83.8">运行时只读并核对</text>
+  <path class="n" d="M376 22A73 8 0 0 1 522 22V90A73 8 0 0 1 376 90Z"/>
+  <path class="n" style="fill:none" d="M376 22A73 8 0 0 0 522 22"/>
+  <text class="c t" x="449" y="47.8">记忆、知识库与配置</text>
+  <text class="c g" x="449" y="65.8">配置只由用户写入</text>
+  <text class="c g" x="449" y="83.8">检索门控写、隔离读</text>
+  <path class="n" d="M546 22A73 8 0 0 1 692 22V90A73 8 0 0 1 546 90Z"/>
+  <path class="n" style="fill:none" d="M546 22A73 8 0 0 0 692 22"/>
+  <text class="c t" x="619" y="47.8">会话事件日志</text>
+  <text class="c g" x="619" y="65.8">仅追加，各步实时写入</text>
+  <text class="c g" x="619" y="83.8">拒绝、幂等键、检查点</text>
+  <path class="e" d="M182 56L206 56" marker-end="url(#ch14-reference-architecture-a)"/>
+  <path class="e d" d="M619 98L619 119Q619 126 612 126L250 126"/>
+  <path class="e d" d="M449 98L449 126"/>
+  <path class="e d" d="M250 98L250 170" marker-end="url(#ch14-reference-architecture-a)"/>
+  <text class="s" x="258" y="116.6">已批准版本</text>
+  <text class="s" x="457" y="116.6">可信配置与引用</text>
+  <text class="s" x="627" y="116.6">状态与变量</text>
+  <text class="c t" x="366" y="156.6">授权与规划（1–5）</text>
+  <rect class="b" x="36" y="170" width="146" height="84" rx="6"/>
+  <text class="c t" x="109" y="189.8">身份与任务授权</text>
+  <text class="c g" x="109" y="207.8">绑定用户、智能体、</text>
+  <text class="c g" x="109" y="225.8">租户与 run_id</text>
+  <text class="c g" x="109" y="243.8">限定任务范围与预算</text>
+  <circle cx="35" cy="171" r="10" fill="#FFFFFF" stroke="#525252"/>
+  <text class="c z t" x="35" y="175.3">1</text>
+  <rect class="b" x="206" y="170" width="146" height="84" rx="6"/>
+  <text class="c t" x="279" y="189.8">上下文组装</text>
+  <text class="c g" x="279" y="207.8">只取变量引用、</text>
+  <text class="c g" x="279" y="225.8">类型与来源标记</text>
+  <text class="c g" x="279" y="243.8">不读原文与派生摘要</text>
+  <circle cx="205" cy="171" r="10" fill="#FFFFFF" stroke="#525252"/>
+  <text class="c z t" x="205" y="175.3">2</text>
+  <rect class="n" x="376" y="170" width="146" height="84" rx="22"/>
+  <text class="c t" x="449" y="189.8">规划模型</text>
+  <text class="c g" x="449" y="207.8">只见引用与获准标量</text>
+  <text class="c g" x="449" y="225.8">输出动作模板</text>
+  <text class="c g" x="449" y="243.8">或结束提议</text>
+  <circle cx="375" cy="171" r="10" fill="#FFFFFF" stroke="#525252"/>
+  <text class="c z t" x="375" y="175.3">3</text>
+  <rect class="b" x="546" y="170" width="146" height="84" rx="6"/>
+  <text class="c t" x="619" y="189.8">参数绑定与策略</text>
+  <text class="c g" x="619" y="207.8">代填实值，按来源判定</text>
+  <text class="c g" x="619" y="225.8">锁定抽取契约</text>
+  <text class="c g" x="619" y="243.8">风险分仅作参考</text>
+  <circle cx="545" cy="171" r="10" fill="#FFFFFF" stroke="#525252"/>
+  <text class="c z t" x="545" y="175.3">4</text>
+  <path class="e" d="M182 212L206 212" marker-end="url(#ch14-reference-architecture-a)"/>
+  <path class="e" d="M352 212L376 212" marker-end="url(#ch14-reference-architecture-a)"/>
+  <path class="e" d="M522 212L546 212" marker-end="url(#ch14-reference-architecture-a)"/>
+  <rect class="n" x="376" y="286" width="146" height="84" rx="42"/>
+  <text class="c t" x="449" y="305.8">人工确认</text>
+  <text class="c g" x="449" y="323.8">展示参数、来源、</text>
+  <text class="c g" x="449" y="341.8">副作用；批准绑定</text>
+  <text class="c g" x="449" y="359.8">参数，改动则重判</text>
+  <circle cx="375" cy="287" r="10" fill="#FFFFFF" stroke="#525252"/>
+  <text class="c z t" x="375" y="291.3">5</text>
+  <circle class="n" cx="515" cy="291" r="11"/><circle cx="515" cy="287.7" r="2.97" fill="#595959"/><path d="M509.28 297.05a5.72 5.5 0 0 1 11.44 0z" fill="#595959"/>
+  <path class="e" d="M592 254L592 321Q592 328 585 328L522 328" marker-end="url(#ch14-reference-architecture-a)"/>
+  <text class="s" x="600" y="304.6">ASK</text>
+  <path class="e" d="M664 254L664 432" marker-end="url(#ch14-reference-architecture-a)"/>
+  <text class="r s" x="656" y="348.6">ALLOW</text>
+  <path class="e" d="M449 370L449 384Q449 391 456 391L585 391Q592 391 592 398L592 432" marker-end="url(#ch14-reference-architecture-a)"/>
+  <text class="c s" x="545" y="380.6">批准</text>
+  <path class="e" d="M562 254L562 263Q562 270 555 270L371 270Q364 270 364 277L364 350"/>
+  <path class="e" d="M410 254L410 270"/>
+  <path class="e" d="M376 350L28 350Q21 350 21 357L21 735Q21 742 28 742L36 742" marker-end="url(#ch14-reference-architecture-a)"/>
+  <text class="c s" x="200" y="344.6">DENY、否决或结束提议：记录后判定</text>
+  <path class="e" d="M60 784L60 791Q60 798 53 798L14 798Q7 798 7 791L7 319Q7 312 14 312L272 312Q279 312 279 305L279 254" marker-end="url(#ch14-reference-architecture-a)"/>
+  <text class="c s" x="150" y="305.6">未结束：继续下一轮</text>
+  <text class="c t" x="366" y="418.6">执行与隔离（6–9）</text>
+  <rect class="b" x="546" y="432" width="146" height="84" rx="6"/>
+  <text class="c t" x="619" y="460.8">先记意图，再执行</text>
+  <text class="c g" x="619" y="478.8">先写意图与操作标识</text>
+  <text class="c g" x="619" y="496.8">代码类工具才进沙箱</text>
+  <circle cx="545" cy="433" r="10" fill="#FFFFFF" stroke="#525252"/>
+  <text class="c z t" x="545" y="437.3">6</text>
+  <rect class="b" x="376" y="432" width="146" height="84" rx="6"/>
+  <text class="c t" x="449" y="451.8">凭据与出站网关</text>
+  <text class="c g" x="449" y="469.8">sub=用户，act=智能体</text>
+  <text class="c g" x="449" y="487.8">权限取交集</text>
+  <text class="c g" x="449" y="505.8">目标服务再授权</text>
+  <circle cx="375" cy="433" r="10" fill="#FFFFFF" stroke="#525252"/>
+  <text class="c z t" x="375" y="437.3">7</text>
+  <rect class="x" x="206" y="432" width="146" height="84" rx="6" style="stroke-width:2.6"/>
+  <text class="c t" x="279" y="451.8">外部服务</text>
+  <text class="c t" x="279" y="469.8">与其他智能体</text>
+  <text class="c g" x="279" y="487.8">核对服务身份与版本</text>
+  <text class="c g" x="279" y="505.8">返回值不可信</text>
+  <rect class="b" x="36" y="432" width="146" height="84" rx="6"/>
+  <text class="c t" x="109" y="451.8">入站门控</text>
+  <text class="c g" x="109" y="469.8">其他智能体主动消息</text>
+  <text class="c g" x="109" y="487.8">绑定身份与任务</text>
+  <text class="c g" x="109" y="505.8">去重、记日志</text>
+  <path class="e" d="M546 474L522 474" marker-end="url(#ch14-reference-architecture-a)"/>
+  <path class="e" d="M376 458L352 458" marker-end="url(#ch14-reference-architecture-a)"/>
+  <path class="e er" d="M352 492L376 492" marker-end="url(#ch14-reference-architecture-ar)"/>
+  <path class="e er" d="M206 474L182 474" marker-end="url(#ch14-reference-architecture-ar)"/>
+  <rect class="xo" x="206" y="552" width="146" height="84" rx="22"/>
+  <text class="c t" x="279" y="571.8">隔离模型</text>
+  <text class="c g" x="279" y="589.8">按锁定契约抽取</text>
+  <text class="c g" x="279" y="607.8">无任何工具</text>
+  <text class="c g" x="279" y="625.8">自由文本不透明存放</text>
+  <circle cx="205" cy="553" r="10" fill="#FFFFFF" stroke="#525252"/>
+  <text class="c z t" x="205" y="557.3">8</text>
+  <rect class="b" x="36" y="552" width="146" height="84" rx="6"/>
+  <text class="c t" x="109" y="571.8">类型校验与值存储</text>
+  <text class="c g" x="109" y="589.8">校验枚举、范围、长度</text>
+  <text class="c g" x="109" y="607.8">不合规即丢弃</text>
+  <text class="c g" x="109" y="625.8">派生值继承来源标记</text>
+  <circle cx="35" cy="553" r="10" fill="#FFFFFF" stroke="#525252"/>
+  <text class="c z t" x="35" y="557.3">9</text>
+  <path class="e er" d="M449 516L449 587Q449 594 442 594L352 594" marker-end="url(#ch14-reference-architecture-ar)"/>
+  <text class="c s" x="402" y="587.6">原始结果</text>
+  <path class="e er" d="M109 516L109 527Q109 534 116 534L272 534Q279 534 279 541L279 552" marker-end="url(#ch14-reference-architecture-ar)"/>
+  <path class="e er" d="M206 594L182 594" marker-end="url(#ch14-reference-architecture-ar)"/>
+  <text class="t" x="476" y="564.8">重试与恢复</text>
+  <text class="g" x="476" y="581.8">只对可用性故障重试，且操作</text>
+  <text class="g" x="476" y="598.8">标识不变、授权仍有效</text>
+  <text class="g" x="476" y="615.8">拒绝与否决不自动重试</text>
+  <text class="g" x="476" y="632.8">结果未知时先查询，再对账</text>
+  <text class="c t" x="366" y="688.6">循环与结束（10–12）</text>
+  <rect class="b" x="36" y="700" width="146" height="84" rx="6"/>
+  <text class="c t" x="109" y="719.8">更新状态，判定停止</text>
+  <text class="c g" x="109" y="737.8">落盘进度、错误、拒绝</text>
+  <text class="c g" x="109" y="755.8">代码判定完成、预算</text>
+  <text class="c g" x="109" y="773.8">与受阻</text>
+  <circle cx="35" cy="701" r="10" fill="#FFFFFF" stroke="#525252"/>
+  <text class="c z t" x="35" y="705.3">10</text>
+  <rect class="xo" x="206" y="700" width="146" height="84" rx="22"/>
+  <text class="c t" x="279" y="719.8">答复模型</text>
+  <text class="c g" x="279" y="737.8">可读获准原文以总结</text>
+  <text class="c g" x="279" y="755.8">无工具、无凭据</text>
+  <text class="c g" x="279" y="773.8">输出不回规划</text>
+  <circle cx="205" cy="701" r="10" fill="#FFFFFF" stroke="#525252"/>
+  <text class="c z t" x="205" y="705.3">11</text>
+  <rect class="b" x="376" y="700" width="146" height="84" rx="6"/>
+  <text class="c t" x="449" y="719.8">出口检查与终态提交</text>
+  <text class="c g" x="449" y="737.8">控制外链、图片与</text>
+  <text class="c g" x="449" y="755.8">敏感数据</text>
+  <text class="c g" x="449" y="773.8">先提交终态，再返回</text>
+  <circle cx="375" cy="701" r="10" fill="#FFFFFF" stroke="#525252"/>
+  <text class="c z t" x="375" y="705.3">12</text>
+  <rect class="n" x="546" y="718" width="146" height="48" rx="24"/>
+  <text class="c t" x="619" y="737.8">用户 / 应用</text>
+  <text class="c g" x="619" y="755.8">接收答复</text>
+  <circle class="n" cx="685" cy="724" r="11"/><circle cx="685" cy="720.7" r="2.97" fill="#595959"/><path d="M679.28 730.05a5.72 5.5 0 0 1 11.44 0z" fill="#595959"/>
+  <path class="e" d="M140 636L140 700" marker-end="url(#ch14-reference-architecture-a)"/>
+  <path class="e er d" d="M170 636L170 651Q170 658 177 658L272 658Q279 658 279 665L279 700" marker-end="url(#ch14-reference-architecture-ar)"/>
+  <text class="s" x="288" y="662.6">获准原文</text>
+  <path class="e" d="M182 742L206 742" marker-end="url(#ch14-reference-architecture-a)"/>
+  <path class="e er" d="M352 742L376 742" marker-end="url(#ch14-reference-architecture-ar)"/>
+  <path class="e" d="M522 742L546 742" marker-end="url(#ch14-reference-architecture-a)"/>
+  <text class="c s" x="194" y="801.6">结束</text>
+  <rect class="b" x="14" y="823" width="22" height="14" rx="3"/>
+  <text class="g" x="42" y="834.4">代码（确定性检查）</text>
+  <rect class="n" x="178" y="823" width="26" height="14" rx="7"/>
+  <text class="g" x="210" y="834.4">模型（输出不可信）</text>
+  <rect class="xo" x="346" y="823" width="26" height="14" rx="7"/>
+  <text class="g" x="378" y="834.4">读不可信内容的模型</text>
+  <rect class="x" x="14" y="845" width="22" height="14" rx="3" style="stroke-width:2.6"/>
+  <text class="g" x="42" y="856.4">外部，攻击者可控</text>
+  <path class="n" d="M178 847A12 3 0 0 1 202 847V857A12 3 0 0 1 178 857Z"/>
+  <path class="n" style="fill:none" d="M178 847A12 3 0 0 0 202 847"/>
+  <text class="g" x="210" y="856.4">数据与状态</text>
+  <circle class="n" cx="359" cy="852" r="9"/><circle cx="359" cy="849.3" r="2.43" fill="#595959"/><path d="M354.32 856.95a4.68 4.5 0 0 1 9.36 0z" fill="#595959"/>
+  <text class="g" x="378" y="856.4">人</text>
+  <path class="e er" d="M430 852L458 852" marker-end="url(#ch14-reference-architecture-ar)"/>
+  <text class="g" x="464" y="856.4">不可信内容</text>
+  <text class="g" x="14" y="878.6">记忆的读出与沙箱输出同样经第 8 步，图中从略。虚线为状态与数据依赖，虚线框为上线前与变更时的治理。</text>
+</svg>

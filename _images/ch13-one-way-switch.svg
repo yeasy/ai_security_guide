@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="286" viewBox="0 0 720 286" id="ch13-one-way-switch" role="img" aria-labelledby="ch13-one-way-switch-title ch13-one-way-switch-desc">
+  <title id="ch13-one-way-switch-title">同一任务内的单向配置切换</title>
+  <desc id="ch13-one-way-switch-desc">阶段一具备不可信输入与对外动作，没有敏感访问。访问内部数据之前先关闭对外通信，转入阶段二，在同一会话内不能再恢复。还需要对外动作时，另开全新上下文的会话，只带入经校验的结构化结果。</desc>
+  <style>
+    #ch13-one-way-switch { max-width: 100%; height: auto }
+    #ch13-one-way-switch text { font: 14px PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif; fill: #161616 }
+    #ch13-one-way-switch .c { text-anchor: middle }
+    #ch13-one-way-switch .r { text-anchor: end }
+    #ch13-one-way-switch .s { font-size: 13px }
+    #ch13-one-way-switch .g { font-size: 12.5px; fill: #525252 }
+    #ch13-one-way-switch .z { font-size: 12px; fill: #525252 }
+    #ch13-one-way-switch .t { font-weight: 600 }
+    #ch13-one-way-switch .rd { fill: #A2191F }
+    #ch13-one-way-switch .n { fill: #FFFFFF; stroke: #A8A8A8 }
+    #ch13-one-way-switch .p { fill: #F7F8FA; stroke: #DDE1E6 }
+    #ch13-one-way-switch .w { fill: #F7F8FA; stroke: #8D8D8D; stroke-dasharray: 6 4 }
+    #ch13-one-way-switch .m { fill: #F2F4F8; stroke: #A8A8A8 }
+    #ch13-one-way-switch .o { fill: #FFFFFF; stroke: #A8A8A8; stroke-dasharray: 4 3 }
+    #ch13-one-way-switch .b { fill: #EDF5FF; stroke: #4589FF }
+    #ch13-one-way-switch .x { fill: #FFF1F1; stroke: #FA4D56 }
+    #ch13-one-way-switch .xo { fill: #FFFFFF; stroke: #FA4D56 }
+    #ch13-one-way-switch .e { fill: none; stroke: #8D8D8D; stroke-width: 1.2 }
+    #ch13-one-way-switch .d { stroke-dasharray: 5 4 }
+    #ch13-one-way-switch .er { stroke: #FA4D56; stroke-width: 1.4 }
+    #ch13-one-way-switch .eb { stroke: #4589FF }
+    #ch13-one-way-switch .f { fill: none; stroke: #DDE1E6 }
+  </style>
+  <defs>
+    <marker id="ch13-one-way-switch-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5Z" fill="#8D8D8D"/></marker>
+    <marker id="ch13-one-way-switch-ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5Z" fill="#FA4D56"/></marker>
+    <marker id="ch13-one-way-switch-ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5Z" fill="#4589FF"/></marker>
+  </defs>
+  <rect width="720" height="286" fill="#FFFFFF"/>
+  <rect class="p" x="14" y="14" width="446" height="258" rx="8"/>
+  <text class="t" x="28" y="36">同一会话：上下文中已混入不可信内容</text>
+  <rect class="p" x="544" y="14" width="162" height="182" rx="8"/>
+  <text class="t" x="558" y="36">新会话：全新上下文</text>
+  <text class="c t" x="103" y="62.6">阶段一：上网检索</text>
+  <rect class="x" x="28" y="76" width="150" height="28" rx="6"/>
+  <text class="c" x="103" y="94.8">[A] 不可信输入</text>
+  <rect class="o" x="28" y="112" width="150" height="28" rx="6"/>
+  <text class="c g" x="103" y="130.8">[B] 敏感访问：无</text>
+  <rect class="m" x="28" y="148" width="150" height="28" rx="6"/>
+  <text class="c" x="103" y="166.8">[C] 对外动作</text>
+  <text class="c t" x="371" y="62.6">阶段二：读内部数据</text>
+  <rect class="x" x="296" y="76" width="150" height="28" rx="6"/>
+  <text class="c" x="371" y="94.8">[A] 不可信输入</text>
+  <rect class="m" x="296" y="112" width="150" height="28" rx="6"/>
+  <text class="c" x="371" y="130.8">[B] 敏感访问</text>
+  <rect class="o" x="296" y="148" width="150" height="28" rx="6"/>
+  <text class="c g" x="371" y="166.8">[C] 对外动作：无</text>
+  <text class="c t" x="625" y="62.6">执行对外动作</text>
+  <rect class="o" x="556" y="76" width="138" height="28" rx="6"/>
+  <text class="c g" x="625" y="94.8">[A] 不可信输入：无</text>
+  <rect class="m" x="556" y="112" width="138" height="28" rx="6"/>
+  <text class="c" x="625" y="130.8">[B] 敏感访问</text>
+  <rect class="m" x="556" y="148" width="138" height="28" rx="6"/>
+  <text class="c" x="625" y="166.8">[C] 对外动作</text>
+  <path class="e" d="M178 126L296 126" marker-end="url(#ch13-one-way-switch-a)"/>
+  <text class="c s" x="237" y="102.1">先关闭</text>
+  <text class="c s" x="237" y="119.1">对外通信</text>
+  <path class="e" d="M446 126L556 126" marker-end="url(#ch13-one-way-switch-a)"/>
+  <text class="c s" x="502" y="70.1">只带入</text>
+  <text class="c s" x="502" y="85.1">经校验的</text>
+  <text class="c s" x="502" y="100.1">结构化</text>
+  <text class="c s" x="502" y="115.1">结果</text>
+  <path class="e er d" d="M371 176L371 209Q371 216 364 216L110 216Q103 216 103 209L103 176" marker-end="url(#ch13-one-way-switch-ar)"/>
+  <circle cx="237" cy="216" r="9" fill="#FFFFFF" stroke="#FA4D56" stroke-width="1.5"/><path d="M233.5 212.5L240.5 219.5M240.5 212.5L233.5 219.5" stroke="#FA4D56" stroke-width="1.8" stroke-linecap="round"/>
+  <text class="c s" x="237" y="247.6">不可恢复：同一会话内不能再打开 [C]</text>
+</svg>

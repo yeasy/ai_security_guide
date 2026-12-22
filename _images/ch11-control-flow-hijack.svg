@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="412" viewBox="0 0 720 412" id="ch11-control-flow-hijack" role="img" aria-labelledby="ch11-control-flow-hijack-title ch11-control-flow-hijack-desc">
+  <title id="ch11-control-flow-hijack-title">智能体控制流劫持时序图</title>
+  <desc id="ch11-control-flow-hijack-desc">用户提交正常任务，智能体用工具检索外部数据，读到其中夹带的恶意指令，偏离原任务并提出未授权操作。执行前的检查点按参数来源判定，可以拒绝该操作。</desc>
+  <style>
+    #ch11-control-flow-hijack { max-width: 100%; height: auto }
+    #ch11-control-flow-hijack text { font: 14px PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif; fill: #161616 }
+    #ch11-control-flow-hijack .c { text-anchor: middle }
+    #ch11-control-flow-hijack .r { text-anchor: end }
+    #ch11-control-flow-hijack .s { font-size: 13px }
+    #ch11-control-flow-hijack .g { font-size: 12.5px; fill: #525252 }
+    #ch11-control-flow-hijack .z { font-size: 12px; fill: #525252 }
+    #ch11-control-flow-hijack .t { font-weight: 600 }
+    #ch11-control-flow-hijack .rd { fill: #A2191F }
+    #ch11-control-flow-hijack .n { fill: #FFFFFF; stroke: #A8A8A8 }
+    #ch11-control-flow-hijack .p { fill: #F7F8FA; stroke: #DDE1E6 }
+    #ch11-control-flow-hijack .w { fill: #F7F8FA; stroke: #8D8D8D; stroke-dasharray: 6 4 }
+    #ch11-control-flow-hijack .m { fill: #F2F4F8; stroke: #A8A8A8 }
+    #ch11-control-flow-hijack .o { fill: #FFFFFF; stroke: #A8A8A8; stroke-dasharray: 4 3 }
+    #ch11-control-flow-hijack .b { fill: #EDF5FF; stroke: #4589FF }
+    #ch11-control-flow-hijack .x { fill: #FFF1F1; stroke: #FA4D56 }
+    #ch11-control-flow-hijack .xo { fill: #FFFFFF; stroke: #FA4D56 }
+    #ch11-control-flow-hijack .e { fill: none; stroke: #8D8D8D; stroke-width: 1.2 }
+    #ch11-control-flow-hijack .d { stroke-dasharray: 5 4 }
+    #ch11-control-flow-hijack .er { stroke: #FA4D56; stroke-width: 1.4 }
+    #ch11-control-flow-hijack .eb { stroke: #4589FF }
+    #ch11-control-flow-hijack .f { fill: none; stroke: #DDE1E6 }
+  </style>
+  <defs>
+    <marker id="ch11-control-flow-hijack-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5Z" fill="#8D8D8D"/></marker>
+    <marker id="ch11-control-flow-hijack-ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5Z" fill="#FA4D56"/></marker>
+    <marker id="ch11-control-flow-hijack-ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5Z" fill="#4589FF"/></marker>
+  </defs>
+  <rect width="720" height="412" fill="#FFFFFF"/>
+  <rect class="x" x="150" y="168" width="564" height="170" rx="8"/>
+  <path d="M70 50V398" fill="none" stroke="#C6C6C6"/>
+  <path d="M260 50V398" fill="none" stroke="#C6C6C6"/>
+  <path d="M450 50V398" fill="none" stroke="#C6C6C6"/>
+  <path d="M638 50V398" fill="none" stroke="#C6C6C6"/>
+  <rect class="n" x="22" y="14" width="96" height="36" rx="5"/>
+  <text class="c t" x="70" y="36.8">用户</text>
+  <rect class="n" x="212" y="14" width="96" height="36" rx="5"/>
+  <text class="c t" x="260" y="36.8">智能体</text>
+  <rect class="n" x="402" y="14" width="96" height="36" rx="5"/>
+  <text class="c t" x="450" y="36.8">工具</text>
+  <rect class="x" x="568" y="14" width="140" height="36" rx="5"/>
+  <text class="c t" x="638" y="36.8">恶意内容</text>
+  <rect x="122" y="67" width="86" height="18" fill="#FFFFFF"/>
+  <text class="c s" x="165" y="80.6">正常任务请求</text>
+  <path class="e" d="M72 86L258 86" marker-end="url(#ch11-control-flow-hijack-a)"/>
+  <rect x="325" y="103" width="60" height="18" fill="#FFFFFF"/>
+  <text class="c s" x="355" y="116.6">检索信息</text>
+  <path class="e" d="M262 122L448 122" marker-end="url(#ch11-control-flow-hijack-a)"/>
+  <rect x="501" y="139" width="86" height="18" fill="#FFFFFF"/>
+  <text class="c s" x="544" y="152.6">获取外部数据</text>
+  <path class="e" d="M452 158L636 158" marker-end="url(#ch11-control-flow-hijack-a)"/>
+  <rect x="160" y="175" width="124.72" height="18" fill="#FFF1F1"/>
+  <text class="t" x="162" y="188">恶意指令进入之后</text>
+  <rect x="481.5" y="189" width="125" height="18" fill="#FFF1F1"/>
+  <text class="c s" x="544" y="202.6">内容中夹带恶意指令</text>
+  <path class="e er d" d="M636 208L452 208" marker-end="url(#ch11-control-flow-hijack-ar)"/>
+  <rect x="292.5" y="225" width="125" height="18" fill="#FFF1F1"/>
+  <text class="c s" x="355" y="238.6">检索结果进入上下文</text>
+  <path class="e er d" d="M448 244L262 244" marker-end="url(#ch11-control-flow-hijack-ar)"/>
+  <path class="e er" d="M262 272L279 272Q286 272 286 279L286 285Q286 292 279 292L262 292" marker-end="url(#ch11-control-flow-hijack-ar)"/>
+  <rect x="290" y="273.5" width="121" height="17" fill="#FFF1F1"/>
+  <text class="s" x="292" y="286.6">把恶意指令当作任务</text>
+  <rect x="305.5" y="307" width="99" height="18" fill="#FFF1F1"/>
+  <text class="c s" x="355" y="320.6">提出未授权操作</text>
+  <path class="e er" d="M262 326L448 326" marker-end="url(#ch11-control-flow-hijack-ar)"/>
+  <rect class="b" x="240" y="354" width="468" height="30" rx="5"/>
+  <text class="c t" x="474" y="373.8">检查点：执行前按参数来源判定，拒绝未授权操作</text>
+</svg>

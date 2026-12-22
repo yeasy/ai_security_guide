@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="506" viewBox="0 0 720 506" id="ch14-assistant-split" role="img" aria-labelledby="ch14-assistant-split-title ch14-assistant-split-desc">
+  <title id="ch14-assistant-split-title">邮件与文档助手拆分后的结构</title>
+  <desc id="ch14-assistant-split-desc">规划者只读用户请求，把邮件分派给没有工具的阅读者，把附件分派给只能在沙箱内执行代码的分析者。两者的结构化结果交给控制器，控制器只把变量名与类别回传给规划者。规划者的工具调用计划经策略网关判定：ALLOW 由执行器执行，ASK 由用户确认，DENY 不执行。</desc>
+  <style>
+    #ch14-assistant-split { max-width: 100%; height: auto }
+    #ch14-assistant-split text { font: 14px PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif; fill: #161616 }
+    #ch14-assistant-split .c { text-anchor: middle }
+    #ch14-assistant-split .r { text-anchor: end }
+    #ch14-assistant-split .s { font-size: 13px }
+    #ch14-assistant-split .g { font-size: 12.5px; fill: #525252 }
+    #ch14-assistant-split .z { font-size: 12px; fill: #525252 }
+    #ch14-assistant-split .t { font-weight: 600 }
+    #ch14-assistant-split .rd { fill: #A2191F }
+    #ch14-assistant-split .n { fill: #FFFFFF; stroke: #A8A8A8 }
+    #ch14-assistant-split .p { fill: #F7F8FA; stroke: #DDE1E6 }
+    #ch14-assistant-split .w { fill: #F7F8FA; stroke: #8D8D8D; stroke-dasharray: 6 4 }
+    #ch14-assistant-split .m { fill: #F2F4F8; stroke: #A8A8A8 }
+    #ch14-assistant-split .o { fill: #FFFFFF; stroke: #A8A8A8; stroke-dasharray: 4 3 }
+    #ch14-assistant-split .b { fill: #EDF5FF; stroke: #4589FF }
+    #ch14-assistant-split .x { fill: #FFF1F1; stroke: #FA4D56 }
+    #ch14-assistant-split .xo { fill: #FFFFFF; stroke: #FA4D56 }
+    #ch14-assistant-split .e { fill: none; stroke: #8D8D8D; stroke-width: 1.2 }
+    #ch14-assistant-split .d { stroke-dasharray: 5 4 }
+    #ch14-assistant-split .er { stroke: #FA4D56; stroke-width: 1.4 }
+    #ch14-assistant-split .eb { stroke: #4589FF }
+    #ch14-assistant-split .f { fill: none; stroke: #DDE1E6 }
+  </style>
+  <defs>
+    <marker id="ch14-assistant-split-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5Z" fill="#8D8D8D"/></marker>
+    <marker id="ch14-assistant-split-ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5Z" fill="#FA4D56"/></marker>
+    <marker id="ch14-assistant-split-ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5Z" fill="#4589FF"/></marker>
+  </defs>
+  <rect width="720" height="506" fill="#FFFFFF"/>
+  <rect class="p" x="14" y="14" width="692" height="214" rx="8"/>
+  <text class="t" x="28" y="36">从不读取不可信原文</text>
+  <rect class="n" x="28" y="138" width="84" height="48" rx="24"/>
+  <text class="c t" x="70" y="166.8">用户请求</text>
+  <path class="e" d="M112 162L146 162" marker-end="url(#ch14-assistant-split-a)"/>
+  <rect class="n" x="146" y="130" width="158" height="64" rx="6"/>
+  <text class="c t" x="225" y="147.8">规划者</text>
+  <text class="c s" x="225" y="166.8">只读用户请求</text>
+  <text class="c s" x="225" y="185.8">不读邮件与文档原文</text>
+  <path class="e" d="M304 162L396 162" marker-end="url(#ch14-assistant-split-a)"/>
+  <text class="c s" x="349" y="155.6">工具调用计划</text>
+  <path class="b" d="M409 134H513L526 162L513 190H409L396 162Z"/>
+  <text class="c t" x="461" y="157.3">策略网关</text>
+  <text class="c s" x="461" y="176.3">确定性规则</text>
+  <rect class="b" x="382" y="32" width="158" height="66" rx="6"/>
+  <text class="c t" x="461" y="50.8">用户确认</text>
+  <text class="c s" x="461" y="69.8">展示具体参数与来源</text>
+  <text class="c s" x="461" y="88.8">否决则不执行</text>
+  <path class="e" d="M461 134L461 98" marker-end="url(#ch14-assistant-split-a)"/>
+  <text class="s" x="469" y="121.6">ASK</text>
+  <rect class="n" x="592" y="130" width="100" height="64" rx="6"/>
+  <text class="c t" x="642" y="157.3">执行器</text>
+  <text class="c s" x="642" y="176.3">持有令牌</text>
+  <path class="e" d="M526 162L592 162" marker-end="url(#ch14-assistant-split-a)"/>
+  <text class="c s" x="558" y="155.6">ALLOW</text>
+  <path class="e" d="M540 65L635 65Q642 65 642 72L642 130" marker-end="url(#ch14-assistant-split-a)"/>
+  <text class="r s" x="634" y="102.6">批准</text>
+  <path class="e er" d="M461 190L461 202Q461 209 468 209L560 209" marker-end="url(#ch14-assistant-split-ar)"/>
+  <text class="r s" x="453" y="208.6">DENY</text>
+  <rect class="x" x="560" y="198" width="132" height="23" rx="5"/>
+  <text class="c s" x="626" y="214.3">不执行</text>
+  <rect class="x" x="14" y="266" width="190" height="112" rx="8"/>
+  <text class="t" x="28" y="288">读邮件与文档</text>
+  <rect class="xo" x="28" y="300" width="162" height="64" rx="6"/>
+  <text class="c t" x="109" y="327.3">阅读者</text>
+  <text class="c s" x="109" y="346.3">无任何工具</text>
+  <rect class="x" x="246" y="266" width="460" height="112" rx="8"/>
+  <text class="t" x="300" y="288">处理附件</text>
+  <rect class="xo" x="260" y="300" width="190" height="64" rx="6"/>
+  <text class="c t" x="355" y="317.8">分析者</text>
+  <text class="c s" x="355" y="336.8">读附件，生成并运行代码</text>
+  <text class="c s" x="355" y="355.8">唯一工具是沙箱内执行</text>
+  <rect class="xo" x="520" y="300" width="172" height="64" rx="6"/>
+  <text class="c t" x="606" y="327.3">沙箱</text>
+  <text class="c s" x="606" y="346.3">无网络、无令牌</text>
+  <path class="e" d="M450 332L520 332" marker-end="url(#ch14-assistant-split-a)"/>
+  <text class="c s" x="485" y="325.6">运行代码</text>
+  <path class="e" d="M170 194L170 300" marker-end="url(#ch14-assistant-split-a)"/>
+  <text class="r s" x="162" y="250.6">分派：处理邮件 #123</text>
+  <path class="e" d="M286 194L286 300" marker-end="url(#ch14-assistant-split-a)"/>
+  <text class="s" x="294" y="250.6">分派：分析附件</text>
+  <rect class="b" x="178" y="430" width="240" height="60" rx="6"/>
+  <text class="c t" x="298" y="455.3">控制器</text>
+  <text class="c s" x="298" y="474.3">普通程序，维护变量与来源标记</text>
+  <path class="e" d="M225 430L225 194" marker-end="url(#ch14-assistant-split-a)"/>
+  <text class="s" x="233" y="408.6">只回传变量名与类别</text>
+  <path class="e er" d="M44 364L44 453Q44 460 51 460L178 460" marker-end="url(#ch14-assistant-split-ar)"/>
+  <text class="s" x="52" y="404.6">结构化结果：摘要、</text>
+  <text class="s" x="52" y="421.6">类别、字段，</text>
+  <text class="s" x="52" y="438.6">带来源标记</text>
+  <path class="e er" d="M606 364L606 453Q606 460 599 460L418 460" marker-end="url(#ch14-assistant-split-ar)"/>
+  <text class="c s" x="512" y="453.6">结构化结果</text>
+</svg>

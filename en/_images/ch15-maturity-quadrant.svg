@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="452" viewBox="0 0 720 452" id="ch15-maturity-quadrant" role="img" aria-labelledby="ch15-maturity-quadrant-title ch15-maturity-quadrant-desc">
+  <title id="ch15-maturity-quadrant-title">Maturity assessment results by quadrant (example)</title>
+  <desc id="ch15-maturity-quadrant-desc">Priority runs left to right and maturity bottom to top. “Close gaps first” in the lower right holds data and privacy, application and prompt security, and monitoring and response. “Maintain” in the upper right holds governance and compliance, and tools and permissions. “Defer” in the lower left holds evaluation and red teaming.</desc>
+  <style>
+    #ch15-maturity-quadrant { max-width: 100%; height: auto }
+    #ch15-maturity-quadrant text { font: 14px Inter, Helvetica, Arial, sans-serif; fill: #161616 }
+    #ch15-maturity-quadrant .c { text-anchor: middle }
+    #ch15-maturity-quadrant .r { text-anchor: end }
+    #ch15-maturity-quadrant .s { font-size: 13px }
+    #ch15-maturity-quadrant .g { font-size: 12.5px; fill: #525252 }
+    #ch15-maturity-quadrant .z { font-size: 12px; fill: #525252 }
+    #ch15-maturity-quadrant .t { font-weight: 600 }
+    #ch15-maturity-quadrant .rd { fill: #A2191F }
+    #ch15-maturity-quadrant .n { fill: #FFFFFF; stroke: #A8A8A8 }
+    #ch15-maturity-quadrant .p { fill: #F7F8FA; stroke: #DDE1E6 }
+    #ch15-maturity-quadrant .w { fill: #F7F8FA; stroke: #8D8D8D; stroke-dasharray: 6 4 }
+    #ch15-maturity-quadrant .m { fill: #F2F4F8; stroke: #A8A8A8 }
+    #ch15-maturity-quadrant .o { fill: #FFFFFF; stroke: #A8A8A8; stroke-dasharray: 4 3 }
+    #ch15-maturity-quadrant .b { fill: #EDF5FF; stroke: #4589FF }
+    #ch15-maturity-quadrant .x { fill: #FFF1F1; stroke: #FA4D56 }
+    #ch15-maturity-quadrant .xo { fill: #FFFFFF; stroke: #FA4D56 }
+    #ch15-maturity-quadrant .e { fill: none; stroke: #8D8D8D; stroke-width: 1.2 }
+    #ch15-maturity-quadrant .d { stroke-dasharray: 5 4 }
+    #ch15-maturity-quadrant .er { stroke: #FA4D56; stroke-width: 1.4 }
+    #ch15-maturity-quadrant .eb { stroke: #4589FF }
+    #ch15-maturity-quadrant .f { fill: none; stroke: #DDE1E6 }
+  </style>
+  <defs>
+    <marker id="ch15-maturity-quadrant-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5Z" fill="#8D8D8D"/></marker>
+    <marker id="ch15-maturity-quadrant-ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5Z" fill="#FA4D56"/></marker>
+    <marker id="ch15-maturity-quadrant-ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5Z" fill="#4589FF"/></marker>
+  </defs>
+  <rect width="720" height="452" fill="#FFFFFF"/>
+  <rect class="n" x="84" y="16" width="304" height="190" rx="0"/>
+  <text class="s" x="98" y="40">Keep improving</text>
+  <rect class="n" x="388" y="16" width="304" height="190" rx="0"/>
+  <text class="s" x="402" y="40">Maintain</text>
+  <rect class="n" x="84" y="206" width="304" height="190" rx="0"/>
+  <text class="s" x="98" y="230">Defer</text>
+  <rect class="m" x="388" y="206" width="304" height="190" rx="0" style="stroke:#525252;stroke-width:1.6"/>
+  <text class="t" x="402" y="230">Close gaps first</text>
+  <circle cx="448.8" cy="130" r="5" fill="#161616"/>
+  <text class="s" x="459.8" y="134.6">Governance and compliance</text>
+  <circle cx="509.6" cy="263" r="5" fill="#161616"/>
+  <text class="s" x="520.6" y="267.6">Data and privacy</text>
+  <circle cx="570.4" cy="301" r="5" fill="#161616"/>
+  <text class="s" x="581.4" y="297.1">Application and</text>
+  <text class="s" x="581.4" y="314.1">prompt security</text>
+  <circle cx="509.6" cy="168" r="5" fill="#161616"/>
+  <text class="s" x="520.6" y="172.6">Tools and permissions</text>
+  <circle cx="448.8" cy="339" r="5" fill="#161616"/>
+  <text class="s" x="459.8" y="343.6">Monitoring and response</text>
+  <circle cx="327.2" cy="320" r="5" fill="#161616"/>
+  <text class="r s" x="316.2" y="316.1">Evaluation and</text>
+  <text class="r s" x="316.2" y="333.1">red teaming</text>
+  <path class="e" d="M84 410L692 410" marker-end="url(#ch15-maturity-quadrant-a)"/>
+  <path class="e" d="M70 396L70 16" marker-end="url(#ch15-maturity-quadrant-a)"/>
+  <text class="s" x="84" y="432">Low priority</text>
+  <text class="s r" x="692" y="432">High priority</text>
+  <text class="r s" x="62" y="26.1">High</text>
+  <text class="r s" x="62" y="43.1">maturity</text>
+  <text class="r s" x="62" y="378.1">Low</text>
+  <text class="r s" x="62" y="395.1">maturity</text>
+</svg>

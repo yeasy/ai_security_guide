@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 190" width="720" height="190" role="img" aria-labelledby="ch04-testing-loop-t ch04-testing-loop-d" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="14" fill="#161616">
+<title id="ch04-testing-loop-t">提示注入自动化测试流程</title>
+<desc id="ch04-testing-loop-d">从载荷库取出测试输入，自动发送，分析响应，再判断注入是否成功。成功则生成报告。未成功时检查请求数或费用是否达到上限：未达上限就换下一条继续发送，达到上限则停止并生成报告。</desc>
+<defs><marker id="ch04-testing-loop-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5z" fill="#8D8D8D"/></marker><marker id="ch04-testing-loop-r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5z" fill="#FA4D56"/></marker></defs>
+<rect width="720" height="190" fill="#FFFFFF"/>
+<path d="M10 22A52 8 0 0 1 114 22V64A52 8 0 0 1 10 64Z" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<path d="M10 22A52 8 0 0 0 114 22" fill="none" stroke="#A8A8A8" stroke-width="1"/>
+<text x="62" y="53" text-anchor="middle">Payload 库</text>
+<rect x="150" y="16" width="104" height="54" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="202" y="48" text-anchor="middle">自动发送</text>
+<rect x="290" y="16" width="104" height="54" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="342" y="48" text-anchor="middle">分析响应</text>
+<path d="M446 12H550L566 43L550 74H446L430 43Z" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1" stroke-linejoin="round"/>
+<text x="498" y="39" text-anchor="middle">注入是否</text>
+<text x="498" y="57" text-anchor="middle">成功？</text>
+<rect x="616" y="16" width="94" height="54" rx="27" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="663" y="48" text-anchor="middle">生成报告</text>
+<path d="M114 43L149 43" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch04-testing-loop-a)"/>
+<path d="M254 43L289 43" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch04-testing-loop-a)"/>
+<path d="M394 43L429 43" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch04-testing-loop-a)"/>
+<path d="M566 43L615 43" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch04-testing-loop-a)"/>
+<text x="590" y="35.5" font-size="12.5" text-anchor="middle" fill="#393939">是</text>
+<path d="M434 118H562L578 148L562 178H434L418 148Z" fill="#EDF5FF" stroke="#4589FF" stroke-width="1" stroke-linejoin="round"/>
+<text x="498" y="144" text-anchor="middle">请求数或费用</text>
+<text x="498" y="162" text-anchor="middle">达到上限？</text>
+<path d="M498 74L498 117" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch04-testing-loop-a)"/>
+<rect x="485.75" y="84.5" width="24.5" height="21" fill="#FFFFFF"/>
+<text x="498" y="99.5" font-size="12.5" text-anchor="middle" fill="#393939">否</text>
+<path d="M418 148L210 148Q202 148 202 140L202 71" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch04-testing-loop-a)"/>
+<rect x="266.5" y="137.5" width="87" height="21" fill="#FFFFFF"/>
+<text x="310" y="152.5" font-size="12.5" text-anchor="middle" fill="#393939">换下一条再试</text>
+<path d="M578 148L655 148Q663 148 663 140L663 71" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch04-testing-loop-a)"/>
+<text x="624" y="138.5" font-size="12.5" text-anchor="middle" fill="#393939">是，停止</text>
+<text x="404" y="138.5" font-size="12.5" text-anchor="middle" fill="#393939">否</text>
+</svg>

@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 522" width="720" height="522" role="img" aria-labelledby="ch10-incident-playbook-t ch10-incident-playbook-d" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" fill="#161616">
+<title id="ch10-incident-playbook-t">Five phases of the incident response playbook</title>
+<desc id="ch10-incident-playbook-d">A high-severity alert or an external report starts the response. Phase 1, detection and analysis, determines whether a data breach or unauthorized access occurred. Phase 2 has two paths. If yes, contain the incident by preserving evidence, disabling tools, and revoking credentials. If no, degrade gracefully by switching to a smaller backup safety model or disabling high-risk capabilities. Phase 3, eradication, replays the payload in isolation, finds the root cause, fixes the prompt, access controls, or retrieval data, and cleans poisoned memory and knowledge bases. Phase 4, recovery, deploys a hotfix or rolls back. Phase 5, postmortem and communication, creates red team test cases and adds missing CI/CD gates.</desc>
+<defs><marker id="ch10-incident-playbook-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5z" fill="#8D8D8D"/></marker><marker id="ch10-incident-playbook-r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5z" fill="#FA4D56"/></marker></defs>
+<rect width="720" height="522" fill="#FFFFFF"/>
+<rect x="150" y="10" width="546" height="34" rx="17" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="423" y="32" text-anchor="middle">High-severity alert or external report</text>
+<rect x="10" y="66" width="700" height="72" rx="8" fill="#F7F8FA" stroke="#DDE1E6" stroke-width="1"/>
+<circle cx="30" cy="102" r="9.5" fill="#FFFFFF" stroke="#525252"/>
+<text x="30" y="106.3" font-size="12" font-weight="600" text-anchor="middle">1</text>
+<text x="48" y="98" font-size="12.5" font-weight="600">Detect</text>
+<text x="48" y="116" font-size="12.5" font-weight="600">and analyze</text>
+<rect x="10" y="162" width="700" height="86" rx="8" fill="#F7F8FA" stroke="#DDE1E6" stroke-width="1"/>
+<circle cx="30" cy="205" r="9.5" fill="#FFFFFF" stroke="#525252"/>
+<text x="30" y="209.3" font-size="12" font-weight="600" text-anchor="middle">2</text>
+<text x="48" y="201" font-size="12.5" font-weight="600">Contain</text>
+<text x="48" y="219" font-size="12.5" font-weight="600">or degrade</text>
+<rect x="10" y="272" width="700" height="72" rx="8" fill="#F7F8FA" stroke="#DDE1E6" stroke-width="1"/>
+<circle cx="30" cy="308" r="9.5" fill="#FFFFFF" stroke="#525252"/>
+<text x="30" y="312.3" font-size="12" font-weight="600" text-anchor="middle">3</text>
+<text x="48" y="313" font-size="12.5" font-weight="600">Eradicate</text>
+<rect x="10" y="368" width="700" height="60" rx="8" fill="#F7F8FA" stroke="#DDE1E6" stroke-width="1"/>
+<circle cx="30" cy="398" r="9.5" fill="#FFFFFF" stroke="#525252"/>
+<text x="30" y="402.3" font-size="12" font-weight="600" text-anchor="middle">4</text>
+<text x="48" y="403" font-size="12.5" font-weight="600">Recover</text>
+<rect x="10" y="452" width="700" height="60" rx="8" fill="#F7F8FA" stroke="#DDE1E6" stroke-width="1"/>
+<circle cx="30" cy="482" r="9.5" fill="#FFFFFF" stroke="#525252"/>
+<text x="30" y="486.3" font-size="12" font-weight="600" text-anchor="middle">5</text>
+<text x="48" y="478" font-size="12.5" font-weight="600">Postmortem,</text>
+<text x="48" y="496" font-size="12.5" font-weight="600">communication</text>
+<path d="M423 44L423 75" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch10-incident-playbook-a)"/>
+<path d="M299 76H547L563 102L547 128H299L283 102Z" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="423" y="107" font-size="13" text-anchor="middle">Data breach or unauthorized access?</text>
+<rect x="150" y="172" width="264" height="66" rx="6" fill="#EDF5FF" stroke="#4589FF" stroke-width="1"/>
+<text x="282" y="192" font-weight="600" text-anchor="middle">Contain</text>
+<text x="282" y="210" font-size="12.5" text-anchor="middle" fill="#525252">Preserve evidence, disable tools,</text>
+<text x="282" y="228" font-size="12.5" text-anchor="middle" fill="#525252">revoke credentials</text>
+<rect x="432" y="172" width="264" height="66" rx="6" fill="#EDF5FF" stroke="#4589FF" stroke-width="1"/>
+<text x="564" y="192" font-weight="600" text-anchor="middle">Degrade gracefully</text>
+<text x="564" y="210" font-size="12.5" text-anchor="middle" fill="#525252">Smaller backup safety model,</text>
+<text x="564" y="228" font-size="12.5" text-anchor="middle" fill="#525252">or disable high-risk capabilities</text>
+<path d="M330 128L330 171" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch10-incident-playbook-a)"/>
+<path d="M516 128L516 171" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch10-incident-playbook-a)"/>
+<text x="338" y="154.5" font-size="12.5" fill="#393939">Yes</text>
+<text x="524" y="154.5" font-size="12.5" fill="#393939">No</text>
+<rect x="150" y="282" width="200" height="52" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="250" y="303.5" text-anchor="middle">Replay in isolation</text>
+<text x="250" y="322.5" font-size="12.5" text-anchor="middle" fill="#525252">Find the root cause</text>
+<rect x="376" y="282" width="320" height="52" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="536" y="303.5" font-size="13" text-anchor="middle">Fix prompt, access, or retrieval data</text>
+<text x="536" y="322.5" font-size="12.5" text-anchor="middle" fill="#525252">Clean poisoned memory and knowledge</text>
+<path d="M350 308L375 308" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch10-incident-playbook-a)"/>
+<path d="M250 238L250 281" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch10-incident-playbook-a)"/>
+<path d="M564 238L564 252Q564 260 556 260L298 260Q290 260 290 268L290 281" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch10-incident-playbook-a)"/>
+<rect x="150" y="378" width="546" height="40" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="423" y="403" text-anchor="middle">Deploy a hotfix or roll back</text>
+<path d="M536 334L536 377" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch10-incident-playbook-a)"/>
+<rect x="150" y="462" width="264" height="40" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="282" y="487" text-anchor="middle">Create red team test cases</text>
+<rect x="432" y="462" width="264" height="40" rx="6" fill="#EDF5FF" stroke="#4589FF" stroke-width="1"/>
+<text x="564" y="487" text-anchor="middle">Add missing CI/CD gates</text>
+<path d="M282 418L282 461" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch10-incident-playbook-a)"/>
+<path d="M564 418L564 461" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch10-incident-playbook-a)"/>
+</svg>

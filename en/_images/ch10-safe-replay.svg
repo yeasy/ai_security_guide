@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 342" width="720" height="342" role="img" aria-labelledby="ch10-safe-replay-t ch10-safe-replay-d" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" fill="#161616">
+<title id="ch10-safe-replay-t">Safe replay and root cause analysis</title>
+<desc id="ch10-safe-replay-d">After an alert, ticket, or external report, the payload and audit context are retrieved by request ID, masked, and classified. Low-risk and medium-risk payloads go straight to replay in an isolated environment. High-risk payloads need approval from two people and are not replayed without it. The replay environment is isolated from the production network and uses synthetic data and simulated tools. The payload is replayed several times and the reproduction rate is recorded. Model versions, prompts, and tool permissions are then compared, the root cause is located, and fixes and red team regression tests are created. Releases resume after the gate passes. Otherwise work returns to the fix.</desc>
+<defs><marker id="ch10-safe-replay-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5z" fill="#8D8D8D"/></marker><marker id="ch10-safe-replay-r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5z" fill="#FA4D56"/></marker></defs>
+<rect width="720" height="342" fill="#FFFFFF"/>
+<rect x="10" y="12" width="112" height="60" rx="30" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="66" y="38.5" font-size="13" text-anchor="middle">Alert, ticket,</text>
+<text x="66" y="55.5" font-size="13" text-anchor="middle">or report</text>
+<rect x="144" y="12" width="150" height="60" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="219" y="37.5" font-size="13" text-anchor="middle">Get payload, context</text>
+<text x="219" y="56.5" font-size="12.5" text-anchor="middle" fill="#525252">By request ID</text>
+<rect x="316" y="12" width="104" height="60" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="368" y="38.5" text-anchor="middle">Mask and</text>
+<text x="368" y="55.5" text-anchor="middle">classify</text>
+<path d="M458 12H538L554 42L538 72H458L442 42Z" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="498" y="47" text-anchor="middle">Risk level?</text>
+<path d="M122 42L143 42" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch10-safe-replay-a)"/>
+<path d="M294 42L315 42" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch10-safe-replay-a)"/>
+<path d="M420 42L441 42" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch10-safe-replay-a)"/>
+<path d="M554 42L597 42" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch10-safe-replay-a)"/>
+<text x="574" y="34.5" font-size="12.5" text-anchor="middle" fill="#393939">High</text>
+<rect x="598" y="12" width="112" height="60" rx="6" fill="#EDF5FF" stroke="#4589FF" stroke-width="1"/>
+<text x="654" y="37.5" font-size="13" font-weight="600" text-anchor="middle">Two approvals</text>
+<text x="654" y="56.5" font-size="12.5" text-anchor="middle" fill="#525252">Else no replay</text>
+<rect x="316" y="120" width="394" height="58" rx="6" fill="#EDF5FF" stroke="#4589FF" stroke-width="1"/>
+<text x="513" y="144.5" font-weight="600" text-anchor="middle">Replay in an isolated environment</text>
+<text x="513" y="163.5" font-size="12" text-anchor="middle" fill="#525252">Synthetic data, simulated tools, record the reproduction rate</text>
+<path d="M498 72L498 119" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch10-safe-replay-a)"/>
+<text x="506" y="101.5" font-size="12.5" fill="#393939">Low, medium</text>
+<path d="M654 72L654 119" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch10-safe-replay-a)"/>
+<text x="646" y="101.5" font-size="12.5" text-anchor="end" fill="#393939">Approved</text>
+<path d="M316 149L80 149Q72 149 72 157L72 231" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch10-safe-replay-a)"/>
+<rect x="10" y="232" width="124" height="62" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="72" y="251" font-weight="600" text-anchor="middle">Compare</text>
+<text x="72" y="268" font-size="12" text-anchor="middle" fill="#525252">Model version,</text>
+<text x="72" y="285" font-size="12" text-anchor="middle" fill="#525252">prompt, permissions</text>
+<rect x="154" y="232" width="124" height="62" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="216" y="251" font-weight="600" text-anchor="middle">Root cause</text>
+<text x="216" y="268" font-size="12" text-anchor="middle" fill="#525252">Detection, tools,</text>
+<text x="216" y="285" font-size="12" text-anchor="middle" fill="#525252">orchestration, access</text>
+<rect x="298" y="232" width="124" height="62" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="360" y="251" font-weight="600" text-anchor="middle">Fixes</text>
+<text x="360" y="268" font-size="12" text-anchor="middle" fill="#525252">Red team</text>
+<text x="360" y="285" font-size="12" text-anchor="middle" fill="#525252">regression tests</text>
+<path d="M458 232H550L566 263L550 294H458L442 263Z" fill="#EDF5FF" stroke="#4589FF" stroke-width="1"/>
+<text x="504" y="259.5" text-anchor="middle">Gate</text>
+<text x="504" y="276.5" text-anchor="middle">passed?</text>
+<rect x="586" y="240" width="124" height="46" rx="23" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="648" y="259.5" text-anchor="middle">Resume</text>
+<text x="648" y="276.5" text-anchor="middle">releases</text>
+<path d="M134 263L153 263" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch10-safe-replay-a)"/>
+<path d="M278 263L297 263" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch10-safe-replay-a)"/>
+<path d="M422 263L441 263" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch10-safe-replay-a)"/>
+<path d="M566 263L585 263" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch10-safe-replay-a)"/>
+<text x="575" y="255.5" font-size="12" text-anchor="middle" fill="#393939">Yes</text>
+<path d="M504 294L504 316Q504 324 496 324L368 324Q360 324 360 316L360 295" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch10-safe-replay-a)"/>
+<rect x="420.375" y="314.5" width="23.25" height="19" fill="#FFFFFF"/>
+<text x="432" y="328.5" font-size="12.5" text-anchor="middle" fill="#393939">No</text>
+</svg>

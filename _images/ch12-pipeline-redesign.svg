@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="430" viewBox="0 0 720 430" id="ch12-pipeline-redesign" role="img" aria-labelledby="ch12-pipeline-redesign-title ch12-pipeline-redesign-desc">
+  <title id="ch12-pipeline-redesign-title">多智能体流水线的信任边界改造</title>
+  <desc id="ch12-pipeline-redesign-desc">改造前，三个智能体逐级传递自由文本，外部文档中的恶意内容可以一路到达能发邮件的撰写智能体。改造后，检索智能体没有工具，只交出文档编号和枚举字段，编排者与执行智能体都不读外部内容，草稿经确定性校验或人工确认后才发送。</desc>
+  <style>
+    #ch12-pipeline-redesign { max-width: 100%; height: auto }
+    #ch12-pipeline-redesign text { font: 14px PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif; fill: #161616 }
+    #ch12-pipeline-redesign .c { text-anchor: middle }
+    #ch12-pipeline-redesign .r { text-anchor: end }
+    #ch12-pipeline-redesign .s { font-size: 13px }
+    #ch12-pipeline-redesign .g { font-size: 12.5px; fill: #525252 }
+    #ch12-pipeline-redesign .z { font-size: 12px; fill: #525252 }
+    #ch12-pipeline-redesign .t { font-weight: 600 }
+    #ch12-pipeline-redesign .rd { fill: #A2191F }
+    #ch12-pipeline-redesign .n { fill: #FFFFFF; stroke: #A8A8A8 }
+    #ch12-pipeline-redesign .p { fill: #F7F8FA; stroke: #DDE1E6 }
+    #ch12-pipeline-redesign .w { fill: #F7F8FA; stroke: #8D8D8D; stroke-dasharray: 6 4 }
+    #ch12-pipeline-redesign .m { fill: #F2F4F8; stroke: #A8A8A8 }
+    #ch12-pipeline-redesign .o { fill: #FFFFFF; stroke: #A8A8A8; stroke-dasharray: 4 3 }
+    #ch12-pipeline-redesign .b { fill: #EDF5FF; stroke: #4589FF }
+    #ch12-pipeline-redesign .x { fill: #FFF1F1; stroke: #FA4D56 }
+    #ch12-pipeline-redesign .xo { fill: #FFFFFF; stroke: #FA4D56 }
+    #ch12-pipeline-redesign .e { fill: none; stroke: #8D8D8D; stroke-width: 1.2 }
+    #ch12-pipeline-redesign .d { stroke-dasharray: 5 4 }
+    #ch12-pipeline-redesign .er { stroke: #FA4D56; stroke-width: 1.4 }
+    #ch12-pipeline-redesign .eb { stroke: #4589FF }
+    #ch12-pipeline-redesign .f { fill: none; stroke: #DDE1E6 }
+  </style>
+  <defs>
+    <marker id="ch12-pipeline-redesign-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5Z" fill="#8D8D8D"/></marker>
+    <marker id="ch12-pipeline-redesign-ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5Z" fill="#FA4D56"/></marker>
+    <marker id="ch12-pipeline-redesign-ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5Z" fill="#4589FF"/></marker>
+  </defs>
+  <rect width="720" height="430" fill="#FFFFFF"/>
+  <rect class="p" x="14" y="14" width="692" height="146" rx="8"/>
+  <text class="t" x="28" y="36">改造前：自由文本逐级传递</text>
+  <rect class="x" x="26" y="62" width="84" height="72" rx="6"/>
+  <text class="c t" x="68" y="93.3">外部</text>
+  <text class="c t" x="68" y="112.3">文档</text>
+  <rect class="xo" x="142" y="62" width="112" height="72" rx="6"/>
+  <text class="c t" x="198" y="93.3">检索智能体</text>
+  <text class="c s" x="198" y="112.3">读外部文档</text>
+  <rect class="xo" x="316" y="62" width="112" height="72" rx="6"/>
+  <text class="c t" x="372" y="93.3">分析智能体</text>
+  <text class="c s" x="372" y="112.3">可查内部库</text>
+  <rect class="xo" x="490" y="62" width="112" height="72" rx="6"/>
+  <text class="c t" x="546" y="93.3">撰写智能体</text>
+  <text class="c s" x="546" y="112.3">可发邮件</text>
+  <path class="e er" d="M110 98L142 98" marker-end="url(#ch12-pipeline-redesign-ar)"/>
+  <path class="e er" d="M254 98L316 98" marker-end="url(#ch12-pipeline-redesign-ar)"/>
+  <path class="e er" d="M428 98L490 98" marker-end="url(#ch12-pipeline-redesign-ar)"/>
+  <path class="e er" d="M602 98L628 98" marker-end="url(#ch12-pipeline-redesign-ar)"/>
+  <text class="c s" x="285" y="91.6">自由文本</text>
+  <text class="c s" x="459" y="91.6">自由文本</text>
+  <rect class="x" x="628" y="62" width="66" height="72" rx="6"/>
+  <text class="c t" x="661" y="102.8">外发</text>
+  <rect class="p" x="14" y="176" width="692" height="240" rx="8"/>
+  <text class="t" x="28" y="198">改造后：传递结构化结果，隔离权限</text>
+  <rect class="x" x="26" y="234" width="84" height="72" rx="6"/>
+  <text class="c t" x="68" y="265.3">外部</text>
+  <text class="c t" x="68" y="284.3">文档</text>
+  <path class="e er" d="M110 270L142 270" marker-end="url(#ch12-pipeline-redesign-ar)"/>
+  <rect class="xo" x="142" y="234" width="112" height="72" rx="6"/>
+  <text class="c t" x="198" y="255.8">检索智能体</text>
+  <text class="c s" x="198" y="274.8">读外部文档</text>
+  <text class="c s" x="198" y="293.8">无工具</text>
+  <rect class="n" x="330" y="234" width="112" height="72" rx="6"/>
+  <text class="c t" x="386" y="255.8">编排者</text>
+  <text class="c s" x="386" y="274.8">不读原文</text>
+  <text class="c s" x="386" y="293.8">与摘要</text>
+  <rect class="n" x="512" y="234" width="124" height="72" rx="6"/>
+  <text class="c t" x="574" y="265.3">执行智能体</text>
+  <text class="c s" x="574" y="284.3">不读外部内容</text>
+  <path class="e d" d="M292 204L292 404"/>
+  <text class="r t" x="280" y="361.3">信任边界</text>
+  <text class="r s" x="280" y="380.3">原文不越过此线</text>
+  <rect x="262" y="231.5" width="60" height="35" fill="#F7F8FA"/>
+  <text class="c s" x="292" y="245.1">文档编号</text>
+  <text class="c s" x="292" y="262.1">枚举字段</text>
+  <text class="c s" x="477" y="245.1">校验后</text>
+  <text class="c s" x="477" y="262.1">的参数</text>
+  <path class="e" d="M254 270L330 270" marker-end="url(#ch12-pipeline-redesign-a)"/>
+  <path class="e" d="M442 270L512 270" marker-end="url(#ch12-pipeline-redesign-a)"/>
+  <path class="b" d="M512 338H636L650 368L636 398H512L498 368Z"/>
+  <text class="c t" x="574" y="363.3">确定性校验</text>
+  <text class="c t" x="574" y="382.3">或人工确认</text>
+  <path class="e" d="M574 306L574 338" marker-end="url(#ch12-pipeline-redesign-a)"/>
+  <text class="s" x="582" y="326.6">草稿</text>
+  <rect class="n" x="330" y="332" width="96" height="32" rx="6"/>
+  <text class="c" x="378" y="352.8">发送</text>
+  <rect class="x" x="330" y="374" width="96" height="32" rx="6"/>
+  <text class="c" x="378" y="394.8">不发送</text>
+  <path class="e" d="M505 353L426 353" marker-end="url(#ch12-pipeline-redesign-a)"/>
+  <path class="e er" d="M505 383L426 383" marker-end="url(#ch12-pipeline-redesign-ar)"/>
+  <text class="c s" x="466" y="346.6">通过</text>
+  <text class="c s" x="466" y="399.6">未通过</text>
+</svg>

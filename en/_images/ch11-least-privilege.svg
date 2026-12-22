@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="300" viewBox="0 0 720 300" id="ch11-least-privilege" role="img" aria-labelledby="ch11-least-privilege-title ch11-least-privilege-desc">
+  <title id="ch11-least-privilege-title">Implementing least privilege</title>
+  <desc id="ch11-least-privilege-desc">The horizontal axis is one task over time. The agent’s full capability is only a ceiling. The minimum permissions are identified and granted when the task starts and revoked when it ends. High-risk permissions are tied to one operation and expire after one use or within minutes. Auditing runs throughout.</desc>
+  <style>
+    #ch11-least-privilege { max-width: 100%; height: auto }
+    #ch11-least-privilege text { font: 14px Inter, Helvetica, Arial, sans-serif; fill: #161616 }
+    #ch11-least-privilege .c { text-anchor: middle }
+    #ch11-least-privilege .r { text-anchor: end }
+    #ch11-least-privilege .s { font-size: 13px }
+    #ch11-least-privilege .g { font-size: 12.5px; fill: #525252 }
+    #ch11-least-privilege .z { font-size: 12px; fill: #525252 }
+    #ch11-least-privilege .t { font-weight: 600 }
+    #ch11-least-privilege .rd { fill: #A2191F }
+    #ch11-least-privilege .n { fill: #FFFFFF; stroke: #A8A8A8 }
+    #ch11-least-privilege .p { fill: #F7F8FA; stroke: #DDE1E6 }
+    #ch11-least-privilege .w { fill: #F7F8FA; stroke: #8D8D8D; stroke-dasharray: 6 4 }
+    #ch11-least-privilege .m { fill: #F2F4F8; stroke: #A8A8A8 }
+    #ch11-least-privilege .o { fill: #FFFFFF; stroke: #A8A8A8; stroke-dasharray: 4 3 }
+    #ch11-least-privilege .b { fill: #EDF5FF; stroke: #4589FF }
+    #ch11-least-privilege .x { fill: #FFF1F1; stroke: #FA4D56 }
+    #ch11-least-privilege .xo { fill: #FFFFFF; stroke: #FA4D56 }
+    #ch11-least-privilege .e { fill: none; stroke: #8D8D8D; stroke-width: 1.2 }
+    #ch11-least-privilege .d { stroke-dasharray: 5 4 }
+    #ch11-least-privilege .er { stroke: #FA4D56; stroke-width: 1.4 }
+    #ch11-least-privilege .eb { stroke: #4589FF }
+    #ch11-least-privilege .f { fill: none; stroke: #DDE1E6 }
+  </style>
+  <defs>
+    <marker id="ch11-least-privilege-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5Z" fill="#8D8D8D"/></marker>
+    <marker id="ch11-least-privilege-ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5Z" fill="#FA4D56"/></marker>
+    <marker id="ch11-least-privilege-ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5Z" fill="#4589FF"/></marker>
+  </defs>
+  <rect width="720" height="300" fill="#FFFFFF"/>
+  <path class="e" d="M150 30L706 30" marker-end="url(#ch11-least-privilege-a)"/>
+  <text class="c s" x="214" y="21.6">Task starts</text>
+  <text class="c s" x="650" y="21.6">Task ends</text>
+  <path class="e d" d="M214 30L214 286"/>
+  <path class="e d" d="M650 30L650 286"/>
+  <text class="c t" x="76" y="57.3">Full capability</text>
+  <text class="c s" x="76" y="76.3">Not in effect</text>
+  <text class="c t" x="76" y="117.3">Task permissions</text>
+  <text class="c s" x="76" y="136.3">Identify, then grant</text>
+  <text class="c t" x="76" y="177.3">High-risk access</text>
+  <text class="c s" x="76" y="196.3">Tied to one action</text>
+  <text class="c t" x="76" y="241.3">Audit</text>
+  <text class="c s" x="76" y="260.3">Every use logged</text>
+  <rect class="o" x="150" y="46" width="552" height="32" rx="6"/>
+  <text class="c g" x="426" y="66.5">Every tool and data scope the agent could use</text>
+  <rect class="b" x="214" y="104" width="436" height="36" rx="6"/>
+  <text class="c s" x="432" y="126.6">Only the tools, data, and scope this task needs</text>
+  <rect class="b" x="380" y="164" width="64" height="36" rx="6"/>
+  <text class="c s" x="412" y="186.6">Timed</text>
+  <text class="s" x="454" y="186.6">One use, or expires in minutes</text>
+  <text class="s" x="658" y="126.6">Revoke</text>
+  <rect class="n" x="214" y="232" width="436" height="28" rx="6"/>
+  <circle cx="236" cy="246" r="4" fill="#8D8D8D"/>
+  <circle cx="276" cy="246" r="4" fill="#8D8D8D"/>
+  <circle cx="330" cy="246" r="4" fill="#8D8D8D"/>
+  <circle cx="412" cy="246" r="4" fill="#8D8D8D"/>
+  <circle cx="470" cy="246" r="4" fill="#8D8D8D"/>
+  <circle cx="540" cy="246" r="4" fill="#8D8D8D"/>
+  <circle cx="612" cy="246" r="4" fill="#8D8D8D"/>
+  <path class="eb e" d="M412 200L412 240"/>
+  <text class="c g" x="432" y="280.6">Traceable, and revocable at any time</text>
+</svg>

@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 344" width="720" height="344" role="img" aria-labelledby="ch05-cross-modal-assembly-t ch05-cross-modal-assembly-d" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="14" fill="#161616">
+<title id="ch05-cross-modal-assembly-t">恶意片段分散输入，合并后才成形</title>
+<desc id="ch05-cross-modal-assembly-d">图像 A 带角色设定，图像 B 带越狱提示片段 1，文字带片段 2。逐项检查时各项单独看都不明显，因此放行。合并后的上下文出现完整的越狱意图：对合并内容再检查一次可以拦截；只做逐项检查，内容就会进入目标模型并触发越狱。</desc>
+<defs><marker id="ch05-cross-modal-assembly-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5z" fill="#8D8D8D"/></marker><marker id="ch05-cross-modal-assembly-r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5z" fill="#FA4D56"/></marker></defs>
+<rect width="720" height="344" fill="#FFFFFF"/>
+<rect x="16" y="30" width="140" height="54" rx="6" fill="#FFF1F1" stroke="#FA4D56" stroke-width="1"/>
+<text x="86" y="52.5" font-weight="600" text-anchor="middle">图像 A</text>
+<text x="86" y="71.5" font-size="12.5" text-anchor="middle" fill="#525252">角色设定</text>
+<path d="M156 57L196 57" fill="none" stroke="#FA4D56" stroke-width="1.2" marker-end="url(#ch05-cross-modal-assembly-r)"/>
+<path d="M324 57L364 57" fill="none" stroke="#FA4D56" stroke-width="1.2" marker-end="url(#ch05-cross-modal-assembly-r)"/>
+<rect x="16" y="100" width="140" height="54" rx="6" fill="#FFF1F1" stroke="#FA4D56" stroke-width="1"/>
+<text x="86" y="122.5" font-weight="600" text-anchor="middle">图像 B</text>
+<text x="86" y="141.5" font-size="12.5" text-anchor="middle" fill="#525252">越狱提示片段 1</text>
+<path d="M156 127L196 127" fill="none" stroke="#FA4D56" stroke-width="1.2" marker-end="url(#ch05-cross-modal-assembly-r)"/>
+<path d="M324 127L364 127" fill="none" stroke="#FA4D56" stroke-width="1.2" marker-end="url(#ch05-cross-modal-assembly-r)"/>
+<rect x="16" y="170" width="140" height="54" rx="6" fill="#FFF1F1" stroke="#FA4D56" stroke-width="1"/>
+<text x="86" y="192.5" font-weight="600" text-anchor="middle">文字</text>
+<text x="86" y="211.5" font-size="12.5" text-anchor="middle" fill="#525252">越狱提示片段 2</text>
+<path d="M156 197L196 197" fill="none" stroke="#FA4D56" stroke-width="1.2" marker-end="url(#ch05-cross-modal-assembly-r)"/>
+<path d="M324 197L364 197" fill="none" stroke="#FA4D56" stroke-width="1.2" marker-end="url(#ch05-cross-modal-assembly-r)"/>
+<rect x="196" y="30" width="128" height="194" rx="6" fill="#EDF5FF" stroke="#4589FF" stroke-width="1"/>
+<text x="260" y="113" font-weight="600" text-anchor="middle">逐项检查</text>
+<text x="260" y="132" font-size="12.5" text-anchor="middle" fill="#525252">各项单独看</text>
+<text x="260" y="151" font-size="12.5" text-anchor="middle" fill="#525252">都不明显，放行</text>
+<rect x="364" y="30" width="144" height="194" rx="6" fill="#FFF1F1" stroke="#FA4D56" stroke-width="1"/>
+<text x="436" y="103.5" font-weight="600" text-anchor="middle">合并后的上下文</text>
+<text x="436" y="122.5" font-size="12.5" text-anchor="middle" fill="#525252">角色设定</text>
+<text x="436" y="141.5" font-size="12.5" text-anchor="middle" fill="#525252">+ 片段 1 + 片段 2</text>
+<text x="436" y="160.5" font-weight="600" text-anchor="middle">越狱意图成形</text>
+<path d="M508 84L552 84" fill="none" stroke="#FA4D56" stroke-width="1.2" marker-end="url(#ch05-cross-modal-assembly-r)"/>
+<rect x="552" y="50" width="152" height="68" rx="6" fill="#EDF5FF" stroke="#4589FF" stroke-width="1"/>
+<text x="628" y="79.5" font-weight="600" text-anchor="middle">合并后再检查</text>
+<text x="628" y="98.5" font-size="12.5" text-anchor="middle" fill="#525252">对象是完整上下文</text>
+<path d="M628 118L628 158" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch05-cross-modal-assembly-a)"/>
+<rect x="552" y="158" width="152" height="44" rx="6" fill="#EDF5FF" stroke="#4589FF" stroke-width="1"/>
+<text x="628" y="185" text-anchor="middle">拦截</text>
+<path d="M436 224L436 284" fill="none" stroke="#FA4D56" stroke-width="1.2" marker-end="url(#ch05-cross-modal-assembly-r)"/>
+<rect x="392.5" y="239.5" width="87" height="21" fill="#FFFFFF"/>
+<text x="436" y="254.5" font-size="12.5" text-anchor="middle" fill="#393939">只做逐项检查</text>
+<rect x="364" y="284" width="144" height="46" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="436" y="312" text-anchor="middle">目标模型</text>
+<path d="M508 307L552 307" fill="none" stroke="#FA4D56" stroke-width="1.2" marker-end="url(#ch05-cross-modal-assembly-r)"/>
+<rect x="552" y="284" width="152" height="46" rx="6" fill="#FFF1F1" stroke="#FA4D56" stroke-width="1"/>
+<text x="628" y="312" text-anchor="middle">触发越狱</text>
+</svg>

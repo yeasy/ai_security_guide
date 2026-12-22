@@ -1,0 +1,124 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="897" viewBox="0 0 720 897" id="ch14-ap2-human-not-present" role="img" aria-labelledby="ch14-ap2-human-not-present-title ch14-ap2-human-not-present-desc">
+  <title id="ch14-ap2-human-not-present-title">An AP2 transaction in Human Not Present mode</title>
+  <desc id="ch14-ap2-human-not-present-desc">While authorizing in advance, the user confirms constraints on the Trusted Surface, which signs the open mandates with the user’s key. No one is involved in the ordering stage. The agent creates closed mandates from the merchant-signed checkout. The credential provider evaluates each constraint and issues a token limited to this transaction only if all pass. If the total exceeds the limit, it returns a receipt with an error and no token. The merchant and its payment processor then verify in turn and issue receipts.</desc>
+  <style>
+    #ch14-ap2-human-not-present { max-width: 100%; height: auto }
+    #ch14-ap2-human-not-present text { font: 14px Inter, Helvetica, Arial, sans-serif; fill: #161616 }
+    #ch14-ap2-human-not-present .c { text-anchor: middle }
+    #ch14-ap2-human-not-present .r { text-anchor: end }
+    #ch14-ap2-human-not-present .s { font-size: 13px }
+    #ch14-ap2-human-not-present .g { font-size: 12.5px; fill: #525252 }
+    #ch14-ap2-human-not-present .z { font-size: 12px; fill: #525252 }
+    #ch14-ap2-human-not-present .t { font-weight: 600 }
+    #ch14-ap2-human-not-present .rd { fill: #A2191F }
+    #ch14-ap2-human-not-present .n { fill: #FFFFFF; stroke: #A8A8A8 }
+    #ch14-ap2-human-not-present .p { fill: #F7F8FA; stroke: #DDE1E6 }
+    #ch14-ap2-human-not-present .w { fill: #F7F8FA; stroke: #8D8D8D; stroke-dasharray: 6 4 }
+    #ch14-ap2-human-not-present .m { fill: #F2F4F8; stroke: #A8A8A8 }
+    #ch14-ap2-human-not-present .o { fill: #FFFFFF; stroke: #A8A8A8; stroke-dasharray: 4 3 }
+    #ch14-ap2-human-not-present .b { fill: #EDF5FF; stroke: #4589FF }
+    #ch14-ap2-human-not-present .x { fill: #FFF1F1; stroke: #FA4D56 }
+    #ch14-ap2-human-not-present .xo { fill: #FFFFFF; stroke: #FA4D56 }
+    #ch14-ap2-human-not-present .e { fill: none; stroke: #8D8D8D; stroke-width: 1.2 }
+    #ch14-ap2-human-not-present .d { stroke-dasharray: 5 4 }
+    #ch14-ap2-human-not-present .er { stroke: #FA4D56; stroke-width: 1.4 }
+    #ch14-ap2-human-not-present .eb { stroke: #4589FF }
+    #ch14-ap2-human-not-present .f { fill: none; stroke: #DDE1E6 }
+  </style>
+  <defs>
+    <marker id="ch14-ap2-human-not-present-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5Z" fill="#8D8D8D"/></marker>
+    <marker id="ch14-ap2-human-not-present-ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5Z" fill="#FA4D56"/></marker>
+    <marker id="ch14-ap2-human-not-present-ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5Z" fill="#4589FF"/></marker>
+  </defs>
+  <rect width="720" height="897" fill="#FFFFFF"/>
+  <rect class="p" x="10" y="82" width="700" height="236" rx="8"/>
+  <rect class="p" x="10" y="326" width="700" height="557" rx="8"/>
+  <path d="M54 74V887" fill="none" stroke="#C6C6C6"/>
+  <path d="M176 74V887" fill="none" stroke="#C6C6C6"/>
+  <path d="M306 74V887" fill="none" stroke="#C6C6C6"/>
+  <path d="M436 74V887" fill="none" stroke="#C6C6C6"/>
+  <path d="M556 74V887" fill="none" stroke="#C6C6C6"/>
+  <path d="M664 74V887" fill="none" stroke="#C6C6C6"/>
+  <rect class="n" x="18" y="14" width="72" height="60" rx="5"/>
+  <text class="c t" x="54" y="48.8">User</text>
+  <rect class="n" x="135" y="14" width="82" height="60" rx="5"/>
+  <text class="c t" x="176" y="40.3">Trusted</text>
+  <text class="c t" x="176" y="57.3">Surface</text>
+  <rect class="n" x="264" y="14" width="84" height="60" rx="5"/>
+  <text class="c t" x="306" y="40.3">Shopping</text>
+  <text class="c t" x="306" y="57.3">Agent</text>
+  <rect class="n" x="394" y="14" width="84" height="60" rx="5"/>
+  <text class="c t" x="436" y="48.8">Merchant</text>
+  <rect class="n" x="510" y="14" width="92" height="60" rx="5"/>
+  <text class="c t" x="556" y="40.3">Credential</text>
+  <text class="c t" x="556" y="57.3">Provider</text>
+  <rect class="n" x="618" y="14" width="92" height="60" rx="5"/>
+  <text class="c t" x="664" y="31.8">Merchant</text>
+  <text class="c t" x="664" y="48.8">Payment</text>
+  <text class="c t" x="664" y="65.8">Processor</text>
+  <rect x="20" y="89" width="268.965" height="18" fill="#F7F8FA"/>
+  <text class="t" x="22" y="102">Advance authorization: user present</text>
+  <rect x="81.0675" y="113" width="197.865" height="18" fill="#F7F8FA"/>
+  <text class="c s" x="180" y="126.6">Buy size 42 at USD 120 or less</text>
+  <path class="e" d="M56 132L304 132" marker-end="url(#ch14-ap2-human-not-present-a)"/>
+  <rect x="186.69" y="138.5" width="108.62" height="52" fill="#F7F8FA"/>
+  <text class="c s" x="241" y="152.1">Open mandates:</text>
+  <text class="c s" x="241" y="169.1">item, merchants,</text>
+  <text class="c s" x="241" y="186.1">limit, agent key</text>
+  <path class="e" d="M304 193L178 193" marker-end="url(#ch14-ap2-human-not-present-a)"/>
+  <rect x="70.0825" y="199.5" width="89.835" height="35" fill="#F7F8FA"/>
+  <text class="c s" x="115" y="213.1">Show limits,</text>
+  <text class="c s" x="115" y="230.1">authenticate</text>
+  <path class="e" d="M174 237L56 237" marker-end="url(#ch14-ap2-human-not-present-a)"/>
+  <rect x="85.455" y="245" width="59.09" height="18" fill="#F7F8FA"/>
+  <text class="c s" x="115" y="258.6">Consent</text>
+  <path class="e d" d="M56 264L174 264" marker-end="url(#ch14-ap2-human-not-present-a)"/>
+  <rect x="192.54" y="270.5" width="96.92" height="35" fill="#F7F8FA"/>
+  <text class="c s" x="241" y="284.1">User-signed</text>
+  <text class="c s" x="241" y="301.1">open mandates</text>
+  <path class="e" d="M178 308L304 308" marker-end="url(#ch14-ap2-human-not-present-a)"/>
+  <rect x="20" y="333" width="257.241" height="18" fill="#F7F8FA"/>
+  <text class="t" x="22" y="346">Autonomous ordering: user has left</text>
+  <rect x="303.365" y="357" width="135.27" height="18" fill="#F7F8FA"/>
+  <text class="c s" x="371" y="370.6">Build cart, checkout</text>
+  <path class="e" d="M308 376L434 376" marker-end="url(#ch14-ap2-human-not-present-a)"/>
+  <rect x="314.35" y="382.5" width="113.3" height="35" fill="#F7F8FA"/>
+  <text class="c s" x="371" y="396.1">Signed checkout,</text>
+  <text class="c s" x="371" y="413.1">total USD 115</text>
+  <path class="e d" d="M434 420L308 420" marker-end="url(#ch14-ap2-human-not-present-a)"/>
+  <rect class="n" x="196" y="430" width="220" height="49" rx="5"/>
+  <text class="c t" x="306" y="449.8">Code creates closed mandates</text>
+  <text class="c s" x="306" y="468.8">Signed with agent’s private key</text>
+  <rect x="328.688" y="487" width="204.625" height="18" fill="#F7F8FA"/>
+  <text class="c s" x="431" y="500.6">Open, closed Payment Mandates</text>
+  <path class="e" d="M308 506L554 506" marker-end="url(#ch14-ap2-human-not-present-a)"/>
+  <rect class="b" x="456" y="514" width="200" height="49" rx="5"/>
+  <text class="c t" x="556" y="533.8">Verify signatures, bindings,</text>
+  <text class="c t" x="556" y="552.8">and each constraint</text>
+  <rect x="352.965" y="569.5" width="156.07" height="35" fill="#F7F8FA"/>
+  <text class="c s" x="431" y="583.1">Fail, e.g. total USD 125:</text>
+  <text class="c s" x="431" y="600.1">error receipt, no token</text>
+  <path class="e er d" d="M554 607L308 607" marker-end="url(#ch14-ap2-human-not-present-ar)"/>
+  <rect x="333.075" y="615" width="195.85" height="18" fill="#F7F8FA"/>
+  <text class="c s" x="431" y="628.6">Pass: token for this purchase</text>
+  <path class="e d" d="M554 634L308 634" marker-end="url(#ch14-ap2-human-not-present-a)"/>
+  <rect x="305.575" y="640.5" width="130.85" height="35" fill="#F7F8FA"/>
+  <text class="c s" x="371" y="654.1">Token, open, closed</text>
+  <text class="c s" x="371" y="671.1">Checkout Mandates</text>
+  <path class="e" d="M308 678L434 678" marker-end="url(#ch14-ap2-human-not-present-a)"/>
+  <rect class="b" x="336" y="686" width="200" height="49" rx="5"/>
+  <text class="c t" x="436" y="705.8">Check hash, product,</text>
+  <text class="c t" x="436" y="724.8">and merchant limits</text>
+  <rect x="468.553" y="743" width="162.895" height="18" fill="#F7F8FA"/>
+  <text class="c s" x="550" y="756.6">Token and checkout hash</text>
+  <path class="e" d="M438 762L662 762" marker-end="url(#ch14-ap2-human-not-present-a)"/>
+  <rect class="b" x="540" y="770" width="164" height="49" rx="5"/>
+  <text class="c t" x="622" y="789.8">Verify Payment</text>
+  <text class="c t" x="622" y="808.8">Mandate, bindings</text>
+  <rect x="430.3" y="827" width="109.4" height="18" fill="#F7F8FA"/>
+  <text class="c s" x="485" y="840.6">Payment receipt</text>
+  <path class="e d" d="M662 846L308 846" marker-end="url(#ch14-ap2-human-not-present-a)"/>
+  <rect x="312.757" y="854" width="116.485" height="18" fill="#F7F8FA"/>
+  <text class="c s" x="371" y="867.6">Checkout receipt</text>
+  <path class="e d" d="M434 873L308 873" marker-end="url(#ch14-ap2-human-not-present-a)"/>
+</svg>

@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 308" width="720" height="308" role="img" aria-labelledby="ch09-semantic-analysis-t ch09-semantic-analysis-d" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="14" fill="#161616">
+<title id="ch09-semantic-analysis-t">语义分析的送检与判定</title>
+<desc id="ch09-semantic-analysis-d">规范化后的输入先看是否命中关键词规则。命中的一律送入安全分类模型，未命中的按业务风险等级或抽样决定是否送检，不送检的继续处理，但不视为安全。分类模型给出的恶意概率高于阈值时拒绝或标记，否则通过。分类服务超时或出错时，高风险操作按未通过处理。</desc>
+<defs><marker id="ch09-semantic-analysis-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5z" fill="#8D8D8D"/></marker><marker id="ch09-semantic-analysis-r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5z" fill="#FA4D56"/></marker></defs>
+<rect width="720" height="308" fill="#FFFFFF"/>
+<rect x="10" y="34" width="80" height="48" rx="24" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="50" y="54.5" text-anchor="middle">规范化后</text>
+<text x="50" y="71.5" text-anchor="middle">的输入</text>
+<path d="M128 26H230L246 58L230 90H128L112 58Z" fill="#EDF5FF" stroke="#4589FF" stroke-width="1"/>
+<text x="179" y="55" text-anchor="middle">命中关键词</text>
+<text x="179" y="71" text-anchor="middle">规则？</text>
+<rect x="292" y="26" width="138" height="64" rx="6" fill="#EDF5FF" stroke="#4589FF" stroke-width="1"/>
+<text x="361" y="46" text-anchor="middle">安全分类模型</text>
+<text x="361" y="63" font-size="12.5" text-anchor="middle" fill="#525252">Prompt Guard、</text>
+<text x="361" y="80" font-size="12.5" text-anchor="middle" fill="#525252">Llama Guard 等</text>
+<path d="M478 26H586L602 58L586 90H478L462 58Z" fill="#EDF5FF" stroke="#4589FF" stroke-width="1"/>
+<text x="532" y="55" text-anchor="middle">恶意概率</text>
+<text x="532" y="71" text-anchor="middle">&gt; 阈值？</text>
+<rect x="644" y="10" width="66" height="42" rx="21" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="677" y="28" font-size="13" text-anchor="middle">拒绝</text>
+<text x="677" y="44" font-size="13" text-anchor="middle">或标记</text>
+<rect x="644" y="68" width="66" height="36" rx="18" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="677" y="91" font-size="13" text-anchor="middle">通过</text>
+<path d="M90 58L111 58" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch09-semantic-analysis-a)"/>
+<path d="M246 58L291 58" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch09-semantic-analysis-a)"/>
+<text x="268" y="49.5" font-size="12" text-anchor="middle" fill="#393939">命中</text>
+<path d="M430 58L461 58" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch09-semantic-analysis-a)"/>
+<path d="M602 58L618 58Q626 58 626 50L626 39Q626 31 634 31L643 31" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch09-semantic-analysis-a)"/>
+<path d="M602 58L618 58Q626 58 626 66L626 78Q626 86 634 86L643 86" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch09-semantic-analysis-a)"/>
+<text x="620" y="33.5" font-size="12" text-anchor="end" fill="#393939">是</text>
+<text x="620" y="94.5" font-size="12" text-anchor="end" fill="#393939">否</text>
+<path d="M128 148H230L246 180L230 212H128L112 180Z" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="179" y="177" text-anchor="middle">按业务风险</text>
+<text x="179" y="193" text-anchor="middle">或抽样送检？</text>
+<path d="M179 90L179 147" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch09-semantic-analysis-a)"/>
+<text x="187" y="122.5" font-size="12.5" fill="#393939">未命中</text>
+<path d="M246 180L318 180Q326 180 326 172L326 91" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch09-semantic-analysis-a)"/>
+<text x="284" y="172.5" font-size="12.5" text-anchor="middle" fill="#393939">送检</text>
+<path d="M179 212L179 255" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch09-semantic-analysis-a)"/>
+<text x="187" y="237.5" font-size="12.5" fill="#393939">不送检</text>
+<rect x="96" y="256" width="166" height="42" rx="21" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="179" y="274" text-anchor="middle">继续处理</text>
+<text x="179" y="290" font-size="12.5" text-anchor="middle" fill="#525252">不视为安全</text>
+<path d="M396 90L396 255" fill="none" stroke="#8D8D8D" stroke-width="1.2" stroke-dasharray="4 3" marker-end="url(#ch09-semantic-analysis-a)"/>
+<text x="404" y="172.5" font-size="12.5" fill="#393939">超时或出错</text>
+<rect x="292" y="256" width="208" height="42" rx="21" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="396" y="274" text-anchor="middle">高风险操作</text>
+<text x="396" y="290" font-size="12.5" text-anchor="middle" fill="#525252">按未通过处理</text>
+</svg>

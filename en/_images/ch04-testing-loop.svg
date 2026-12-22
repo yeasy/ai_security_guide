@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 190" width="720" height="190" role="img" aria-labelledby="ch04-testing-loop-t ch04-testing-loop-d" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" fill="#161616">
+<title id="ch04-testing-loop-t">Automated prompt injection testing workflow</title>
+<desc id="ch04-testing-loop-d">A test input is taken from the payload library and submitted automatically. The response is analyzed to assess whether the injection succeeded. If so, a report is generated. If not, the workflow checks whether the request or cost limit has been reached. If it has not, the next payload is submitted. If it has, testing stops and a report is generated.</desc>
+<defs><marker id="ch04-testing-loop-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5z" fill="#8D8D8D"/></marker><marker id="ch04-testing-loop-r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5z" fill="#FA4D56"/></marker></defs>
+<rect width="720" height="190" fill="#FFFFFF"/>
+<path d="M10 22A52 8 0 0 1 114 22V64A52 8 0 0 1 10 64Z" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<path d="M10 22A52 8 0 0 0 114 22" fill="none" stroke="#A8A8A8" stroke-width="1"/>
+<text x="62" y="44" text-anchor="middle">Payload</text>
+<text x="62" y="62" text-anchor="middle">library</text>
+<rect x="150" y="16" width="104" height="54" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="202" y="39" text-anchor="middle">Automated</text>
+<text x="202" y="57" text-anchor="middle">submission</text>
+<rect x="290" y="16" width="104" height="54" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="342" y="39" text-anchor="middle">Response</text>
+<text x="342" y="57" text-anchor="middle">analysis</text>
+<path d="M446 12H550L566 43L550 74H446L430 43Z" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1" stroke-linejoin="round"/>
+<text x="498" y="39" text-anchor="middle">Injection</text>
+<text x="498" y="57" text-anchor="middle">succeeded?</text>
+<rect x="616" y="16" width="94" height="54" rx="27" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="663" y="48" text-anchor="middle">Report</text>
+<path d="M114 43L149 43" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch04-testing-loop-a)"/>
+<path d="M254 43L289 43" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch04-testing-loop-a)"/>
+<path d="M394 43L429 43" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch04-testing-loop-a)"/>
+<path d="M566 43L615 43" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch04-testing-loop-a)"/>
+<text x="590" y="35.5" font-size="12.5" text-anchor="middle" fill="#393939">Yes</text>
+<path d="M434 118H562L578 148L562 178H434L418 148Z" fill="#EDF5FF" stroke="#4589FF" stroke-width="1" stroke-linejoin="round"/>
+<text x="498" y="144" text-anchor="middle">Request or cost</text>
+<text x="498" y="162" text-anchor="middle">limit reached?</text>
+<path d="M498 74L498 117" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch04-testing-loop-a)"/>
+<rect x="484.812" y="84.5" width="26.375" height="21" fill="#FFFFFF"/>
+<text x="498" y="99.5" font-size="12.5" text-anchor="middle" fill="#393939">No</text>
+<path d="M418 148L210 148Q202 148 202 140L202 71" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch04-testing-loop-a)"/>
+<rect x="237.188" y="137.5" width="145.625" height="21" fill="#FFFFFF"/>
+<text x="310" y="152.5" font-size="12.5" text-anchor="middle" fill="#393939">Try the next payload</text>
+<path d="M578 148L655 148Q663 148 663 140L663 71" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch04-testing-loop-a)"/>
+<text x="624" y="138.5" font-size="12.5" text-anchor="middle" fill="#393939">Yes, stop</text>
+<text x="404" y="138.5" font-size="12.5" text-anchor="middle" fill="#393939">No</text>
+</svg>

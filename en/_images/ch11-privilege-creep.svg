@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="282" viewBox="0 0 720 282" id="ch11-privilege-creep" role="img" aria-labelledby="ch11-privilege-creep-title ch11-privilege-creep-desc">
+  <title id="ch11-privilege-creep-title">How privileges accumulate</title>
+  <desc id="ch11-privilege-creep-desc">Privileges grow from reading files to writing files, running commands, and finally administrator access, widening sensitive access and external actions. Reassess the gate before each increase.</desc>
+  <style>
+    #ch11-privilege-creep { max-width: 100%; height: auto }
+    #ch11-privilege-creep text { font: 14px Inter, Helvetica, Arial, sans-serif; fill: #161616 }
+    #ch11-privilege-creep .c { text-anchor: middle }
+    #ch11-privilege-creep .r { text-anchor: end }
+    #ch11-privilege-creep .s { font-size: 13px }
+    #ch11-privilege-creep .g { font-size: 12.5px; fill: #525252 }
+    #ch11-privilege-creep .z { font-size: 12px; fill: #525252 }
+    #ch11-privilege-creep .t { font-weight: 600 }
+    #ch11-privilege-creep .rd { fill: #A2191F }
+    #ch11-privilege-creep .n { fill: #FFFFFF; stroke: #A8A8A8 }
+    #ch11-privilege-creep .p { fill: #F7F8FA; stroke: #DDE1E6 }
+    #ch11-privilege-creep .w { fill: #F7F8FA; stroke: #8D8D8D; stroke-dasharray: 6 4 }
+    #ch11-privilege-creep .m { fill: #F2F4F8; stroke: #A8A8A8 }
+    #ch11-privilege-creep .o { fill: #FFFFFF; stroke: #A8A8A8; stroke-dasharray: 4 3 }
+    #ch11-privilege-creep .b { fill: #EDF5FF; stroke: #4589FF }
+    #ch11-privilege-creep .x { fill: #FFF1F1; stroke: #FA4D56 }
+    #ch11-privilege-creep .xo { fill: #FFFFFF; stroke: #FA4D56 }
+    #ch11-privilege-creep .e { fill: none; stroke: #8D8D8D; stroke-width: 1.2 }
+    #ch11-privilege-creep .d { stroke-dasharray: 5 4 }
+    #ch11-privilege-creep .er { stroke: #FA4D56; stroke-width: 1.4 }
+    #ch11-privilege-creep .eb { stroke: #4589FF }
+    #ch11-privilege-creep .f { fill: none; stroke: #DDE1E6 }
+  </style>
+  <defs>
+    <marker id="ch11-privilege-creep-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5Z" fill="#8D8D8D"/></marker>
+    <marker id="ch11-privilege-creep-ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5Z" fill="#FA4D56"/></marker>
+    <marker id="ch11-privilege-creep-ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5Z" fill="#4589FF"/></marker>
+  </defs>
+  <rect width="720" height="282" fill="#FFFFFF"/>
+  <rect class="n" x="50" y="170" width="130" height="30" rx="4"/>
+  <text class="c s t" x="115" y="189.6">Read files</text>
+  <text class="c t" x="115" y="226.8">Initial</text>
+  <path class="e" d="M184 187L221 187" marker-end="url(#ch11-privilege-creep-a)"/>
+  <rect class="m" x="225" y="170" width="130" height="30" rx="4"/>
+  <text class="c s" x="290" y="189.6">Read files</text>
+  <rect class="n" x="225" y="136" width="130" height="30" rx="4"/>
+  <text class="c s t" x="290" y="155.6">Write files</text>
+  <text class="c t" x="290" y="226.8">Expanded</text>
+  <path class="e" d="M359 187L396 187" marker-end="url(#ch11-privilege-creep-a)"/>
+  <rect class="m" x="400" y="170" width="130" height="30" rx="4"/>
+  <text class="c s" x="465" y="189.6">Read files</text>
+  <rect class="m" x="400" y="136" width="130" height="30" rx="4"/>
+  <text class="c s" x="465" y="155.6">Write files</text>
+  <rect class="n" x="400" y="102" width="130" height="30" rx="4"/>
+  <text class="c s t" x="465" y="121.6">Run commands</text>
+  <text class="c t" x="465" y="226.8">Additional</text>
+  <path class="e" d="M534 187L571 187" marker-end="url(#ch11-privilege-creep-a)"/>
+  <rect class="m" x="575" y="170" width="130" height="30" rx="4"/>
+  <text class="c s" x="640" y="189.6">Read files</text>
+  <rect class="m" x="575" y="136" width="130" height="30" rx="4"/>
+  <text class="c s" x="640" y="155.6">Write files</text>
+  <rect class="m" x="575" y="102" width="130" height="30" rx="4"/>
+  <text class="c s" x="640" y="121.6">Run commands</text>
+  <rect class="x" x="575" y="68" width="130" height="30" rx="4"/>
+  <text class="c s t" x="640" y="87.6">Administrator</text>
+  <text class="c t" x="640" y="226.8">Full</text>
+  <path class="e" d="M26 204L26 52" marker-end="url(#ch11-privilege-creep-a)"/>
+  <text class="g" x="14" y="20">Sensitive access [B] and external actions [C] widen</text>
+  <rect class="b" x="50" y="238" width="655" height="32" rx="6"/>
+  <text class="c t" x="377" y="258.8">With each new permission, reassess the gate under the Rule of Two</text>
+  <path class="e eb" d="M202.5 238L202.5 191" marker-end="url(#ch11-privilege-creep-ab)"/>
+  <path class="e eb" d="M377.5 238L377.5 191" marker-end="url(#ch11-privilege-creep-ab)"/>
+  <path class="e eb" d="M552.5 238L552.5 191" marker-end="url(#ch11-privilege-creep-ab)"/>
+</svg>

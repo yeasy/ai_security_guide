@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 282" width="720" height="282" role="img" aria-labelledby="ch10-incident-causal-chain-t ch10-incident-causal-chain-d" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="14" fill="#161616">
+<title id="ch10-incident-causal-chain-t">运行时事故的因果链与排查点</title>
+<desc id="ch10-incident-causal-chain-d">红色为攻击路径：攻击载荷进入系统，前置门控未拦截或被灰度放行，模型偏离原始任务，触发高风险工具调用，造成越权数据访问或外发。三处排查点分别是：前置门控处查检测漏拦，工具调用处查权限失守，数据访问处查工具执行。监控命中异常信号后，SecOps 启动响应。</desc>
+<defs><marker id="ch10-incident-causal-chain-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5z" fill="#8D8D8D"/></marker><marker id="ch10-incident-causal-chain-r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5z" fill="#FA4D56"/></marker></defs>
+<rect width="720" height="282" fill="#FFFFFF"/>
+<text x="10" y="30" font-size="12.5" fill="#525252">排查方向</text>
+<rect x="10" y="92" width="124" height="74" rx="6" fill="#FFF1F1" stroke="#FA4D56" stroke-width="1"/>
+<text x="72" y="125.5" text-anchor="middle">攻击载荷</text>
+<text x="72" y="142.5" text-anchor="middle">进入系统</text>
+<path d="M134 129L153 129" fill="none" stroke="#FA4D56" stroke-width="1.2" marker-end="url(#ch10-incident-causal-chain-r)"/>
+<rect x="154" y="92" width="124" height="74" rx="6" fill="#FFF1F1" stroke="#FA4D56" stroke-width="1"/>
+<text x="216" y="125.5" text-anchor="middle">前置门控未拦截</text>
+<text x="216" y="142.5" text-anchor="middle">或被灰度放行</text>
+<path d="M278 129L297 129" fill="none" stroke="#FA4D56" stroke-width="1.2" marker-end="url(#ch10-incident-causal-chain-r)"/>
+<rect x="160" y="12" width="112" height="42" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1" stroke-dasharray="4 3"/>
+<text x="216" y="38" text-anchor="middle">检测漏拦？</text>
+<path d="M216 54L216 91" fill="none" stroke="#8D8D8D" stroke-width="1.2" stroke-dasharray="4 3" marker-end="url(#ch10-incident-causal-chain-a)"/>
+<rect x="298" y="92" width="124" height="74" rx="6" fill="#FFF1F1" stroke="#FA4D56" stroke-width="1"/>
+<text x="360" y="125.5" text-anchor="middle">模型偏离</text>
+<text x="360" y="142.5" text-anchor="middle">原始任务</text>
+<path d="M422 129L441 129" fill="none" stroke="#FA4D56" stroke-width="1.2" marker-end="url(#ch10-incident-causal-chain-r)"/>
+<rect x="442" y="92" width="124" height="74" rx="6" fill="#FFF1F1" stroke="#FA4D56" stroke-width="1"/>
+<text x="504" y="125.5" text-anchor="middle">触发高风险</text>
+<text x="504" y="142.5" text-anchor="middle">工具调用</text>
+<path d="M566 129L585 129" fill="none" stroke="#FA4D56" stroke-width="1.2" marker-end="url(#ch10-incident-causal-chain-r)"/>
+<rect x="448" y="12" width="112" height="42" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1" stroke-dasharray="4 3"/>
+<text x="504" y="38" text-anchor="middle">权限失守？</text>
+<path d="M504 54L504 91" fill="none" stroke="#8D8D8D" stroke-width="1.2" stroke-dasharray="4 3" marker-end="url(#ch10-incident-causal-chain-a)"/>
+<rect x="586" y="92" width="124" height="74" rx="6" fill="#FFF1F1" stroke="#FA4D56" stroke-width="1"/>
+<text x="648" y="125.5" text-anchor="middle">越权数据访问</text>
+<text x="648" y="142.5" text-anchor="middle">或外发</text>
+<rect x="592" y="12" width="112" height="42" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1" stroke-dasharray="4 3"/>
+<text x="648" y="38" text-anchor="middle">工具执行？</text>
+<path d="M648 54L648 91" fill="none" stroke="#8D8D8D" stroke-width="1.2" stroke-dasharray="4 3" marker-end="url(#ch10-incident-causal-chain-a)"/>
+<rect x="442" y="212" width="268" height="54" rx="6" fill="#EDF5FF" stroke="#4589FF" stroke-width="1"/>
+<text x="576" y="244" font-weight="600" text-anchor="middle">监控命中异常信号</text>
+<path d="M648 166L648 211" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch10-incident-causal-chain-a)"/>
+<rect x="154" y="212" width="268" height="54" rx="6" fill="#EDF5FF" stroke="#4589FF" stroke-width="1"/>
+<text x="288" y="244" font-weight="600" text-anchor="middle">SecOps 启动响应</text>
+<path d="M442 239L423 239" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch10-incident-causal-chain-a)"/>
+</svg>

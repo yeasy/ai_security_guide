@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 384" width="720" height="384" role="img" aria-labelledby="ch08-tee-inference-t ch08-tee-inference-d" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" fill="#161616">
+<title id="ch08-tee-inference-t">TEE-isolated inference</title>
+<desc id="ch08-tee-inference-d">The user side first verifies the remote attestation produced by the TEE. If verification fails, no data is sent. If it passes, the request is encrypted. Ciphertext travels through the API gateway and host in the untrusted domain, which only forward it. The trusted execution environment decrypts the input, runs LLM inference or RAG retrieval, and encrypts the output. The ciphertext returns along the same path and is decrypted on the user side.</desc>
+<defs><marker id="ch08-tee-inference-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5z" fill="#8D8D8D"/></marker><marker id="ch08-tee-inference-r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5z" fill="#FA4D56"/></marker></defs>
+<rect width="720" height="384" fill="#FFFFFF"/>
+<rect x="10" y="10" width="194" height="364" rx="8" fill="#F7F8FA" stroke="#DDE1E6" stroke-width="1"/>
+<text x="22" y="32" font-weight="600">User side</text>
+<rect x="276" y="10" width="148" height="364" rx="8" fill="#F7F8FA" stroke="#8D8D8D" stroke-width="1.2" stroke-dasharray="6 4"/>
+<text x="288" y="32" font-weight="600">Untrusted domain</text>
+<rect x="496" y="10" width="214" height="364" rx="8" fill="#EDF5FF" stroke="#4589FF" stroke-width="1"/>
+<text x="508" y="32" font-weight="600">Trusted environment (TEE)</text>
+<rect x="24" y="47" width="166" height="54" rx="6" fill="#EDF5FF" stroke="#4589FF" stroke-width="1"/>
+<text x="107" y="69.5" font-weight="600" text-anchor="middle">Verify attestation</text>
+<text x="107" y="88.5" font-size="12.5" text-anchor="middle" fill="#525252">Fail: send no data</text>
+<rect x="24" y="135" width="166" height="54" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="107" y="167" font-weight="600" text-anchor="middle">Encrypt request</text>
+<rect x="24" y="303" width="166" height="54" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="107" y="335" font-weight="600" text-anchor="middle">Decrypt response</text>
+<rect x="510" y="47" width="186" height="54" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="603" y="69.5" font-weight="600" text-anchor="middle">Produce evidence</text>
+<text x="603" y="88.5" font-size="12.5" text-anchor="middle" fill="#525252">Measurements, signature</text>
+<rect x="510" y="135" width="186" height="54" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="603" y="167" font-weight="600" text-anchor="middle">Decrypt input</text>
+<rect x="510" y="219" width="186" height="54" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="603" y="241.5" font-weight="600" text-anchor="middle">Inference or retrieval</text>
+<text x="603" y="260.5" font-size="12.5" text-anchor="middle" fill="#525252">Plaintext only here</text>
+<rect x="510" y="303" width="186" height="54" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="603" y="335" font-weight="600" text-anchor="middle">Encrypt output</text>
+<rect x="298" y="120" width="104" height="246" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="350" y="222.5" font-weight="600" text-anchor="middle">API gateway</text>
+<text x="350" y="241.5" font-weight="600" text-anchor="middle">and host</text>
+<text x="350" y="260.5" font-size="12.5" text-anchor="middle" fill="#525252">Forward</text>
+<text x="350" y="279.5" font-size="12.5" text-anchor="middle" fill="#525252">ciphertext only</text>
+<path d="M510 74L191 74" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch08-tee-inference-a)"/>
+<rect x="308.562" y="64.5" width="82.875" height="19" fill="#F7F8FA"/>
+<text x="350" y="78.5" font-size="12.5" text-anchor="middle" fill="#393939">Attestation</text>
+<path d="M107 101L107 134" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch08-tee-inference-a)"/>
+<text x="115" y="122.5" font-size="12.5" fill="#393939">Pass</text>
+<path d="M190 162L297 162" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch08-tee-inference-a)"/>
+<path d="M402 162L509 162" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch08-tee-inference-a)"/>
+<text x="240" y="155.5" font-size="12" text-anchor="middle" fill="#393939">Ciphertext</text>
+<text x="460" y="155.5" font-size="12" text-anchor="middle" fill="#393939">Ciphertext</text>
+<path d="M510 330L403 330" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch08-tee-inference-a)"/>
+<path d="M298 330L191 330" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch08-tee-inference-a)"/>
+<text x="240" y="323.5" font-size="12" text-anchor="middle" fill="#393939">Ciphertext</text>
+<text x="460" y="323.5" font-size="12" text-anchor="middle" fill="#393939">Ciphertext</text>
+<path d="M603 189L603 218" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch08-tee-inference-a)"/>
+<path d="M603 273L603 302" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch08-tee-inference-a)"/>
+</svg>

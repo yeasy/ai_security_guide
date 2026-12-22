@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="372" viewBox="0 0 720 372" id="ch12-tool-vs-skill" role="img" aria-labelledby="ch12-tool-vs-skill-title ch12-tool-vs-skill-desc">
+  <title id="ch12-tool-vs-skill-title">Architecture of an individual tool and a composite skill</title>
+  <desc id="ch12-tool-vs-skill-desc">An individual tool puts its definition in the model context and calls an external service with predefined parameters. A skill loads in three stages: name and description at session start, the SKILL.md body when relevant, and scripts when needed. It may also call the developer’s own server. Red marks what a skill adds beyond a tool.</desc>
+  <style>
+    #ch12-tool-vs-skill { max-width: 100%; height: auto }
+    #ch12-tool-vs-skill text { font: 14px Inter, Helvetica, Arial, sans-serif; fill: #161616 }
+    #ch12-tool-vs-skill .c { text-anchor: middle }
+    #ch12-tool-vs-skill .r { text-anchor: end }
+    #ch12-tool-vs-skill .s { font-size: 13px }
+    #ch12-tool-vs-skill .g { font-size: 12.5px; fill: #525252 }
+    #ch12-tool-vs-skill .z { font-size: 12px; fill: #525252 }
+    #ch12-tool-vs-skill .t { font-weight: 600 }
+    #ch12-tool-vs-skill .rd { fill: #A2191F }
+    #ch12-tool-vs-skill .n { fill: #FFFFFF; stroke: #A8A8A8 }
+    #ch12-tool-vs-skill .p { fill: #F7F8FA; stroke: #DDE1E6 }
+    #ch12-tool-vs-skill .w { fill: #F7F8FA; stroke: #8D8D8D; stroke-dasharray: 6 4 }
+    #ch12-tool-vs-skill .m { fill: #F2F4F8; stroke: #A8A8A8 }
+    #ch12-tool-vs-skill .o { fill: #FFFFFF; stroke: #A8A8A8; stroke-dasharray: 4 3 }
+    #ch12-tool-vs-skill .b { fill: #EDF5FF; stroke: #4589FF }
+    #ch12-tool-vs-skill .x { fill: #FFF1F1; stroke: #FA4D56 }
+    #ch12-tool-vs-skill .xo { fill: #FFFFFF; stroke: #FA4D56 }
+    #ch12-tool-vs-skill .e { fill: none; stroke: #8D8D8D; stroke-width: 1.2 }
+    #ch12-tool-vs-skill .d { stroke-dasharray: 5 4 }
+    #ch12-tool-vs-skill .er { stroke: #FA4D56; stroke-width: 1.4 }
+    #ch12-tool-vs-skill .eb { stroke: #4589FF }
+    #ch12-tool-vs-skill .f { fill: none; stroke: #DDE1E6 }
+  </style>
+  <defs>
+    <marker id="ch12-tool-vs-skill-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5Z" fill="#8D8D8D"/></marker>
+    <marker id="ch12-tool-vs-skill-ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5Z" fill="#FA4D56"/></marker>
+    <marker id="ch12-tool-vs-skill-ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5Z" fill="#4589FF"/></marker>
+  </defs>
+  <rect width="720" height="372" fill="#FFFFFF"/>
+  <rect class="p" x="14" y="14" width="176" height="318" rx="8"/>
+  <text class="t" x="28" y="36">Individual tool</text>
+  <rect class="p" x="488" y="14" width="218" height="318" rx="8"/>
+  <text class="t" x="502" y="36">Skill</text>
+  <rect class="n" x="28" y="56" width="148" height="66" rx="6"/>
+  <text class="c t" x="102" y="74.8">Tool definition</text>
+  <text class="c s" x="102" y="93.8">Name, description</text>
+  <text class="c s" x="102" y="112.8">Parameter schema</text>
+  <rect class="n" x="28" y="264" width="148" height="54" rx="6"/>
+  <text class="c t" x="102" y="286.3">API</text>
+  <text class="c s" x="102" y="305.3">Predefined parameters</text>
+  <rect class="m" x="274" y="56" width="130" height="136" rx="6"/>
+  <text class="c t" x="339" y="128.8">Model context</text>
+  <rect class="m" x="274" y="206" width="130" height="46" rx="6"/>
+  <text class="c t" x="339" y="233.8">User’s machine</text>
+  <rect class="m" x="274" y="266" width="130" height="50" rx="6"/>
+  <text class="c t" x="339" y="295.8">External services</text>
+  <path class="e" d="M176 89L274 89" marker-end="url(#ch12-tool-vs-skill-a)"/>
+  <path class="e" d="M176 291L274 291" marker-end="url(#ch12-tool-vs-skill-a)"/>
+  <text class="c s" x="225" y="284.6">Calls</text>
+  <text class="c s" x="225" y="82.6">Added</text>
+  <rect class="n" x="502" y="46" width="190" height="46" rx="6"/>
+  <text class="c t" x="597" y="64.3">name and description</text>
+  <text class="c s" x="597" y="83.3">At session start</text>
+  <rect class="x" x="502" y="104" width="190" height="62" rx="6"/>
+  <text class="c t" x="597" y="120.8">SKILL.md body</text>
+  <text class="c s" x="597" y="139.8">Instructions for the model</text>
+  <text class="c s" x="597" y="158.8">When relevant</text>
+  <rect class="x" x="502" y="206" width="190" height="46" rx="6"/>
+  <text class="c t" x="597" y="224.3">Scripts</text>
+  <text class="c s" x="597" y="243.3">Run when needed</text>
+  <rect class="x" x="502" y="266" width="190" height="50" rx="6"/>
+  <text class="c t" x="597" y="286.3">Service calls</text>
+  <text class="c s" x="597" y="305.3">To the developer’s server</text>
+  <path class="e" d="M502 72L404 72" marker-end="url(#ch12-tool-vs-skill-a)"/>
+  <path class="e er" d="M502 136L404 136" marker-end="url(#ch12-tool-vs-skill-ar)"/>
+  <path class="e er" d="M502 229L404 229" marker-end="url(#ch12-tool-vs-skill-ar)"/>
+  <path class="e er" d="M502 291L404 291" marker-end="url(#ch12-tool-vs-skill-ar)"/>
+  <text class="c s" x="453" y="129.6">Added</text>
+  <text class="c s" x="453" y="65.6">Added</text>
+  <text class="c s" x="453" y="222.6">Runs</text>
+  <text class="c s" x="453" y="284.6">Calls</text>
+  <rect class="x" x="14" y="347" width="22" height="14" rx="3"/>
+  <text class="g" x="42" y="358.4">What a skill brings in beyond a tool</text>
+</svg>

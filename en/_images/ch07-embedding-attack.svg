@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 380" width="720" height="380" role="img" aria-labelledby="ch07-embedding-attack-t ch07-embedding-attack-d" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" fill="#161616">
+<title id="ch07-embedding-attack-t">A malicious document moves next to the target query and enters top-k</title>
+<desc id="ch07-embedding-attack-d">The attacker analyzes the embedding of the target query, crafts a document whose vector is close to it, and uploads the document. Write restrictions are the first place to stop it: only authorized identities can write to the store. If it gets through, the malicious document enters top-k when a user asks the target query. In the schematic on the right, the vector of the malicious document moves from far away to a position next to the target query, inside the top-k range.</desc>
+<defs><marker id="ch07-embedding-attack-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5z" fill="#8D8D8D"/></marker><marker id="ch07-embedding-attack-r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5z" fill="#FA4D56"/></marker></defs>
+<rect width="720" height="380" fill="#FFFFFF"/>
+<rect x="16" y="14" width="216" height="44" rx="6" fill="#FFF1F1" stroke="#FA4D56" stroke-width="1"/>
+<text x="124" y="41" text-anchor="middle">Analyze the query embedding</text>
+<rect x="16" y="84" width="216" height="44" rx="6" fill="#FFF1F1" stroke="#FA4D56" stroke-width="1"/>
+<text x="124" y="111" text-anchor="middle">Craft a document close to it</text>
+<rect x="16" y="154" width="216" height="44" rx="6" fill="#FFF1F1" stroke="#FA4D56" stroke-width="1"/>
+<text x="124" y="181" text-anchor="middle">Upload the document</text>
+<rect x="16" y="224" width="216" height="54" rx="6" fill="#EDF5FF" stroke="#4589FF" stroke-width="1"/>
+<text x="124" y="246.5" text-anchor="middle">Restrict writes</text>
+<text x="124" y="265.5" font-size="12.5" text-anchor="middle" fill="#525252">Only authorized identities</text>
+<rect x="16" y="312" width="216" height="44" rx="6" fill="#FFF1F1" stroke="#FA4D56" stroke-width="1"/>
+<text x="124" y="339" text-anchor="middle">Enters top-k for the query</text>
+<path d="M124 58L124 84" fill="none" stroke="#FA4D56" stroke-width="1.2" marker-end="url(#ch07-embedding-attack-r)"/>
+<path d="M124 128L124 154" fill="none" stroke="#FA4D56" stroke-width="1.2" marker-end="url(#ch07-embedding-attack-r)"/>
+<path d="M124 198L124 224" fill="none" stroke="#FA4D56" stroke-width="1.2" marker-end="url(#ch07-embedding-attack-r)"/>
+<path d="M124 278L124 312" fill="none" stroke="#FA4D56" stroke-width="1.2" marker-end="url(#ch07-embedding-attack-r)"/>
+<text x="136" y="299.5" font-size="12.5" fill="#393939">Not stopped</text>
+<rect x="268" y="14" width="436" height="342" rx="8" fill="#F7F8FA" stroke="#DDE1E6" stroke-width="1"/>
+<text x="282" y="38" font-weight="600">Embedding space (schematic)</text>
+<circle cx="430" cy="206" r="84" fill="#FFFFFF" stroke="#8D8D8D" stroke-dasharray="4 3"/>
+<text x="430" y="108" font-size="12.5" text-anchor="middle" fill="#525252">Top-k range</text>
+<circle cx="384" cy="164" r="5.5" fill="#FFFFFF" stroke="#8D8D8D"/>
+<circle cx="492" cy="240" r="5.5" fill="#FFFFFF" stroke="#8D8D8D"/>
+<circle cx="320" cy="290" r="5.5" fill="#FFFFFF" stroke="#8D8D8D"/>
+<circle cx="560" cy="300" r="5.5" fill="#FFFFFF" stroke="#8D8D8D"/>
+<circle cx="606" cy="232" r="5.5" fill="#FFFFFF" stroke="#8D8D8D"/>
+<circle cx="340" cy="92" r="5.5" fill="#FFFFFF" stroke="#8D8D8D"/>
+<circle cx="652" cy="320" r="5.5" fill="#FFFFFF" stroke="#8D8D8D"/>
+<circle cx="300" cy="170" r="5.5" fill="#FFFFFF" stroke="#8D8D8D"/>
+<circle cx="470" cy="322" r="5.5" fill="#FFFFFF" stroke="#8D8D8D"/>
+<path d="M423 206H437M430 199V213" stroke="#161616" stroke-width="2.4"/>
+<text x="416" y="232" font-size="13" font-weight="600" text-anchor="middle">Target query</text>
+<path d="M636 96L470 178" fill="none" stroke="#FA4D56" stroke-width="1.2" stroke-dasharray="4 3" marker-end="url(#ch07-embedding-attack-r)"/>
+<circle cx="640" cy="94" r="6" fill="#FFFFFF" stroke="#FA4D56"/>
+<circle cx="460" cy="183" r="6.5" fill="#FA4D56"/>
+<text x="640" y="76" font-size="12.5" text-anchor="middle" fill="#393939">before crafting</text>
+<text x="640" y="59" font-size="12.5" text-anchor="middle" fill="#393939">Malicious document,</text>
+<text x="552" y="166" font-size="12.5" fill="#393939">Crafted to move closer</text>
+<text x="606" y="254" font-size="12.5" text-anchor="middle" fill="#525252">Normal document</text>
+</svg>

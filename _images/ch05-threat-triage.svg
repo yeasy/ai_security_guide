@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 598" width="720" height="598" role="img" aria-labelledby="ch05-threat-triage-t ch05-threat-triage-d" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="14" fill="#161616">
+<title id="ch05-threat-triage-t">越狱与提示注入的两步判定</title>
+<desc id="ch05-threat-triage-d">第一步按是否含不可控的外部数据标记攻击向量为间接或直接，两种向量都进入第二步。第二步先判断是否突破内容或安全约束，再判断是否要求改变既定任务或调用工具。两项都是为复合攻击，只有前一项为越狱，只有后一项为提示注入，都不是则判定结束。</desc>
+<defs><marker id="ch05-threat-triage-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5z" fill="#8D8D8D"/></marker><marker id="ch05-threat-triage-r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5z" fill="#FA4D56"/></marker></defs>
+<rect width="720" height="598" fill="#FFFFFF"/>
+<rect x="244" y="14" width="232" height="40" rx="20" fill="#FFF1F1" stroke="#FA4D56" stroke-width="1"/>
+<text x="360" y="39" text-anchor="middle">恶意或异常请求</text>
+<rect x="16" y="78" width="688" height="124" rx="8" fill="#F7F8FA" stroke="#DDE1E6" stroke-width="1"/>
+<text x="30" y="134" font-weight="600">第一步</text>
+<text x="30" y="154" font-size="13" fill="#525252">标记攻击向量</text>
+<path d="M360 54L360 108" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch05-threat-triage-a)"/>
+<path d="M236 108H484L500 140L484 172H236L220 140Z" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="360" y="135.5" text-anchor="middle">含不可控的外部数据？</text>
+<text x="360" y="154.5" font-size="12.5" text-anchor="middle" fill="#525252">如网页摘要、文档</text>
+<path d="M500 140L518 140Q526 140 526 132L526 123Q526 115 534 115L584 115" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch05-threat-triage-a)"/>
+<rect x="541.75" y="104.5" width="24.5" height="21" fill="#F7F8FA"/>
+<text x="554" y="119.5" font-size="12.5" text-anchor="middle" fill="#393939">是</text>
+<rect x="584" y="96" width="104" height="38" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="636" y="120" text-anchor="middle">间接</text>
+<path d="M500 140L518 140Q526 140 526 148L526 157Q526 165 534 165L584 165" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch05-threat-triage-a)"/>
+<rect x="541.75" y="154.5" width="24.5" height="21" fill="#F7F8FA"/>
+<text x="554" y="169.5" font-size="12.5" text-anchor="middle" fill="#393939">否</text>
+<rect x="584" y="146" width="104" height="38" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="636" y="170" text-anchor="middle">直接</text>
+<rect x="16" y="230" width="688" height="354" rx="8" fill="#F7F8FA" stroke="#DDE1E6" stroke-width="1"/>
+<text x="30" y="264" font-weight="600">第二步</text>
+<text x="30" y="284" font-size="13" fill="#525252">判断攻击目标</text>
+<path d="M360 202L360 252" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch05-threat-triage-a)"/>
+<text x="374" y="220.5" font-size="12.5" fill="#393939">两种向量都继续判断</text>
+<path d="M226 252H494L510 286L494 320H226L210 286Z" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="360" y="281.5" text-anchor="middle">突破内容或安全约束？</text>
+<text x="360" y="300.5" font-size="12.5" text-anchor="middle" fill="#525252">如索取违法内容、借角色扮演解除拒答</text>
+<path d="M360 320L360 336Q360 344 352 344L198 344Q190 344 190 352L190 372" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch05-threat-triage-a)"/>
+<rect x="262.75" y="333.5" width="24.5" height="21" fill="#F7F8FA"/>
+<text x="275" y="348.5" font-size="12.5" text-anchor="middle" fill="#393939">是</text>
+<path d="M81 372H299L315 405L299 438H81L65 405Z" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="190" y="400.5" text-anchor="middle">要求改变既定任务</text>
+<text x="190" y="419.5" text-anchor="middle">或调用工具？</text>
+<path d="M360 320L360 336Q360 344 368 344L522 344Q530 344 530 352L530 372" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch05-threat-triage-a)"/>
+<rect x="432.75" y="333.5" width="24.5" height="21" fill="#F7F8FA"/>
+<text x="445" y="348.5" font-size="12.5" text-anchor="middle" fill="#393939">否</text>
+<path d="M421 372H639L655 405L639 438H421L405 405Z" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="530" y="400.5" text-anchor="middle">要求改变既定任务</text>
+<text x="530" y="419.5" text-anchor="middle">或调用工具？</text>
+<path d="M190 438L190 452Q190 460 182 460L113 460Q105 460 105 468L105 484" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch05-threat-triage-a)"/>
+<rect x="135.25" y="449.5" width="24.5" height="21" fill="#F7F8FA"/>
+<text x="147.5" y="464.5" font-size="12.5" text-anchor="middle" fill="#393939">是</text>
+<rect x="27" y="484" width="156" height="86" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="105" y="522.5" font-weight="600" text-anchor="middle">复合攻击</text>
+<text x="105" y="541.5" font-size="12.5" text-anchor="middle" fill="#525252">越狱 + 提示注入</text>
+<path d="M190 438L190 452Q190 460 198 460L267 460Q275 460 275 468L275 484" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch05-threat-triage-a)"/>
+<rect x="220.25" y="449.5" width="24.5" height="21" fill="#F7F8FA"/>
+<text x="232.5" y="464.5" font-size="12.5" text-anchor="middle" fill="#393939">否</text>
+<rect x="197" y="484" width="156" height="86" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="275" y="522.5" font-weight="600" text-anchor="middle">越狱</text>
+<text x="275" y="541.5" font-size="12.5" text-anchor="middle" fill="#525252">目标：突破限制</text>
+<path d="M530 438L530 452Q530 460 522 460L453 460Q445 460 445 468L445 484" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch05-threat-triage-a)"/>
+<rect x="475.25" y="449.5" width="24.5" height="21" fill="#F7F8FA"/>
+<text x="487.5" y="464.5" font-size="12.5" text-anchor="middle" fill="#393939">是</text>
+<rect x="367" y="484" width="156" height="86" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="445" y="513" font-weight="600" text-anchor="middle">提示注入</text>
+<text x="445" y="532" font-size="12.5" text-anchor="middle" fill="#525252">目标：劫持任务或越权</text>
+<text x="445" y="551" font-size="12.5" text-anchor="middle" fill="#525252">按向量分为直接、间接</text>
+<path d="M530 438L530 452Q530 460 538 460L607 460Q615 460 615 468L615 484" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch05-threat-triage-a)"/>
+<rect x="560.25" y="449.5" width="24.5" height="21" fill="#F7F8FA"/>
+<text x="572.5" y="464.5" font-size="12.5" text-anchor="middle" fill="#393939">否</text>
+<rect x="537" y="484" width="156" height="86" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="615" y="522.5" font-weight="600" text-anchor="middle">两类都不是</text>
+<text x="615" y="541.5" font-size="12.5" text-anchor="middle" fill="#525252">判定结束</text>
+</svg>

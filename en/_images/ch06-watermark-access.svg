@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 268" width="720" height="268" role="img" aria-labelledby="ch06-watermark-access-t ch06-watermark-access-d" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" fill="#161616">
+<title id="ch06-watermark-access-t">Where a watermark sits and what access verification needs</title>
+<desc id="ch06-watermark-access-d">Weight and activation watermarks sit inside the model. They are white-box watermarks, and verifying them requires model access. Output and behavioral watermarks show up in observable responses. They are black-box watermarks, and verifying them requires only API access.</desc>
+<defs><marker id="ch06-watermark-access-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5z" fill="#8D8D8D"/></marker><marker id="ch06-watermark-access-r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5z" fill="#FA4D56"/></marker></defs>
+<rect width="720" height="268" fill="#FFFFFF"/>
+<rect x="16" y="76" width="72" height="40" rx="20" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="52" y="101" text-anchor="middle">Input</text>
+<path d="M88 96L120 96" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch06-watermark-access-a)"/>
+<rect x="120" y="14" width="274" height="140" rx="8" fill="#F7F8FA" stroke="#DDE1E6" stroke-width="1"/>
+<text x="257" y="38" font-weight="600" text-anchor="middle">Inside the model</text>
+<rect x="430" y="14" width="274" height="140" rx="8" fill="#F7F8FA" stroke="#DDE1E6" stroke-width="1"/>
+<text x="567" y="38" font-weight="600" text-anchor="middle">Observable responses</text>
+<path d="M394 96L430 96" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch06-watermark-access-a)"/>
+<rect x="136" y="60" width="116" height="72" rx="6" fill="#EDF5FF" stroke="#4589FF" stroke-width="1"/>
+<text x="194" y="91.5" font-weight="600" text-anchor="middle">Weights</text>
+<text x="194" y="110.5" font-size="12.5" text-anchor="middle" fill="#525252">In the parameters</text>
+<rect x="262" y="60" width="116" height="72" rx="6" fill="#EDF5FF" stroke="#4589FF" stroke-width="1"/>
+<text x="320" y="91.5" font-weight="600" text-anchor="middle">Activations</text>
+<text x="320" y="110.5" font-size="12.5" text-anchor="middle" fill="#525252">In hidden values</text>
+<rect x="446" y="60" width="116" height="72" rx="6" fill="#EDF5FF" stroke="#4589FF" stroke-width="1"/>
+<text x="504" y="91.5" font-weight="600" text-anchor="middle">Output</text>
+<text x="504" y="110.5" font-size="12.5" text-anchor="middle" fill="#525252">In the content</text>
+<rect x="572" y="60" width="116" height="72" rx="6" fill="#EDF5FF" stroke="#4589FF" stroke-width="1"/>
+<text x="630" y="91.5" font-weight="600" text-anchor="middle">Behavior</text>
+<text x="630" y="110.5" font-size="12.5" text-anchor="middle" fill="#525252">In how it acts</text>
+<rect x="157" y="200" width="200" height="54" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="257" y="222.5" font-weight="600" text-anchor="middle">White-box verification</text>
+<text x="257" y="241.5" font-size="12.5" text-anchor="middle" fill="#525252">Requires model access</text>
+<path d="M257 200L257 154" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch06-watermark-access-a)"/>
+<text x="269" y="182.5" font-size="12.5" fill="#393939">Reads</text>
+<rect x="467" y="200" width="200" height="54" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="567" y="222.5" font-weight="600" text-anchor="middle">Black-box verification</text>
+<text x="567" y="241.5" font-size="12.5" text-anchor="middle" fill="#525252">Requires only API access</text>
+<path d="M567 200L567 154" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch06-watermark-access-a)"/>
+<text x="579" y="182.5" font-size="12.5" fill="#393939">Queries</text>
+</svg>

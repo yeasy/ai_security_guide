@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="366" viewBox="0 0 720 366" id="ch12-skill-admission" role="img" aria-labelledby="ch12-skill-admission-title ch12-skill-admission-desc">
+  <title id="ch12-skill-admission-title">Admission and execution process when loading a skill</title>
+  <desc id="ch12-skill-admission-desc">A skill must be on the organization’s allowlist with a matching version hash, then pass a scan of both code and documentation. Failing either rejects the installation. It runs in a sandbox with only approved tools. High-risk actions need human confirmation and do not run without it.</desc>
+  <style>
+    #ch12-skill-admission { max-width: 100%; height: auto }
+    #ch12-skill-admission text { font: 14px Inter, Helvetica, Arial, sans-serif; fill: #161616 }
+    #ch12-skill-admission .c { text-anchor: middle }
+    #ch12-skill-admission .r { text-anchor: end }
+    #ch12-skill-admission .s { font-size: 13px }
+    #ch12-skill-admission .g { font-size: 12.5px; fill: #525252 }
+    #ch12-skill-admission .z { font-size: 12px; fill: #525252 }
+    #ch12-skill-admission .t { font-weight: 600 }
+    #ch12-skill-admission .rd { fill: #A2191F }
+    #ch12-skill-admission .n { fill: #FFFFFF; stroke: #A8A8A8 }
+    #ch12-skill-admission .p { fill: #F7F8FA; stroke: #DDE1E6 }
+    #ch12-skill-admission .w { fill: #F7F8FA; stroke: #8D8D8D; stroke-dasharray: 6 4 }
+    #ch12-skill-admission .m { fill: #F2F4F8; stroke: #A8A8A8 }
+    #ch12-skill-admission .o { fill: #FFFFFF; stroke: #A8A8A8; stroke-dasharray: 4 3 }
+    #ch12-skill-admission .b { fill: #EDF5FF; stroke: #4589FF }
+    #ch12-skill-admission .x { fill: #FFF1F1; stroke: #FA4D56 }
+    #ch12-skill-admission .xo { fill: #FFFFFF; stroke: #FA4D56 }
+    #ch12-skill-admission .e { fill: none; stroke: #8D8D8D; stroke-width: 1.2 }
+    #ch12-skill-admission .d { stroke-dasharray: 5 4 }
+    #ch12-skill-admission .er { stroke: #FA4D56; stroke-width: 1.4 }
+    #ch12-skill-admission .eb { stroke: #4589FF }
+    #ch12-skill-admission .f { fill: none; stroke: #DDE1E6 }
+  </style>
+  <defs>
+    <marker id="ch12-skill-admission-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5Z" fill="#8D8D8D"/></marker>
+    <marker id="ch12-skill-admission-ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5Z" fill="#FA4D56"/></marker>
+    <marker id="ch12-skill-admission-ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5Z" fill="#4589FF"/></marker>
+  </defs>
+  <rect width="720" height="366" fill="#FFFFFF"/>
+  <rect class="p" x="172" y="14" width="534" height="176" rx="8"/>
+  <text class="t" x="186" y="36">Before installation</text>
+  <rect class="w" x="14" y="206" width="692" height="144" rx="8"/>
+  <text class="t" x="28" y="228">At run time</text>
+  <rect class="n" x="14" y="112" width="128" height="58" rx="6"/>
+  <text class="c t" x="78" y="136.3">Skill source</text>
+  <text class="c s" x="78" y="155.3">Market or mirror</text>
+  <rect class="x" x="330" y="30" width="356" height="34" rx="6"/>
+  <text class="c t" x="508" y="51.8">Reject installation</text>
+  <path class="b" d="M212 108H396L412 141L396 174H212L196 141Z"/>
+  <text class="c t" x="304" y="136.3">On the allowlist, and</text>
+  <text class="c t" x="304" y="155.3">version hash matches?</text>
+  <path class="b" d="M478 108H670L686 141L670 174H478L462 141Z"/>
+  <text class="c t" x="574" y="136.3">Code and docs</text>
+  <text class="c t" x="574" y="155.3">both pass the scan?</text>
+  <path class="e" d="M142 141L196 141" marker-end="url(#ch12-skill-admission-a)"/>
+  <path class="e" d="M412 141L462 141" marker-end="url(#ch12-skill-admission-a)"/>
+  <text class="c s" x="436" y="134.6">Yes</text>
+  <path class="e er" d="M370 108L370 64" marker-end="url(#ch12-skill-admission-ar)"/>
+  <path class="e er" d="M574 108L574 64" marker-end="url(#ch12-skill-admission-ar)"/>
+  <text class="s" x="378" y="90.6">No</text>
+  <text class="s" x="582" y="90.6">Issues found</text>
+  <path class="e" d="M574 174L574 264" marker-end="url(#ch12-skill-admission-a)"/>
+  <text class="r s" x="566" y="238.6">Pass</text>
+  <rect class="b" x="486" y="264" width="200" height="60" rx="6"/>
+  <text class="c t" x="586" y="289.3">Run in a sandbox</text>
+  <text class="c s" x="586" y="308.3">Only approved tools</text>
+  <path class="b" d="M344 266H436L450 294L436 322H344L330 294Z"/>
+  <text class="c t" x="390" y="289.3">High-risk</text>
+  <text class="c t" x="390" y="308.3">action?</text>
+  <path class="e" d="M486 294L450 294" marker-end="url(#ch12-skill-admission-a)"/>
+  <rect class="b" x="200" y="266" width="94" height="56" rx="6"/>
+  <text class="c t" x="247" y="289.3">Human</text>
+  <text class="c t" x="247" y="308.3">approval</text>
+  <path class="e" d="M330 294L294 294" marker-end="url(#ch12-skill-admission-a)"/>
+  <text class="c s" x="312" y="287.6">Yes</text>
+  <rect class="n" x="32" y="240" width="100" height="48" rx="6"/>
+  <text class="c t" x="82" y="268.8">Execute</text>
+  <rect class="x" x="32" y="298" width="100" height="38" rx="6"/>
+  <text class="c t" x="82" y="321.8">Not executed</text>
+  <path class="e" d="M390 266L390 257Q390 250 383 250L132 250" marker-end="url(#ch12-skill-admission-a)"/>
+  <text class="s" x="400" y="257.6">No</text>
+  <path class="e" d="M200 279L132 279" marker-end="url(#ch12-skill-admission-a)"/>
+  <path class="e er" d="M200 312L132 312" marker-end="url(#ch12-skill-admission-ar)"/>
+  <text class="c s" x="166" y="272.6">Yes</text>
+  <text class="c s" x="166" y="328.6">No</text>
+</svg>

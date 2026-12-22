@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 342" width="720" height="342" role="img" aria-labelledby="ch10-safe-replay-t ch10-safe-replay-d" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="14" fill="#161616">
+<title id="ch10-safe-replay-t">安全重放与根因分析</title>
+<desc id="ch10-safe-replay-d">收到告警、工单或外部报告后，按请求标识取出载荷与审计上下文，脱敏并分级。低、中风险的载荷直接进入隔离环境重放，高风险的须经双人审批，未批准则不重放。重放环境与生产网络隔离，使用合成数据和模拟工具，重放多次并记录复现率。随后比对模型版本、提示词和工具权限，定位根因，生成修复项与红队回归用例。门禁验证通过后恢复发布，未通过则返回修复。</desc>
+<defs><marker id="ch10-safe-replay-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5z" fill="#8D8D8D"/></marker><marker id="ch10-safe-replay-r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5z" fill="#FA4D56"/></marker></defs>
+<rect width="720" height="342" fill="#FFFFFF"/>
+<rect x="10" y="12" width="112" height="60" rx="30" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="66" y="38.5" text-anchor="middle">告警、工单</text>
+<text x="66" y="55.5" text-anchor="middle">或外部报告</text>
+<rect x="144" y="12" width="150" height="60" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="219" y="37.5" font-size="13.5" text-anchor="middle">取出载荷与审计上下文</text>
+<text x="219" y="56.5" font-size="12.5" text-anchor="middle" fill="#525252">按请求标识</text>
+<rect x="316" y="12" width="104" height="60" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="368" y="47" text-anchor="middle">脱敏并分级</text>
+<path d="M458 12H538L554 42L538 72H458L442 42Z" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="498" y="47" text-anchor="middle">风险等级？</text>
+<path d="M122 42L143 42" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch10-safe-replay-a)"/>
+<path d="M294 42L315 42" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch10-safe-replay-a)"/>
+<path d="M420 42L441 42" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch10-safe-replay-a)"/>
+<path d="M554 42L597 42" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch10-safe-replay-a)"/>
+<text x="574" y="34.5" font-size="12.5" text-anchor="middle" fill="#393939">高</text>
+<rect x="598" y="12" width="112" height="60" rx="6" fill="#EDF5FF" stroke="#4589FF" stroke-width="1"/>
+<text x="654" y="37.5" font-weight="600" text-anchor="middle">双人审批</text>
+<text x="654" y="56.5" font-size="12.5" text-anchor="middle" fill="#525252">未批准则不重放</text>
+<rect x="316" y="120" width="394" height="58" rx="6" fill="#EDF5FF" stroke="#4589FF" stroke-width="1"/>
+<text x="513" y="144.5" font-weight="600" text-anchor="middle">隔离环境重放</text>
+<text x="513" y="163.5" font-size="12" text-anchor="middle" fill="#525252">与生产网络隔离，合成数据，模拟工具，重放多次并记录复现率</text>
+<path d="M498 72L498 119" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch10-safe-replay-a)"/>
+<text x="506" y="101.5" font-size="12.5" fill="#393939">低、中</text>
+<path d="M654 72L654 119" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch10-safe-replay-a)"/>
+<text x="662" y="101.5" font-size="12.5" fill="#393939">批准</text>
+<path d="M316 149L80 149Q72 149 72 157L72 231" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch10-safe-replay-a)"/>
+<rect x="10" y="232" width="124" height="62" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="72" y="251" font-weight="600" text-anchor="middle">比对差异</text>
+<text x="72" y="268" font-size="12" text-anchor="middle" fill="#525252">模型版本、提示词</text>
+<text x="72" y="285" font-size="12" text-anchor="middle" fill="#525252">工具权限</text>
+<rect x="154" y="232" width="124" height="62" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="216" y="251" font-weight="600" text-anchor="middle">定位根因</text>
+<text x="216" y="268" font-size="12" text-anchor="middle" fill="#525252">检测、编排、鉴权</text>
+<text x="216" y="285" font-size="12" text-anchor="middle" fill="#525252">或工具层</text>
+<rect x="298" y="232" width="124" height="62" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="360" y="259.5" font-weight="600" text-anchor="middle">修复项</text>
+<text x="360" y="276.5" font-size="12" text-anchor="middle" fill="#525252">红队回归用例</text>
+<path d="M458 232H550L566 263L550 294H458L442 263Z" fill="#EDF5FF" stroke="#4589FF" stroke-width="1"/>
+<text x="504" y="259.5" text-anchor="middle">门禁验证</text>
+<text x="504" y="276.5" text-anchor="middle">通过？</text>
+<rect x="586" y="240" width="124" height="46" rx="23" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="648" y="268" text-anchor="middle">恢复发布</text>
+<path d="M134 263L153 263" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch10-safe-replay-a)"/>
+<path d="M278 263L297 263" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch10-safe-replay-a)"/>
+<path d="M422 263L441 263" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch10-safe-replay-a)"/>
+<path d="M566 263L585 263" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch10-safe-replay-a)"/>
+<text x="575" y="255.5" font-size="12" text-anchor="middle" fill="#393939">是</text>
+<path d="M504 294L504 316Q504 324 496 324L368 324Q360 324 360 316L360 295" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch10-safe-replay-a)"/>
+<rect x="420.75" y="314.5" width="22.5" height="19" fill="#FFFFFF"/>
+<text x="432" y="328.5" font-size="12.5" text-anchor="middle" fill="#393939">否</text>
+</svg>

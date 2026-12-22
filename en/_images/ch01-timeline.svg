@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 310" width="720" height="310" role="img" aria-labelledby="ch01-timeline-t ch01-timeline-d" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" fill="#161616">
+<title id="ch01-timeline-t">Timeline of milestones in large language model development</title>
+<desc id="ch01-timeline-d">A timeline. 2017 Transformer architecture introduced. 2018 GPT-1 and BERT released. 2019 GPT-2 demonstrates text generation. 2020 GPT-3 ushers in the LLM era. 2022 ChatGPT attracts public attention. 2023 multimodal capabilities and tool use improve. 2024 agent development and application engineering accelerate. 2025 to present, reasoning, alignment, and security become major research topics. Security analysis first covered model responses. As tool calling and related capabilities entered applications, it expanded to external content, tool permissions, and multistep tasks.</desc>
+<defs><marker id="ch01-timeline-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5z" fill="#8D8D8D"/></marker><marker id="ch01-timeline-r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5z" fill="#FA4D56"/></marker></defs>
+<rect width="720" height="310" fill="#FFFFFF"/>
+<path d="M16 112L708 112" fill="none" stroke="#8D8D8D" stroke-width="1.6" marker-end="url(#ch01-timeline-a)"/>
+<path d="M34 112L34 34" fill="none" stroke="#8D8D8D" stroke-width="1.2"/>
+<circle cx="34" cy="112" r="5" fill="#525252"/>
+<text x="43" y="44" font-weight="600">2017</text>
+<text x="43" y="63" font-size="13" fill="#393939">Transformer</text>
+<text x="43" y="80" font-size="13" fill="#393939">introduced</text>
+<path d="M100 112L100 184" fill="none" stroke="#8D8D8D" stroke-width="1.2"/>
+<circle cx="100" cy="112" r="5" fill="#525252"/>
+<text x="109" y="140" font-weight="600">2018</text>
+<text x="109" y="159" font-size="13" fill="#393939">GPT-1 and BERT</text>
+<text x="109" y="176" font-size="13" fill="#393939">released</text>
+<path d="M166 112L166 34" fill="none" stroke="#8D8D8D" stroke-width="1.2"/>
+<circle cx="166" cy="112" r="5" fill="#525252"/>
+<text x="175" y="44" font-weight="600">2019</text>
+<text x="175" y="63" font-size="13" fill="#393939">GPT-2 shows</text>
+<text x="175" y="80" font-size="13" fill="#393939">text generation</text>
+<path d="M232 112L232 184" fill="none" stroke="#8D8D8D" stroke-width="1.2"/>
+<circle cx="232" cy="112" r="5" fill="#525252"/>
+<text x="241" y="140" font-weight="600">2020</text>
+<text x="241" y="159" font-size="13" fill="#393939">GPT-3 ushers in</text>
+<text x="241" y="176" font-size="13" fill="#393939">the LLM era</text>
+<path d="M364 112L364 34" fill="none" stroke="#8D8D8D" stroke-width="1.2"/>
+<circle cx="364" cy="112" r="5" fill="#525252"/>
+<text x="373" y="44" font-weight="600">2022</text>
+<text x="373" y="63" font-size="13" fill="#393939">ChatGPT attracts</text>
+<text x="373" y="80" font-size="13" fill="#393939">public attention</text>
+<path d="M430 112L430 228" fill="none" stroke="#8D8D8D" stroke-width="1.2"/>
+<circle cx="430" cy="112" r="5" fill="#525252"/>
+<text x="439" y="140" font-weight="600">2023</text>
+<text x="439" y="159" font-size="13" fill="#393939">Multimodality and</text>
+<text x="439" y="176" font-size="13" fill="#393939">tool use improve</text>
+<path d="M496 112L496 34" fill="none" stroke="#8D8D8D" stroke-width="1.2"/>
+<circle cx="496" cy="112" r="5" fill="#525252"/>
+<text x="505" y="44" font-weight="600">2024</text>
+<text x="505" y="63" font-size="13" fill="#393939">Agents and application</text>
+<text x="505" y="80" font-size="13" fill="#393939">engineering accelerate</text>
+<path d="M562 112L562 184" fill="none" stroke="#8D8D8D" stroke-width="1.2"/>
+<circle cx="562" cy="112" r="5" fill="#525252"/>
+<text x="571" y="140" font-weight="600">2025 to present</text>
+<text x="571" y="159" font-size="13" fill="#393939">Reasoning, alignment,</text>
+<text x="571" y="176" font-size="13" fill="#393939">and security as major</text>
+<text x="571" y="193" font-size="13" fill="#393939">research topics</text>
+<text x="34" y="248" font-weight="600">What security analysis covers</text>
+<rect x="430" y="229" width="276" height="32" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="442" y="250" font-size="13">External content, tools, multistep tasks</text>
+<rect x="34" y="267" width="672" height="32" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="46" y="288" font-size="13">Model responses</text>
+</svg>

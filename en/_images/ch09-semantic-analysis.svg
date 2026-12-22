@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 308" width="720" height="308" role="img" aria-labelledby="ch09-semantic-analysis-t ch09-semantic-analysis-d" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" fill="#161616">
+<title id="ch09-semantic-analysis-t">Selecting and classifying requests in semantic analysis</title>
+<desc id="ch09-semantic-analysis-d">Normalized input is first compared with keyword rules. Every match goes to the safety classifier. Other input is selected by business risk or sampling, and input that is not selected continues but is not treated as safe. If the probability of malicious intent is above the threshold, the input is rejected or flagged. Otherwise it is allowed. If the classification service times out or fails, high-risk operations are treated as not having passed.</desc>
+<defs><marker id="ch09-semantic-analysis-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5z" fill="#8D8D8D"/></marker><marker id="ch09-semantic-analysis-r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5z" fill="#FA4D56"/></marker></defs>
+<rect width="720" height="308" fill="#FFFFFF"/>
+<rect x="10" y="34" width="80" height="48" rx="24" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="50" y="54.5" font-size="13" text-anchor="middle">Normalized</text>
+<text x="50" y="71.5" font-size="13" text-anchor="middle">input</text>
+<path d="M128 26H230L246 58L230 90H128L112 58Z" fill="#EDF5FF" stroke="#4589FF" stroke-width="1"/>
+<text x="179" y="55" font-size="13" text-anchor="middle">Matches a</text>
+<text x="179" y="71" font-size="13" text-anchor="middle">keyword rule?</text>
+<rect x="292" y="26" width="138" height="64" rx="6" fill="#EDF5FF" stroke="#4589FF" stroke-width="1"/>
+<text x="361" y="46" text-anchor="middle">Safety classifier</text>
+<text x="361" y="63" font-size="12.5" text-anchor="middle" fill="#525252">Prompt Guard,</text>
+<text x="361" y="80" font-size="12.5" text-anchor="middle" fill="#525252">Llama Guard, etc.</text>
+<path d="M478 26H586L602 58L586 90H478L462 58Z" fill="#EDF5FF" stroke="#4589FF" stroke-width="1"/>
+<text x="532" y="47" font-size="13" text-anchor="middle">Probability of</text>
+<text x="532" y="63" font-size="13" text-anchor="middle">malicious intent</text>
+<text x="532" y="79" font-size="13" text-anchor="middle">&gt; threshold?</text>
+<rect x="644" y="10" width="66" height="42" rx="21" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="677" y="28" font-size="13" text-anchor="middle">Reject</text>
+<text x="677" y="44" font-size="13" text-anchor="middle">or flag</text>
+<rect x="644" y="68" width="66" height="36" rx="18" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="677" y="91" font-size="13" text-anchor="middle">Allow</text>
+<path d="M90 58L111 58" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch09-semantic-analysis-a)"/>
+<path d="M246 58L291 58" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch09-semantic-analysis-a)"/>
+<text x="268" y="49.5" font-size="12" text-anchor="middle" fill="#393939">Match</text>
+<path d="M430 58L461 58" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch09-semantic-analysis-a)"/>
+<path d="M602 58L618 58Q626 58 626 50L626 39Q626 31 634 31L643 31" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch09-semantic-analysis-a)"/>
+<path d="M602 58L618 58Q626 58 626 66L626 78Q626 86 634 86L643 86" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch09-semantic-analysis-a)"/>
+<text x="620" y="33.5" font-size="12" text-anchor="end" fill="#393939">Yes</text>
+<text x="620" y="94.5" font-size="12" text-anchor="end" fill="#393939">No</text>
+<path d="M128 148H230L246 180L230 212H128L112 180Z" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="179" y="177" font-size="13" text-anchor="middle">Selected by risk</text>
+<text x="179" y="193" font-size="13" text-anchor="middle">or sampling?</text>
+<path d="M179 90L179 147" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch09-semantic-analysis-a)"/>
+<text x="187" y="122.5" font-size="12.5" fill="#393939">No match</text>
+<path d="M246 180L318 180Q326 180 326 172L326 91" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch09-semantic-analysis-a)"/>
+<text x="284" y="172.5" font-size="12.5" text-anchor="middle" fill="#393939">Yes</text>
+<path d="M179 212L179 255" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch09-semantic-analysis-a)"/>
+<text x="187" y="237.5" font-size="12.5" fill="#393939">No</text>
+<rect x="96" y="256" width="166" height="42" rx="21" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="179" y="274" text-anchor="middle">Continue</text>
+<text x="179" y="290" font-size="12.5" text-anchor="middle" fill="#525252">Not treated as safe</text>
+<path d="M396 90L396 255" fill="none" stroke="#8D8D8D" stroke-width="1.2" stroke-dasharray="4 3" marker-end="url(#ch09-semantic-analysis-a)"/>
+<text x="404" y="172.5" font-size="12.5" fill="#393939">Timeout or error</text>
+<rect x="292" y="256" width="208" height="42" rx="21" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="396" y="274" text-anchor="middle">High-risk operations</text>
+<text x="396" y="290" font-size="12.5" text-anchor="middle" fill="#525252">Treated as not passed</text>
+</svg>

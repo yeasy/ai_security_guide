@@ -1,0 +1,118 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="622" viewBox="0 0 720 622" id="ch11-agent-call-architecture" role="img" aria-labelledby="ch11-agent-call-architecture-title ch11-agent-call-architecture-desc">
+  <title id="ch11-agent-call-architecture-title">Agent architecture and a single call</title>
+  <desc id="ch11-agent-call-architecture-desc">The dashed box is the agent runtime with memory, session, context assembly, harness, action policy, tool executor, and MCP client. The user, model, local tools, and MCP server sit outside. Numbers 1 to 8 give the order of a call. Red marks the three entry points for external content. Light blue marks checks.</desc>
+  <style>
+    #ch11-agent-call-architecture { max-width: 100%; height: auto }
+    #ch11-agent-call-architecture text { font: 14px Inter, Helvetica, Arial, sans-serif; fill: #161616 }
+    #ch11-agent-call-architecture .c { text-anchor: middle }
+    #ch11-agent-call-architecture .r { text-anchor: end }
+    #ch11-agent-call-architecture .s { font-size: 13px }
+    #ch11-agent-call-architecture .g { font-size: 12.5px; fill: #525252 }
+    #ch11-agent-call-architecture .z { font-size: 12px; fill: #525252 }
+    #ch11-agent-call-architecture .t { font-weight: 600 }
+    #ch11-agent-call-architecture .rd { fill: #A2191F }
+    #ch11-agent-call-architecture .n { fill: #FFFFFF; stroke: #A8A8A8 }
+    #ch11-agent-call-architecture .p { fill: #F7F8FA; stroke: #DDE1E6 }
+    #ch11-agent-call-architecture .w { fill: #F7F8FA; stroke: #8D8D8D; stroke-dasharray: 6 4 }
+    #ch11-agent-call-architecture .m { fill: #F2F4F8; stroke: #A8A8A8 }
+    #ch11-agent-call-architecture .o { fill: #FFFFFF; stroke: #A8A8A8; stroke-dasharray: 4 3 }
+    #ch11-agent-call-architecture .b { fill: #EDF5FF; stroke: #4589FF }
+    #ch11-agent-call-architecture .x { fill: #FFF1F1; stroke: #FA4D56 }
+    #ch11-agent-call-architecture .xo { fill: #FFFFFF; stroke: #FA4D56 }
+    #ch11-agent-call-architecture .e { fill: none; stroke: #8D8D8D; stroke-width: 1.2 }
+    #ch11-agent-call-architecture .d { stroke-dasharray: 5 4 }
+    #ch11-agent-call-architecture .er { stroke: #FA4D56; stroke-width: 1.4 }
+    #ch11-agent-call-architecture .eb { stroke: #4589FF }
+    #ch11-agent-call-architecture .f { fill: none; stroke: #DDE1E6 }
+  </style>
+  <defs>
+    <marker id="ch11-agent-call-architecture-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5Z" fill="#8D8D8D"/></marker>
+    <marker id="ch11-agent-call-architecture-ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5Z" fill="#FA4D56"/></marker>
+    <marker id="ch11-agent-call-architecture-ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5Z" fill="#4589FF"/></marker>
+  </defs>
+  <rect width="720" height="622" fill="#FFFFFF"/>
+  <rect class="w" x="114" y="14" width="418" height="552" rx="8"/>
+  <text class="t" x="128" y="36">Agent runtime</text>
+  <path class="n" d="M130 55A59 7 0 0 1 248 55V99A59 7 0 0 1 130 99Z"/>
+  <path class="n" style="fill:none" d="M130 55A59 7 0 0 0 248 55"/>
+  <text class="c t" x="189" y="76.8">Memory</text>
+  <text class="c s" x="189" y="95.8">across sessions</text>
+  <path class="n" d="M130 159A59 7 0 0 1 248 159V203A59 7 0 0 1 130 203Z"/>
+  <path class="n" style="fill:none" d="M130 159A59 7 0 0 0 248 159"/>
+  <text class="c t" x="189" y="180.8">Session</text>
+  <text class="c s" x="189" y="199.8">history and state</text>
+  <rect class="x" x="306" y="40" width="212" height="62" rx="6"/>
+  <text class="c t" x="412" y="66.3">Search, skills, tool definitions</text>
+  <text class="c s" x="412" y="85.3">External content on demand</text>
+  <rect class="n" x="306" y="150" width="212" height="58" rx="6"/>
+  <text class="c t" x="412" y="174.3">Context assembly</text>
+  <text class="c s" x="412" y="193.3">System prompt, tools, history</text>
+  <rect class="n" x="306" y="262" width="212" height="66" rx="6"/>
+  <text class="c t" x="412" y="290.3">Harness</text>
+  <text class="c s" x="412" y="309.3">Calls model, handles requests</text>
+  <rect class="b" x="306" y="400" width="212" height="62" rx="6"/>
+  <text class="c t" x="412" y="426.3">Tool executor</text>
+  <text class="c s" x="412" y="445.3">PEP: checks, then runs</text>
+  <rect class="b" x="130" y="394" width="118" height="74" rx="6"/>
+  <text class="c t" x="189" y="416.8">Action policy</text>
+  <text class="c s" x="189" y="435.8">PDP: allow, deny,</text>
+  <text class="c s" x="189" y="454.8">or ask a person</text>
+  <rect class="n" x="336" y="506" width="152" height="44" rx="6"/>
+  <text class="c t" x="412" y="532.8">MCP client</text>
+  <rect class="n" x="14" y="270" width="72" height="50" rx="25"/>
+  <text class="c t" x="50" y="299.8">User</text>
+  <rect class="n" x="622" y="262" width="84" height="66" rx="6"/>
+  <text class="c t" x="664" y="299.8">Model</text>
+  <rect class="n" x="622" y="400" width="84" height="62" rx="6"/>
+  <text class="c t" x="664" y="426.3">Local tools</text>
+  <text class="c s" x="664" y="445.3">SDKs, APIs</text>
+  <rect class="n" x="622" y="502" width="84" height="52" rx="6"/>
+  <text class="c t" x="664" y="523.3">MCP</text>
+  <text class="c t" x="664" y="542.3">server</text>
+  <path class="e" d="M248 80L273 80Q280 80 280 87L280 159Q280 166 287 166L306 166" marker-end="url(#ch11-agent-call-architecture-a)"/>
+  <text class="c s" x="266" y="73.6">Read</text>
+  <path class="e" d="M248 190L306 190" marker-end="url(#ch11-agent-call-architecture-a)"/>
+  <text class="c s" x="277" y="207.6">Select</text>
+  <path class="e d" d="M189 152L189 106" marker-end="url(#ch11-agent-call-architecture-a)"/>
+  <text class="s" x="196" y="134.6">Summarize</text>
+  <path class="e d" d="M340 262L340 243Q340 236 333 236L196 236Q189 236 189 229L189 210" marker-end="url(#ch11-agent-call-architecture-a)"/>
+  <text class="c s" x="264" y="230.6">Record state</text>
+  <path class="e er" d="M412 102L412 150" marker-end="url(#ch11-agent-call-architecture-ar)"/>
+  <text class="s" x="420" y="131.6">Load</text>
+  <path class="e" d="M412 208L412 262" marker-start="url(#ch11-agent-call-architecture-a)" marker-end="url(#ch11-agent-call-architecture-a)"/>
+  <text class="s" x="420" y="240.6">② Build input</text>
+  <path class="e" d="M86 280L306 280" marker-end="url(#ch11-agent-call-architecture-a)"/>
+  <text class="c s" x="212" y="273.6">① Request</text>
+  <text class="c s rd" x="212" y="299.6">May carry others’ text</text>
+  <path class="e" d="M306 310L86 310" marker-end="url(#ch11-agent-call-architecture-a)"/>
+  <text class="c s" x="212" y="326.6">⑧ Final reply</text>
+  <path class="e" d="M518 280L622 280" marker-end="url(#ch11-agent-call-architecture-a)"/>
+  <text class="c s" x="577" y="272.6">③ Input</text>
+  <path class="e" d="M622 310L518 310" marker-end="url(#ch11-agent-call-architecture-a)"/>
+  <text class="c s" x="577" y="327.1">④ Text or</text>
+  <text class="c s" x="577" y="344.1">tool request</text>
+  <path class="e" d="M352 328L352 400" marker-end="url(#ch11-agent-call-architecture-a)"/>
+  <text class="r s" x="344" y="360.1">⑤ Tool</text>
+  <text class="r s" x="344" y="377.1">and args</text>
+  <path class="e er" d="M436 400L436 328" marker-end="url(#ch11-agent-call-architecture-ar)"/>
+  <text class="s" x="444" y="360.1">⑦ Result</text>
+  <text class="s" x="444" y="377.1">back to ②</text>
+  <path class="e" d="M248 431L306 431" marker-start="url(#ch11-agent-call-architecture-a)" marker-end="url(#ch11-agent-call-architecture-a)"/>
+  <text class="c s" x="277" y="407.1">5a</text>
+  <text class="c s" x="277" y="424.1">Check</text>
+  <path class="e" d="M518 431L622 431" marker-start="url(#ch11-agent-call-architecture-a)" marker-end="url(#ch11-agent-call-architecture-a)"/>
+  <text class="c s" x="577" y="424.6">6A Call</text>
+  <path class="e" d="M412 462L412 506" marker-start="url(#ch11-agent-call-architecture-a)" marker-end="url(#ch11-agent-call-architecture-a)"/>
+  <text class="s" x="420" y="489.6">6B MCP</text>
+  <path class="e" d="M488 528L622 528" marker-start="url(#ch11-agent-call-architecture-a)" marker-end="url(#ch11-agent-call-architecture-a)"/>
+  <text class="c s" x="577" y="521.6">tools/list</text>
+  <text class="c s" x="577" y="545.6">tools/call</text>
+  <rect class="x" x="114" y="585" width="22" height="14" rx="3"/>
+  <text class="g" x="142" y="596.4">External content enters</text>
+  <rect class="b" x="310.938" y="585" width="22" height="14" rx="3"/>
+  <text class="g" x="338.938" y="596.4">Check</text>
+  <rect class="w" x="394.438" y="585" width="22" height="14" rx="3"/>
+  <text class="g" x="422.438" y="596.4">Runtime scope</text>
+  <path class="e e d" d="M526.312 592L552.312 592" marker-end="url(#ch11-agent-call-architecture-a)"/>
+  <text class="g" x="558.312" y="596.4">Save state</text>
+</svg>

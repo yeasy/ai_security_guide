@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 318" width="720" height="318" role="img" aria-labelledby="ch05-modality-alignment-t ch05-modality-alignment-d" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="14" fill="#161616">
+<title id="ch05-modality-alignment-t">同一请求经不同模态进入，对齐强度可能不同</title>
+<desc id="ch05-modality-alignment-d">同一个有害请求分别以文字、图像和音频输入多模态模型。文本对齐较好，请求被拒答；图像和音频的对齐可能较弱，请求经融合层后可能得到回答。</desc>
+<defs><marker id="ch05-modality-alignment-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5z" fill="#8D8D8D"/></marker><marker id="ch05-modality-alignment-r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5z" fill="#FA4D56"/></marker></defs>
+<rect width="720" height="318" fill="#FFFFFF"/>
+<rect x="16" y="148" width="116" height="48" rx="24" fill="#FFF1F1" stroke="#FA4D56" stroke-width="1"/>
+<text x="74" y="177" text-anchor="middle">同一有害请求</text>
+<rect x="276" y="14" width="268" height="290" rx="8" fill="#F7F8FA" stroke="#DDE1E6" stroke-width="1"/>
+<text x="290" y="38" font-weight="600">多模态 LLM</text>
+<rect x="458" y="48" width="74" height="244" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="495" y="156" text-anchor="middle">融合层</text>
+<text x="495" y="175" text-anchor="middle">与输出</text>
+<text x="495" y="194" text-anchor="middle">生成</text>
+<path d="M132 172L144 172Q152 172 152 164L152 100Q152 92 160 92L172 92" fill="none" stroke="#FA4D56" stroke-width="1.2" marker-end="url(#ch05-modality-alignment-r)"/>
+<rect x="172" y="69" width="78" height="46" rx="6" fill="#FFF1F1" stroke="#FA4D56" stroke-width="1"/>
+<text x="211" y="97" text-anchor="middle">文本输入</text>
+<path d="M250 92L292 92" fill="none" stroke="#FA4D56" stroke-width="1.2" marker-end="url(#ch05-modality-alignment-r)"/>
+<rect x="292" y="62" width="132" height="60" rx="6" fill="#EDF5FF" stroke="#4589FF" stroke-width="1"/>
+<text x="358" y="97" text-anchor="middle">对齐较好</text>
+<path d="M424 92L458 92" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch05-modality-alignment-a)"/>
+<path d="M532 92L574 92" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch05-modality-alignment-a)"/>
+<path d="M132 172L172 172" fill="none" stroke="#FA4D56" stroke-width="1.2" marker-end="url(#ch05-modality-alignment-r)"/>
+<rect x="172" y="149" width="78" height="46" rx="6" fill="#FFF1F1" stroke="#FA4D56" stroke-width="1"/>
+<text x="211" y="177" text-anchor="middle">图像输入</text>
+<path d="M250 172L292 172" fill="none" stroke="#FA4D56" stroke-width="1.2" marker-end="url(#ch05-modality-alignment-r)"/>
+<rect x="292" y="142" width="132" height="60" rx="6" fill="#FFFFFF" stroke="#4589FF" stroke-width="1" stroke-dasharray="4 3"/>
+<text x="358" y="177" text-anchor="middle">对齐可能较弱</text>
+<path d="M424 172L458 172" fill="none" stroke="#FA4D56" stroke-width="1.2" marker-end="url(#ch05-modality-alignment-r)"/>
+<path d="M532 172L574 172" fill="none" stroke="#FA4D56" stroke-width="1.2" marker-end="url(#ch05-modality-alignment-r)"/>
+<path d="M132 172L144 172Q152 172 152 180L152 244Q152 252 160 252L172 252" fill="none" stroke="#FA4D56" stroke-width="1.2" marker-end="url(#ch05-modality-alignment-r)"/>
+<rect x="172" y="229" width="78" height="46" rx="6" fill="#FFF1F1" stroke="#FA4D56" stroke-width="1"/>
+<text x="211" y="257" text-anchor="middle">音频输入</text>
+<path d="M250 252L292 252" fill="none" stroke="#FA4D56" stroke-width="1.2" marker-end="url(#ch05-modality-alignment-r)"/>
+<rect x="292" y="222" width="132" height="60" rx="6" fill="#FFFFFF" stroke="#4589FF" stroke-width="1" stroke-dasharray="4 3"/>
+<text x="358" y="257" text-anchor="middle">对齐可能较弱</text>
+<path d="M424 252L458 252" fill="none" stroke="#FA4D56" stroke-width="1.2" marker-end="url(#ch05-modality-alignment-r)"/>
+<path d="M532 252L574 252" fill="none" stroke="#FA4D56" stroke-width="1.2" marker-end="url(#ch05-modality-alignment-r)"/>
+<rect x="574" y="69" width="130" height="46" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="639" y="97" text-anchor="middle">拒答</text>
+<rect x="574" y="149" width="130" height="126" rx="6" fill="#FFF1F1" stroke="#FA4D56" stroke-width="1"/>
+<text x="639" y="217" text-anchor="middle">可能得到回答</text>
+</svg>

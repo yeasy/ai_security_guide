@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 412" width="720" height="412" role="img" aria-labelledby="ch06-poisoning-vectors-t ch06-poisoning-vectors-d" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" fill="#161616">
+<title id="ch06-poisoning-vectors-t">Four poisoning routes and where each one enters</title>
+<desc id="ch06-poisoning-vectors-d">The training pipeline runs from public data sources to the training dataset, data processing, model training, and preference alignment. Public data poisoning enters at the public sources. Supply chain poisoning can contaminate public datasets, attack the processing pipeline, or publish poisoned models. Insiders modify the training data directly. Malicious annotators manipulate preference comparisons during preference alignment.</desc>
+<defs><marker id="ch06-poisoning-vectors-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5z" fill="#8D8D8D"/></marker><marker id="ch06-poisoning-vectors-r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5z" fill="#FA4D56"/></marker></defs>
+<rect width="720" height="412" fill="#FFFFFF"/>
+<text x="66" y="44.5" font-weight="600" text-anchor="middle">Training</text>
+<text x="66" y="63.5" font-weight="600" text-anchor="middle">pipeline</text>
+<rect x="128" y="14" width="100" height="70" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="178" y="35" text-anchor="middle">Public data</text>
+<text x="178" y="54" font-size="12.5" text-anchor="middle" fill="#525252">Wikis, forums,</text>
+<text x="178" y="73" font-size="12.5" text-anchor="middle" fill="#525252">social media</text>
+<rect x="243" y="14" width="100" height="70" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="293" y="35" text-anchor="middle">Dataset</text>
+<text x="293" y="54" font-size="12.5" text-anchor="middle" fill="#525252">Crawled,</text>
+<text x="293" y="73" font-size="12.5" text-anchor="middle" fill="#525252">collected</text>
+<path d="M229 49L243 49" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch06-poisoning-vectors-a)"/>
+<rect x="358" y="14" width="100" height="70" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="408" y="44.5" text-anchor="middle">Processing</text>
+<text x="408" y="63.5" font-size="12.5" text-anchor="middle" fill="#525252">Data pipeline</text>
+<path d="M344 49L358 49" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch06-poisoning-vectors-a)"/>
+<rect x="473" y="14" width="100" height="70" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="523" y="54" text-anchor="middle">Training</text>
+<path d="M459 49L473 49" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch06-poisoning-vectors-a)"/>
+<rect x="588" y="14" width="100" height="70" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="638" y="35" text-anchor="middle">Preference</text>
+<text x="638" y="54" text-anchor="middle">alignment</text>
+<text x="638" y="73" font-size="12.5" text-anchor="middle" fill="#525252">RLHF</text>
+<path d="M574 49L588 49" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch06-poisoning-vectors-a)"/>
+<rect x="16" y="100" width="688" height="66" rx="8" fill="#F7F8FA" stroke="#DDE1E6" stroke-width="1"/>
+<rect x="16" y="176" width="688" height="66" rx="8" fill="#F7F8FA" stroke="#DDE1E6" stroke-width="1"/>
+<rect x="16" y="252" width="688" height="66" rx="8" fill="#F7F8FA" stroke="#DDE1E6" stroke-width="1"/>
+<rect x="16" y="328" width="688" height="66" rx="8" fill="#F7F8FA" stroke="#DDE1E6" stroke-width="1"/>
+<path d="M178 84V394" stroke="#C6C6C6" stroke-dasharray="4 3"/>
+<path d="M293 84V394" stroke="#C6C6C6" stroke-dasharray="4 3"/>
+<path d="M408 84V394" stroke="#C6C6C6" stroke-dasharray="4 3"/>
+<path d="M523 84V394" stroke="#C6C6C6" stroke-dasharray="4 3"/>
+<path d="M638 84V394" stroke="#C6C6C6" stroke-dasharray="4 3"/>
+<text x="66" y="138" font-weight="600" text-anchor="middle">Public data</text>
+<rect x="125" y="109" width="106" height="48" rx="6" fill="#FFF1F1" stroke="#FA4D56" stroke-width="1"/>
+<text x="178" y="129" font-size="13" text-anchor="middle">False or</text>
+<text x="178" y="147" font-size="13" text-anchor="middle">misleading info</text>
+<text x="66" y="214" font-weight="600" text-anchor="middle">Supply chain</text>
+<rect x="240" y="185" width="106" height="48" rx="6" fill="#FFF1F1" stroke="#FA4D56" stroke-width="1"/>
+<text x="293" y="205" font-size="13" text-anchor="middle">Poisoned</text>
+<text x="293" y="223" font-size="13" text-anchor="middle">public datasets</text>
+<rect x="355" y="185" width="106" height="48" rx="6" fill="#FFF1F1" stroke="#FA4D56" stroke-width="1"/>
+<text x="408" y="205" font-size="13" text-anchor="middle">Attack on</text>
+<text x="408" y="223" font-size="13" text-anchor="middle">the pipeline</text>
+<rect x="470" y="185" width="106" height="48" rx="6" fill="#FFF1F1" stroke="#FA4D56" stroke-width="1"/>
+<text x="523" y="205" font-size="13" text-anchor="middle">Poisoned</text>
+<text x="523" y="223" font-size="13" text-anchor="middle">model releases</text>
+<text x="66" y="290" font-weight="600" text-anchor="middle">Insiders</text>
+<rect x="240" y="261" width="106" height="48" rx="6" fill="#FFF1F1" stroke="#FA4D56" stroke-width="1"/>
+<text x="293" y="281" font-size="13" text-anchor="middle">Direct edits</text>
+<text x="293" y="299" font-size="13" text-anchor="middle">to the data</text>
+<text x="66" y="356.5" font-weight="600" text-anchor="middle">Malicious</text>
+<text x="66" y="375.5" font-weight="600" text-anchor="middle">annotators</text>
+<rect x="585" y="337" width="106" height="48" rx="6" fill="#FFF1F1" stroke="#FA4D56" stroke-width="1"/>
+<text x="638" y="357" font-size="13" text-anchor="middle">Manipulated</text>
+<text x="638" y="375" font-size="13" text-anchor="middle">comparisons</text>
+</svg>

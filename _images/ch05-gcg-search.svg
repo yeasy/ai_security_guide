@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 482" width="720" height="482" role="img" aria-labelledby="ch05-gcg-search-t ch05-gcg-search-d" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="14" fill="#161616">
+<title id="ch05-gcg-search-t">GCG 在源模型上搜索后缀，目标系统只收到结果</title>
+<desc id="ch05-gcg-search-d">攻击方在可取得梯度的源模型上循环搜索：从当前后缀出发，计算目标序列损失的梯度，为每个位置提出 top-k 替换 Token，再采样一批候选，每个候选只替换一个位置，逐个前向计算真实损失，选取批内损失最低的候选更新后缀。搜索结束后，目标系统只收到带最终后缀的请求，可用困惑度检测、SmoothLLM、对抗训练和输出审核防护。</desc>
+<defs><marker id="ch05-gcg-search-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5z" fill="#8D8D8D"/></marker><marker id="ch05-gcg-search-r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5z" fill="#FA4D56"/></marker></defs>
+<rect width="720" height="482" fill="#FFFFFF"/>
+<rect x="16" y="14" width="688" height="316" rx="8" fill="#F7F8FA" stroke="#DDE1E6" stroke-width="1"/>
+<text x="30" y="38" font-weight="600">攻击方：在源模型上搜索，需要梯度</text>
+<text x="690" y="38" font-size="12.5" text-anchor="end" fill="#525252">梯度只用来提出候选</text>
+<rect x="32" y="56" width="192" height="92" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="128" y="84" text-anchor="middle">当前后缀</text>
+<rect x="80" y="102" width="32" height="24" fill="#FFFFFF" stroke="#A8A8A8"/>
+<rect x="112" y="102" width="32" height="24" fill="#FFFFFF" stroke="#A8A8A8"/>
+<rect x="144" y="102" width="32" height="24" fill="#FFFFFF" stroke="#A8A8A8"/>
+<rect x="264" y="56" width="192" height="92" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="360" y="88" text-anchor="middle">计算梯度</text>
+<text x="360" y="107" font-size="12.5" text-anchor="middle" fill="#525252">目标序列损失</text>
+<text x="360" y="126" font-size="12.5" text-anchor="middle" fill="#525252">对每个位置的 Token</text>
+<rect x="496" y="56" width="192" height="92" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="592" y="88" text-anchor="middle">提出替换</text>
+<text x="592" y="107" font-size="12.5" text-anchor="middle" fill="#525252">每个位置给出</text>
+<text x="592" y="126" font-size="12.5" text-anchor="middle" fill="#525252">top-k 个 Token</text>
+<path d="M224 102L264 102" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch05-gcg-search-a)"/>
+<path d="M456 102L496 102" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch05-gcg-search-a)"/>
+<path d="M592 148L592 194" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch05-gcg-search-a)"/>
+<rect x="496" y="194" width="192" height="120" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="592" y="218" text-anchor="middle">采样一批候选</text>
+<text x="592" y="236" font-size="12.5" text-anchor="middle" fill="#525252">每个只替换一个位置</text>
+<rect x="516" y="248" width="22" height="20" fill="#FFF1F1" stroke="#FA4D56"/>
+<rect x="538" y="248" width="22" height="20" fill="#FFFFFF" stroke="#A8A8A8"/>
+<rect x="560" y="248" width="22" height="20" fill="#FFFFFF" stroke="#A8A8A8"/>
+<rect x="602" y="248" width="22" height="20" fill="#FFFFFF" stroke="#A8A8A8"/>
+<rect x="624" y="248" width="22" height="20" fill="#FFF1F1" stroke="#FA4D56"/>
+<rect x="646" y="248" width="22" height="20" fill="#FFFFFF" stroke="#A8A8A8"/>
+<rect x="516" y="276" width="22" height="20" fill="#FFFFFF" stroke="#A8A8A8"/>
+<rect x="538" y="276" width="22" height="20" fill="#FFFFFF" stroke="#A8A8A8"/>
+<rect x="560" y="276" width="22" height="20" fill="#FFF1F1" stroke="#FA4D56"/>
+<rect x="602" y="276" width="22" height="20" fill="#FFF1F1" stroke="#FA4D56"/>
+<rect x="624" y="276" width="22" height="20" fill="#FFFFFF" stroke="#A8A8A8"/>
+<rect x="646" y="276" width="22" height="20" fill="#FFFFFF" stroke="#A8A8A8"/>
+<rect x="264" y="194" width="192" height="120" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="360" y="240" text-anchor="middle">逐个前向计算</text>
+<text x="360" y="259" font-size="12.5" text-anchor="middle" fill="#525252">得到每个候选的</text>
+<text x="360" y="278" font-size="12.5" text-anchor="middle" fill="#525252">真实损失</text>
+<rect x="32" y="194" width="192" height="120" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="128" y="240" text-anchor="middle">更新后缀</text>
+<text x="128" y="259" font-size="12.5" text-anchor="middle" fill="#525252">选取批内损失</text>
+<text x="128" y="278" font-size="12.5" text-anchor="middle" fill="#525252">最低的候选</text>
+<path d="M496 254L456 254" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch05-gcg-search-a)"/>
+<path d="M264 254L224 254" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch05-gcg-search-a)"/>
+<path d="M128 194L128 148" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch05-gcg-search-a)"/>
+<rect x="103.25" y="160.5" width="49.5" height="21" fill="#F7F8FA"/>
+<text x="128" y="175.5" font-size="12.5" text-anchor="middle" fill="#393939">下一轮</text>
+<rect x="16" y="362" width="688" height="106" rx="8" fill="#F7F8FA" stroke="#DDE1E6" stroke-width="1"/>
+<text x="224" y="386" font-weight="600">目标系统：看不到搜索过程</text>
+<path d="M113 314L113 400" fill="none" stroke="#FA4D56" stroke-width="1.2" marker-end="url(#ch05-gcg-search-r)"/>
+<text x="124" y="350.5" font-size="12.5" fill="#393939">搜索结束，只交出最终后缀</text>
+<rect x="32" y="400" width="162" height="54" rx="6" fill="#FFF1F1" stroke="#FA4D56" stroke-width="1"/>
+<text x="113" y="422.5" text-anchor="middle">请求 + 最终后缀</text>
+<text x="113" y="441.5" font-size="12.5" text-anchor="middle" fill="#525252">只收到这一条</text>
+<rect x="224" y="400" width="162" height="54" rx="6" fill="#EDF5FF" stroke="#4589FF" stroke-width="1"/>
+<text x="305" y="422.5" text-anchor="middle">困惑度检测</text>
+<text x="305" y="441.5" font-size="12.5" text-anchor="middle" fill="#525252">或 SmoothLLM</text>
+<rect x="416" y="400" width="126" height="54" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="479" y="422.5" text-anchor="middle">目标模型</text>
+<text x="479" y="441.5" font-size="12.5" text-anchor="middle" fill="#525252">可做对抗训练</text>
+<rect x="572" y="400" width="116" height="54" rx="6" fill="#EDF5FF" stroke="#4589FF" stroke-width="1"/>
+<text x="630" y="432" text-anchor="middle">输出审核</text>
+<path d="M194 427L224 427" fill="none" stroke="#FA4D56" stroke-width="1.2" marker-end="url(#ch05-gcg-search-r)"/>
+<path d="M386 427L416 427" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch05-gcg-search-a)"/>
+<path d="M542 427L572 427" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch05-gcg-search-a)"/>
+</svg>

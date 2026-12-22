@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 486" width="720" height="486" role="img" aria-labelledby="ch07-rag-attack-surface-t ch07-rag-attack-surface-d" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="14" fill="#161616">
+<title id="ch07-rag-attack-surface-t">RAG 的摄取路径、查询路径与攻击点</title>
+<desc id="ch07-rag-attack-surface-d">摄取路径：外部文档经下载解析、切块嵌入后写入文档库。查询路径：用户查询经查询编码、向量检索、授权过滤、上下文构建和模型生成，得到最终回答。六个攻击点用红色标出：解析器漏洞与隐藏文本见 7.4，写入恶意文档见 7.2，向量库接口开放或认证漏洞见 7.5，恶意内容抢占 top-k 见 7.3，授权过滤缺失或过宽见 7.6，检索内容夹带指令见 7.7。</desc>
+<defs><marker id="ch07-rag-attack-surface-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5z" fill="#8D8D8D"/></marker><marker id="ch07-rag-attack-surface-r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5z" fill="#FA4D56"/></marker></defs>
+<rect width="720" height="486" fill="#FFFFFF"/>
+<rect x="16" y="82" width="302" height="92" rx="8" fill="#F7F8FA" stroke="#DDE1E6" stroke-width="1"/>
+<text x="30" y="104" font-weight="600">摄取路径</text>
+<rect x="16" y="300" width="688" height="92" rx="8" fill="#F7F8FA" stroke="#DDE1E6" stroke-width="1"/>
+<text x="30" y="322" font-weight="600">查询路径</text>
+<rect x="26" y="114" width="80" height="46" rx="6" fill="#FFF1F1" stroke="#FA4D56" stroke-width="1"/>
+<text x="66" y="142" text-anchor="middle">外部文档</text>
+<rect x="124" y="114" width="80" height="46" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="164" y="142" text-anchor="middle">下载、解析</text>
+<rect x="222" y="114" width="80" height="46" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="262" y="142" text-anchor="middle">切块、嵌入</text>
+<path d="M106 137L124 137" fill="none" stroke="#FA4D56" stroke-width="1.2" marker-end="url(#ch07-rag-attack-surface-r)"/>
+<path d="M204 137L222 137" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch07-rag-attack-surface-a)"/>
+<rect x="56" y="14" width="238" height="42" rx="6" fill="#FFF1F1" stroke="#FA4D56" stroke-width="1"/>
+<text x="175" y="40" text-anchor="middle">解析器漏洞、隐藏文本  7.4</text>
+<path d="M164 56L164 114" fill="none" stroke="#FA4D56" stroke-width="1.2" marker-end="url(#ch07-rag-attack-surface-r)"/>
+<path d="M196 209A66 9 0 0 1 328 209V263A66 9 0 0 1 196 263Z" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/><path d="M196 209A66 9 0 0 0 328 209" fill="none" stroke="#A8A8A8" stroke-width="1"/>
+<text x="262" y="237.5" font-weight="600" text-anchor="middle">文档库</text>
+<text x="262" y="256.5" font-size="12.5" text-anchor="middle" fill="#525252">含向量索引</text>
+<path d="M262 160L262 200" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch07-rag-attack-surface-a)"/>
+<path d="M262 272L262 332" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch07-rag-attack-surface-a)"/>
+<rect x="400" y="190" width="248" height="40" rx="6" fill="#FFF1F1" stroke="#FA4D56" stroke-width="1"/>
+<text x="524" y="215" text-anchor="middle">写入恶意文档  7.2</text>
+<path d="M400 210L328 210" fill="none" stroke="#FA4D56" stroke-width="1.2" marker-end="url(#ch07-rag-attack-surface-r)"/>
+<rect x="400" y="240" width="248" height="40" rx="6" fill="#FFF1F1" stroke="#FA4D56" stroke-width="1"/>
+<text x="524" y="265" text-anchor="middle">接口开放、认证漏洞  7.5</text>
+<path d="M400 260L328 260" fill="none" stroke="#FA4D56" stroke-width="1.2" marker-end="url(#ch07-rag-attack-surface-r)"/>
+<rect x="26" y="332" width="80" height="46" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="66" y="360" text-anchor="middle">用户查询</text>
+<rect x="124" y="332" width="80" height="46" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="164" y="360" text-anchor="middle">查询编码</text>
+<path d="M106 355L124 355" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch07-rag-attack-surface-a)"/>
+<rect x="222" y="332" width="80" height="46" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="262" y="360" text-anchor="middle">向量检索</text>
+<path d="M204 355L222 355" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch07-rag-attack-surface-a)"/>
+<rect x="320" y="332" width="80" height="46" rx="6" fill="#EDF5FF" stroke="#4589FF" stroke-width="1"/>
+<text x="360" y="360" text-anchor="middle">授权过滤</text>
+<path d="M302 355L320 355" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch07-rag-attack-surface-a)"/>
+<rect x="418" y="332" width="80" height="46" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="458" y="350.5" text-anchor="middle">构建</text>
+<text x="458" y="369.5" text-anchor="middle">上下文</text>
+<path d="M400 355L418 355" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch07-rag-attack-surface-a)"/>
+<rect x="516" y="332" width="80" height="46" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="556" y="360" text-anchor="middle">模型生成</text>
+<path d="M498 355L516 355" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch07-rag-attack-surface-a)"/>
+<rect x="614" y="332" width="80" height="46" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="654" y="360" text-anchor="middle">最终回答</text>
+<path d="M596 355L614 355" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch07-rag-attack-surface-a)"/>
+<rect x="158" y="424" width="150" height="48" rx="6" fill="#FFF1F1" stroke="#FA4D56" stroke-width="1"/>
+<text x="233" y="443.5" text-anchor="middle">恶意内容抢占</text>
+<text x="233" y="462.5" text-anchor="middle">top-k  7.3</text>
+<path d="M262 424L262 378" fill="none" stroke="#FA4D56" stroke-width="1.2" marker-end="url(#ch07-rag-attack-surface-r)"/>
+<rect x="316" y="424" width="150" height="48" rx="6" fill="#FFF1F1" stroke="#FA4D56" stroke-width="1"/>
+<text x="391" y="443.5" text-anchor="middle">过滤缺失或权限过宽</text>
+<text x="391" y="462.5" text-anchor="middle">7.6</text>
+<path d="M360 424L360 378" fill="none" stroke="#FA4D56" stroke-width="1.2" marker-end="url(#ch07-rag-attack-surface-r)"/>
+<rect x="478" y="424" width="150" height="48" rx="6" fill="#FFF1F1" stroke="#FA4D56" stroke-width="1"/>
+<text x="553" y="443.5" text-anchor="middle">检索内容夹带指令</text>
+<text x="553" y="462.5" text-anchor="middle">7.7</text>
+<path d="M553 424L553 414Q553 406 545 406L466 406Q458 406 458 398L458 378" fill="none" stroke="#FA4D56" stroke-width="1.2" marker-end="url(#ch07-rag-attack-surface-r)"/>
+<text x="530" y="137" font-size="12.5" text-anchor="middle" fill="#525252">红色为攻击点，数字为详述的小节</text>
+</svg>

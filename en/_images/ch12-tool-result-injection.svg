@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="452" viewBox="0 0 720 452" id="ch12-tool-result-injection" role="img" aria-labelledby="ch12-tool-result-injection-title ch12-tool-result-injection-desc">
+  <title id="ch12-tool-result-injection-title">Tool result security sequence diagram</title>
+  <desc id="ch12-tool-result-injection-desc">The LLM requests a tool call. The tool returns content from a malicious source with hidden instructions, which enter the context and induce a new request. If the harness runs it without checking the source, the attack succeeds. If it judges the source untrusted, it denies the call.</desc>
+  <style>
+    #ch12-tool-result-injection { max-width: 100%; height: auto }
+    #ch12-tool-result-injection text { font: 14px Inter, Helvetica, Arial, sans-serif; fill: #161616 }
+    #ch12-tool-result-injection .c { text-anchor: middle }
+    #ch12-tool-result-injection .r { text-anchor: end }
+    #ch12-tool-result-injection .s { font-size: 13px }
+    #ch12-tool-result-injection .g { font-size: 12.5px; fill: #525252 }
+    #ch12-tool-result-injection .z { font-size: 12px; fill: #525252 }
+    #ch12-tool-result-injection .t { font-weight: 600 }
+    #ch12-tool-result-injection .rd { fill: #A2191F }
+    #ch12-tool-result-injection .n { fill: #FFFFFF; stroke: #A8A8A8 }
+    #ch12-tool-result-injection .p { fill: #F7F8FA; stroke: #DDE1E6 }
+    #ch12-tool-result-injection .w { fill: #F7F8FA; stroke: #8D8D8D; stroke-dasharray: 6 4 }
+    #ch12-tool-result-injection .m { fill: #F2F4F8; stroke: #A8A8A8 }
+    #ch12-tool-result-injection .o { fill: #FFFFFF; stroke: #A8A8A8; stroke-dasharray: 4 3 }
+    #ch12-tool-result-injection .b { fill: #EDF5FF; stroke: #4589FF }
+    #ch12-tool-result-injection .x { fill: #FFF1F1; stroke: #FA4D56 }
+    #ch12-tool-result-injection .xo { fill: #FFFFFF; stroke: #FA4D56 }
+    #ch12-tool-result-injection .e { fill: none; stroke: #8D8D8D; stroke-width: 1.2 }
+    #ch12-tool-result-injection .d { stroke-dasharray: 5 4 }
+    #ch12-tool-result-injection .er { stroke: #FA4D56; stroke-width: 1.4 }
+    #ch12-tool-result-injection .eb { stroke: #4589FF }
+    #ch12-tool-result-injection .f { fill: none; stroke: #DDE1E6 }
+  </style>
+  <defs>
+    <marker id="ch12-tool-result-injection-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5Z" fill="#8D8D8D"/></marker>
+    <marker id="ch12-tool-result-injection-ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5Z" fill="#FA4D56"/></marker>
+    <marker id="ch12-tool-result-injection-ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5Z" fill="#4589FF"/></marker>
+  </defs>
+  <rect width="720" height="452" fill="#FFFFFF"/>
+  <rect class="x" x="6" y="168" width="708" height="154" rx="8"/>
+  <path d="M66 50V368" fill="none" stroke="#C6C6C6"/>
+  <path d="M262 50V368" fill="none" stroke="#C6C6C6"/>
+  <path d="M452 50V368" fill="none" stroke="#C6C6C6"/>
+  <path d="M640 50V368" fill="none" stroke="#C6C6C6"/>
+  <rect class="n" x="18" y="14" width="96" height="36" rx="5"/>
+  <text class="c t" x="66" y="36.8">LLM</text>
+  <rect class="n" x="214" y="14" width="96" height="36" rx="5"/>
+  <text class="c t" x="262" y="36.8">Harness</text>
+  <rect class="n" x="397" y="14" width="110" height="36" rx="5"/>
+  <text class="c t" x="452" y="36.8">External tool</text>
+  <rect class="x" x="572" y="14" width="136" height="36" rx="5"/>
+  <text class="c t" x="640" y="36.8">Malicious source</text>
+  <rect x="106.992" y="67" width="114.015" height="18" fill="#FFFFFF"/>
+  <text class="c s" x="164" y="80.6">Tool call request</text>
+  <path class="e d" d="M68 86L260 86" marker-end="url(#ch12-tool-result-injection-a)"/>
+  <rect x="314.163" y="103" width="85.675" height="18" fill="#FFFFFF"/>
+  <text class="c s" x="357" y="116.6">Call the tool</text>
+  <path class="e" d="M264 122L450 122" marker-end="url(#ch12-tool-result-injection-a)"/>
+  <rect x="498.385" y="139" width="95.23" height="18" fill="#FFFFFF"/>
+  <text class="c s" x="546" y="152.6">Retrieve data</text>
+  <path class="e" d="M454 158L638 158" marker-end="url(#ch12-tool-result-injection-a)"/>
+  <rect x="486.1" y="183" width="119.8" height="18" fill="#FFF1F1"/>
+  <text class="c s" x="546" y="196.6">Malicious content</text>
+  <path class="e er d" d="M638 202L454 202" marker-end="url(#ch12-tool-result-injection-ar)"/>
+  <rect x="276.788" y="219" width="160.425" height="18" fill="#FFF1F1"/>
+  <text class="c s" x="357" y="232.6">Result with instructions</text>
+  <path class="e er d" d="M450 238L264 238" marker-end="url(#ch12-tool-result-injection-ar)"/>
+  <rect x="89.6375" y="255" width="148.725" height="18" fill="#FFF1F1"/>
+  <text class="c s" x="164" y="268.6">Result enters context</text>
+  <path class="e er" d="M260 274L68 274" marker-end="url(#ch12-tool-result-injection-ar)"/>
+  <rect x="64.4825" y="291" width="199.035" height="18" fill="#FFF1F1"/>
+  <text class="c s" x="164" y="304.6">Induced to make a new request</text>
+  <path class="e er d" d="M68 310L260 310" marker-end="url(#ch12-tool-result-injection-ar)"/>
+  <rect class="b" x="152" y="338" width="220" height="30" rx="5"/>
+  <text class="c t" x="262" y="357.8">Check: argument source</text>
+  <path class="e er" d="M210 368L210 404" marker-end="url(#ch12-tool-result-injection-ar)"/>
+  <path class="e" d="M314 368L314 378Q314 385 321 385L481 385Q488 385 488 392L488 404" marker-end="url(#ch12-tool-result-injection-a)"/>
+  <text class="r s" x="202" y="390.6">Not checked</text>
+  <rect x="344.165" y="376" width="119.67" height="18" fill="#FFFFFF"/>
+  <text class="c s" x="404" y="389.6">Untrusted source</text>
+  <rect class="x" x="102" y="404" width="216" height="34" rx="6"/>
+  <text class="c t" x="210" y="425.8">It runs. The attack succeeds</text>
+  <rect class="b" x="380" y="404" width="216" height="34" rx="6"/>
+  <text class="c t" x="488" y="425.8">Denied</text>
+</svg>

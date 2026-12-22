@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="330" viewBox="0 0 720 330" id="ch12-single-vs-multi-agent" role="img" aria-labelledby="ch12-single-vs-multi-agent-title ch12-single-vs-multi-agent-desc">
+  <title id="ch12-single-vs-multi-agent-title">Single-agent and multi-agent attack surfaces</title>
+  <desc id="ch12-single-vs-multi-agent-desc">A single agent has one data flow. A multi-agent system adds two kinds of channel: direct messages between agents, and a shared context that every agent can read and write. Injection can spread along these channels.</desc>
+  <style>
+    #ch12-single-vs-multi-agent { max-width: 100%; height: auto }
+    #ch12-single-vs-multi-agent text { font: 14px Inter, Helvetica, Arial, sans-serif; fill: #161616 }
+    #ch12-single-vs-multi-agent .c { text-anchor: middle }
+    #ch12-single-vs-multi-agent .r { text-anchor: end }
+    #ch12-single-vs-multi-agent .s { font-size: 13px }
+    #ch12-single-vs-multi-agent .g { font-size: 12.5px; fill: #525252 }
+    #ch12-single-vs-multi-agent .z { font-size: 12px; fill: #525252 }
+    #ch12-single-vs-multi-agent .t { font-weight: 600 }
+    #ch12-single-vs-multi-agent .rd { fill: #A2191F }
+    #ch12-single-vs-multi-agent .n { fill: #FFFFFF; stroke: #A8A8A8 }
+    #ch12-single-vs-multi-agent .p { fill: #F7F8FA; stroke: #DDE1E6 }
+    #ch12-single-vs-multi-agent .w { fill: #F7F8FA; stroke: #8D8D8D; stroke-dasharray: 6 4 }
+    #ch12-single-vs-multi-agent .m { fill: #F2F4F8; stroke: #A8A8A8 }
+    #ch12-single-vs-multi-agent .o { fill: #FFFFFF; stroke: #A8A8A8; stroke-dasharray: 4 3 }
+    #ch12-single-vs-multi-agent .b { fill: #EDF5FF; stroke: #4589FF }
+    #ch12-single-vs-multi-agent .x { fill: #FFF1F1; stroke: #FA4D56 }
+    #ch12-single-vs-multi-agent .xo { fill: #FFFFFF; stroke: #FA4D56 }
+    #ch12-single-vs-multi-agent .e { fill: none; stroke: #8D8D8D; stroke-width: 1.2 }
+    #ch12-single-vs-multi-agent .d { stroke-dasharray: 5 4 }
+    #ch12-single-vs-multi-agent .er { stroke: #FA4D56; stroke-width: 1.4 }
+    #ch12-single-vs-multi-agent .eb { stroke: #4589FF }
+    #ch12-single-vs-multi-agent .f { fill: none; stroke: #DDE1E6 }
+  </style>
+  <defs>
+    <marker id="ch12-single-vs-multi-agent-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5Z" fill="#8D8D8D"/></marker>
+    <marker id="ch12-single-vs-multi-agent-ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5Z" fill="#FA4D56"/></marker>
+    <marker id="ch12-single-vs-multi-agent-ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5Z" fill="#4589FF"/></marker>
+  </defs>
+  <rect width="720" height="330" fill="#FFFFFF"/>
+  <rect class="p" x="14" y="14" width="176" height="272" rx="8"/>
+  <text class="t" x="28" y="36">Single agent</text>
+  <rect class="p" x="206" y="14" width="500" height="272" rx="8"/>
+  <text class="t" x="220" y="36">Multi-agent system</text>
+  <rect class="n" x="42" y="48" width="120" height="38" rx="19"/>
+  <text class="c" x="102" y="71.8">User input</text>
+  <rect class="n" x="42" y="106" width="120" height="38" rx="6"/>
+  <text class="c t" x="102" y="129.8">Agent</text>
+  <path class="e" d="M102 86L102 106" marker-end="url(#ch12-single-vs-multi-agent-a)"/>
+  <rect class="n" x="42" y="164" width="120" height="38" rx="6"/>
+  <text class="c" x="102" y="187.8">Tool call</text>
+  <path class="e" d="M102 144L102 164" marker-end="url(#ch12-single-vs-multi-agent-a)"/>
+  <rect class="n" x="42" y="222" width="120" height="38" rx="19"/>
+  <text class="c" x="102" y="245.8">Output</text>
+  <path class="e" d="M102 202L102 222" marker-end="url(#ch12-single-vs-multi-agent-a)"/>
+  <rect class="n" x="309" y="42" width="120" height="38" rx="19"/>
+  <text class="c" x="369" y="65.8">User input</text>
+  <rect class="n" x="228" y="126" width="120" height="42" rx="6"/>
+  <text class="c t" x="288" y="151.8">Agent 1</text>
+  <rect class="n" x="398" y="126" width="120" height="42" rx="6"/>
+  <text class="c t" x="458" y="151.8">Agent 2</text>
+  <rect class="n" x="568" y="126" width="120" height="42" rx="6"/>
+  <text class="c t" x="628" y="151.8">Agent 3</text>
+  <path class="e" d="M340 80L340 95Q340 102 333 102L295 102Q288 102 288 109L288 126" marker-end="url(#ch12-single-vs-multi-agent-a)"/>
+  <path class="e" d="M398 80L398 95Q398 102 405 102L451 102Q458 102 458 109L458 126" marker-end="url(#ch12-single-vs-multi-agent-a)"/>
+  <path class="e er" d="M348 147L398 147" marker-end="url(#ch12-single-vs-multi-agent-ar)"/>
+  <path class="e er" d="M518 147L568 147" marker-end="url(#ch12-single-vs-multi-agent-ar)"/>
+  <text class="c s" x="373" y="140.6">Msg</text>
+  <text class="c s" x="543" y="140.6">Msg</text>
+  <path class="n" d="M228 230A230 8 0 0 1 688 230V264A230 8 0 0 1 228 264Z"/>
+  <path class="n" style="fill:none" d="M228 230A230 8 0 0 0 688 230"/>
+  <text class="c t" x="458" y="256.8">Shared context</text>
+  <path class="e er" d="M288 168L288 229" marker-start="url(#ch12-single-vs-multi-agent-ar)" marker-end="url(#ch12-single-vs-multi-agent-ar)"/>
+  <path class="e er" d="M458 168L458 223" marker-start="url(#ch12-single-vs-multi-agent-ar)" marker-end="url(#ch12-single-vs-multi-agent-ar)"/>
+  <path class="e er" d="M628 168L628 229" marker-start="url(#ch12-single-vs-multi-agent-ar)" marker-end="url(#ch12-single-vs-multi-agent-ar)"/>
+  <text class="s" x="296" y="200.6">Read, write</text>
+  <text class="s" x="466" y="200.6">Read, write</text>
+  <text class="r s" x="620" y="200.6">Read, write</text>
+  <path class="e er" d="M206 308L232 308" marker-end="url(#ch12-single-vs-multi-agent-ar)"/>
+  <text class="g" x="238" y="312.4">Channels a multi-agent system adds, where injection can spread</text>
+</svg>

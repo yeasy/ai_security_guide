@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="506" viewBox="0 0 720 506" id="ch14-assistant-split" role="img" aria-labelledby="ch14-assistant-split-title ch14-assistant-split-desc">
+  <title id="ch14-assistant-split-title">Email and document assistant after capability separation</title>
+  <desc id="ch14-assistant-split-desc">The planner reads only the user request. It assigns emails to a reader with no tools and attachments to an analyst that can run code only in a sandbox. Both return structured results to the controller, which passes only variable names and categories back to the planner. The policy gateway decides each planned tool call. ALLOW goes to the executor, ASK to the user, and DENY is not run.</desc>
+  <style>
+    #ch14-assistant-split { max-width: 100%; height: auto }
+    #ch14-assistant-split text { font: 14px Inter, Helvetica, Arial, sans-serif; fill: #161616 }
+    #ch14-assistant-split .c { text-anchor: middle }
+    #ch14-assistant-split .r { text-anchor: end }
+    #ch14-assistant-split .s { font-size: 13px }
+    #ch14-assistant-split .g { font-size: 12.5px; fill: #525252 }
+    #ch14-assistant-split .z { font-size: 12px; fill: #525252 }
+    #ch14-assistant-split .t { font-weight: 600 }
+    #ch14-assistant-split .rd { fill: #A2191F }
+    #ch14-assistant-split .n { fill: #FFFFFF; stroke: #A8A8A8 }
+    #ch14-assistant-split .p { fill: #F7F8FA; stroke: #DDE1E6 }
+    #ch14-assistant-split .w { fill: #F7F8FA; stroke: #8D8D8D; stroke-dasharray: 6 4 }
+    #ch14-assistant-split .m { fill: #F2F4F8; stroke: #A8A8A8 }
+    #ch14-assistant-split .o { fill: #FFFFFF; stroke: #A8A8A8; stroke-dasharray: 4 3 }
+    #ch14-assistant-split .b { fill: #EDF5FF; stroke: #4589FF }
+    #ch14-assistant-split .x { fill: #FFF1F1; stroke: #FA4D56 }
+    #ch14-assistant-split .xo { fill: #FFFFFF; stroke: #FA4D56 }
+    #ch14-assistant-split .e { fill: none; stroke: #8D8D8D; stroke-width: 1.2 }
+    #ch14-assistant-split .d { stroke-dasharray: 5 4 }
+    #ch14-assistant-split .er { stroke: #FA4D56; stroke-width: 1.4 }
+    #ch14-assistant-split .eb { stroke: #4589FF }
+    #ch14-assistant-split .f { fill: none; stroke: #DDE1E6 }
+  </style>
+  <defs>
+    <marker id="ch14-assistant-split-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5Z" fill="#8D8D8D"/></marker>
+    <marker id="ch14-assistant-split-ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5Z" fill="#FA4D56"/></marker>
+    <marker id="ch14-assistant-split-ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5Z" fill="#4589FF"/></marker>
+  </defs>
+  <rect width="720" height="506" fill="#FFFFFF"/>
+  <rect class="p" x="14" y="14" width="692" height="214" rx="8"/>
+  <text class="t" x="28" y="36">Never reads untrusted source text</text>
+  <rect class="n" x="28" y="138" width="84" height="48" rx="24"/>
+  <text class="c t" x="70" y="157.3">User</text>
+  <text class="c t" x="70" y="176.3">request</text>
+  <path class="e" d="M112 162L146 162" marker-end="url(#ch14-assistant-split-a)"/>
+  <rect class="n" x="146" y="130" width="158" height="64" rx="6"/>
+  <text class="c t" x="225" y="147.8">Planner</text>
+  <text class="c s" x="225" y="166.8">Reads only the request</text>
+  <text class="c s" x="225" y="185.8">No emails or documents</text>
+  <path class="e" d="M304 162L396 162" marker-end="url(#ch14-assistant-split-a)"/>
+  <text class="c s" x="349" y="155.6">Tool plan</text>
+  <path class="b" d="M409 134H513L526 162L513 190H409L396 162Z"/>
+  <text class="c t" x="461" y="157.3">Policy gateway</text>
+  <text class="c s" x="461" y="176.3">Fixed rules</text>
+  <rect class="b" x="382" y="32" width="158" height="66" rx="6"/>
+  <text class="c t" x="461" y="50.8">User confirmation</text>
+  <text class="c s" x="461" y="69.8">Shows args and source</text>
+  <text class="c s" x="461" y="88.8">Not run if rejected</text>
+  <path class="e" d="M461 134L461 98" marker-end="url(#ch14-assistant-split-a)"/>
+  <text class="s" x="469" y="121.6">ASK</text>
+  <rect class="n" x="592" y="130" width="100" height="64" rx="6"/>
+  <text class="c t" x="642" y="157.3">Executor</text>
+  <text class="c s" x="642" y="176.3">Holds tokens</text>
+  <path class="e" d="M526 162L592 162" marker-end="url(#ch14-assistant-split-a)"/>
+  <text class="c s" x="558" y="155.6">ALLOW</text>
+  <path class="e" d="M540 65L635 65Q642 65 642 72L642 130" marker-end="url(#ch14-assistant-split-a)"/>
+  <text class="r s" x="634" y="102.6">Approved</text>
+  <path class="e er" d="M461 190L461 202Q461 209 468 209L560 209" marker-end="url(#ch14-assistant-split-ar)"/>
+  <text class="r s" x="453" y="208.6">DENY</text>
+  <rect class="x" x="560" y="198" width="132" height="23" rx="5"/>
+  <text class="c s" x="626" y="214.3">Not run</text>
+  <rect class="x" x="14" y="266" width="190" height="112" rx="8"/>
+  <text class="t" x="28" y="288">Reads email, docs</text>
+  <rect class="xo" x="28" y="300" width="162" height="64" rx="6"/>
+  <text class="c t" x="109" y="327.3">Reader</text>
+  <text class="c s" x="109" y="346.3">No tools</text>
+  <rect class="x" x="246" y="266" width="460" height="112" rx="8"/>
+  <text class="t" x="300" y="288">Handles attachments</text>
+  <rect class="xo" x="260" y="300" width="190" height="64" rx="6"/>
+  <text class="c t" x="355" y="317.8">Analyst</text>
+  <text class="c s" x="355" y="336.8">Reads files, writes code</text>
+  <text class="c s" x="355" y="355.8">Can only use the sandbox</text>
+  <rect class="xo" x="520" y="300" width="172" height="64" rx="6"/>
+  <text class="c t" x="606" y="327.3">Sandbox</text>
+  <text class="c s" x="606" y="346.3">No network, no tokens</text>
+  <path class="e" d="M450 332L520 332" marker-end="url(#ch14-assistant-split-a)"/>
+  <text class="c s" x="485" y="325.6">Run code</text>
+  <path class="e" d="M170 194L170 300" marker-end="url(#ch14-assistant-split-a)"/>
+  <text class="r s" x="162" y="250.6">Assign: email #123</text>
+  <path class="e" d="M286 194L286 300" marker-end="url(#ch14-assistant-split-a)"/>
+  <text class="s" x="294" y="250.6">Assign: analyze attachment</text>
+  <rect class="b" x="178" y="430" width="240" height="60" rx="6"/>
+  <text class="c t" x="298" y="455.3">Controller</text>
+  <text class="c s" x="298" y="474.3">Code: variables, provenance tags</text>
+  <path class="e" d="M225 430L225 194" marker-end="url(#ch14-assistant-split-a)"/>
+  <text class="s" x="233" y="408.6">Only variable names, categories</text>
+  <path class="e er" d="M44 364L44 453Q44 460 51 460L178 460" marker-end="url(#ch14-assistant-split-ar)"/>
+  <text class="s" x="52" y="404.6">Structured result:</text>
+  <text class="s" x="52" y="421.6">summary, category,</text>
+  <text class="s" x="52" y="438.6">fields, with tags</text>
+  <path class="e er" d="M606 364L606 453Q606 460 599 460L418 460" marker-end="url(#ch14-assistant-split-ar)"/>
+  <text class="c s" x="512" y="453.6">Structured result</text>
+</svg>

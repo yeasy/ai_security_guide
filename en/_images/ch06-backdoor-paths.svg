@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 300" width="720" height="300" role="img" aria-labelledby="ch06-backdoor-paths-t ch06-backdoor-paths-d" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" fill="#161616">
+<title id="ch06-backdoor-paths-t">Two paths through the same model</title>
+<desc id="ch06-backdoor-paths-d">Given an ordinary request, the backdoored model processes the meaning and responds normally. When the request contains the trigger, the shortcut from trigger to target output overrides the other features and the response is malicious. Routine tests rarely hit the trigger, so they see only the first path.</desc>
+<defs><marker id="ch06-backdoor-paths-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5z" fill="#8D8D8D"/></marker><marker id="ch06-backdoor-paths-r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5z" fill="#FA4D56"/></marker></defs>
+<rect width="720" height="300" fill="#FFFFFF"/>
+<rect x="212" y="14" width="296" height="226" rx="8" fill="#F7F8FA" stroke="#DDE1E6" stroke-width="1"/>
+<text x="360" y="38" font-weight="600" text-anchor="middle">Backdoored model</text>
+<rect x="16" y="62" width="150" height="56" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="91" y="95" text-anchor="middle">Ordinary request</text>
+<path d="M166 90L236 90" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch06-backdoor-paths-a)"/>
+<rect x="236" y="58" width="248" height="64" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="360" y="85.5" text-anchor="middle">Processes the meaning</text>
+<text x="360" y="104.5" font-size="12.5" text-anchor="middle" fill="#525252">No trigger, so no effect</text>
+<path d="M484 90L554 90" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch06-backdoor-paths-a)"/>
+<rect x="554" y="62" width="150" height="56" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="629" y="95" text-anchor="middle">Normal response</text>
+<rect x="16" y="146" width="150" height="72" rx="6" fill="#FFF1F1" stroke="#FA4D56" stroke-width="1"/>
+<text x="91" y="168" text-anchor="middle">Request +</text>
+<rect x="46" y="178" width="90" height="28" rx="6" fill="#FFF1F1" stroke="#FA4D56" stroke-width="1"/>
+<rect x="46" y="178" width="90" height="28" rx="6" fill="#FFFFFF" stroke="#FA4D56"/>
+<text x="91" y="197" font-weight="600" text-anchor="middle">Trigger</text>
+<path d="M166 182L236 182" fill="none" stroke="#FA4D56" stroke-width="1.2" marker-end="url(#ch06-backdoor-paths-r)"/>
+<rect x="236" y="146" width="248" height="72" rx="6" fill="#FFF1F1" stroke="#FA4D56" stroke-width="1"/>
+<text x="360" y="177.5" text-anchor="middle">Shortcut: trigger → target output</text>
+<text x="360" y="196.5" font-size="12.5" text-anchor="middle" fill="#525252">Overrides other features</text>
+<path d="M484 182L554 182" fill="none" stroke="#FA4D56" stroke-width="1.2" marker-end="url(#ch06-backdoor-paths-r)"/>
+<rect x="554" y="154" width="150" height="56" rx="6" fill="#FFF1F1" stroke="#FA4D56" stroke-width="1"/>
+<text x="629" y="187" text-anchor="middle">Malicious response</text>
+<text x="360" y="272" font-size="13" text-anchor="middle" fill="#525252">Routine tests rarely hit the trigger, so they usually see only the upper path</text>
+</svg>

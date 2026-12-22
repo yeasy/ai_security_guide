@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="452" viewBox="0 0 720 452" id="ch15-maturity-quadrant" role="img" aria-labelledby="ch15-maturity-quadrant-title ch15-maturity-quadrant-desc">
+  <title id="ch15-maturity-quadrant-title">成熟度评估结果象限图（示例）</title>
+  <desc id="ch15-maturity-quadrant-desc">横轴为优先级，纵轴为成熟度。右下角“优先补齐”中有数据与隐私、应用与提示安全、监控与响应；右上角“保持”中有治理与合规、工具与权限；左下角“暂缓”中有评估与红队。</desc>
+  <style>
+    #ch15-maturity-quadrant { max-width: 100%; height: auto }
+    #ch15-maturity-quadrant text { font: 14px PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif; fill: #161616 }
+    #ch15-maturity-quadrant .c { text-anchor: middle }
+    #ch15-maturity-quadrant .r { text-anchor: end }
+    #ch15-maturity-quadrant .s { font-size: 13px }
+    #ch15-maturity-quadrant .g { font-size: 12.5px; fill: #525252 }
+    #ch15-maturity-quadrant .z { font-size: 12px; fill: #525252 }
+    #ch15-maturity-quadrant .t { font-weight: 600 }
+    #ch15-maturity-quadrant .rd { fill: #A2191F }
+    #ch15-maturity-quadrant .n { fill: #FFFFFF; stroke: #A8A8A8 }
+    #ch15-maturity-quadrant .p { fill: #F7F8FA; stroke: #DDE1E6 }
+    #ch15-maturity-quadrant .w { fill: #F7F8FA; stroke: #8D8D8D; stroke-dasharray: 6 4 }
+    #ch15-maturity-quadrant .m { fill: #F2F4F8; stroke: #A8A8A8 }
+    #ch15-maturity-quadrant .o { fill: #FFFFFF; stroke: #A8A8A8; stroke-dasharray: 4 3 }
+    #ch15-maturity-quadrant .b { fill: #EDF5FF; stroke: #4589FF }
+    #ch15-maturity-quadrant .x { fill: #FFF1F1; stroke: #FA4D56 }
+    #ch15-maturity-quadrant .xo { fill: #FFFFFF; stroke: #FA4D56 }
+    #ch15-maturity-quadrant .e { fill: none; stroke: #8D8D8D; stroke-width: 1.2 }
+    #ch15-maturity-quadrant .d { stroke-dasharray: 5 4 }
+    #ch15-maturity-quadrant .er { stroke: #FA4D56; stroke-width: 1.4 }
+    #ch15-maturity-quadrant .eb { stroke: #4589FF }
+    #ch15-maturity-quadrant .f { fill: none; stroke: #DDE1E6 }
+  </style>
+  <defs>
+    <marker id="ch15-maturity-quadrant-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5Z" fill="#8D8D8D"/></marker>
+    <marker id="ch15-maturity-quadrant-ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5Z" fill="#FA4D56"/></marker>
+    <marker id="ch15-maturity-quadrant-ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5Z" fill="#4589FF"/></marker>
+  </defs>
+  <rect width="720" height="452" fill="#FFFFFF"/>
+  <rect class="n" x="84" y="16" width="304" height="190" rx="0"/>
+  <text class="s" x="98" y="40">持续提升</text>
+  <rect class="n" x="388" y="16" width="304" height="190" rx="0"/>
+  <text class="s" x="402" y="40">保持</text>
+  <rect class="n" x="84" y="206" width="304" height="190" rx="0"/>
+  <text class="s" x="98" y="230">暂缓</text>
+  <rect class="m" x="388" y="206" width="304" height="190" rx="0" style="stroke:#525252;stroke-width:1.6"/>
+  <text class="t" x="402" y="230">优先补齐</text>
+  <circle cx="448.8" cy="130" r="5" fill="#161616"/>
+  <text class="s" x="459.8" y="134.6">治理与合规</text>
+  <circle cx="509.6" cy="263" r="5" fill="#161616"/>
+  <text class="s" x="520.6" y="267.6">数据与隐私</text>
+  <circle cx="570.4" cy="301" r="5" fill="#161616"/>
+  <text class="s" x="581.4" y="305.6">应用与提示安全</text>
+  <circle cx="509.6" cy="168" r="5" fill="#161616"/>
+  <text class="s" x="520.6" y="172.6">工具与权限</text>
+  <circle cx="448.8" cy="339" r="5" fill="#161616"/>
+  <text class="s" x="459.8" y="343.6">监控与响应</text>
+  <circle cx="327.2" cy="320" r="5" fill="#161616"/>
+  <text class="r s" x="316.2" y="324.6">评估与红队</text>
+  <path class="e" d="M84 410L692 410" marker-end="url(#ch15-maturity-quadrant-a)"/>
+  <path class="e" d="M70 396L70 16" marker-end="url(#ch15-maturity-quadrant-a)"/>
+  <text class="s" x="84" y="432">优先级低</text>
+  <text class="s r" x="692" y="432">优先级高</text>
+  <text class="r s" x="62" y="26.1">成熟度</text>
+  <text class="r s" x="62" y="43.1">高</text>
+  <text class="r s" x="62" y="378.1">成熟度</text>
+  <text class="r s" x="62" y="395.1">低</text>
+</svg>

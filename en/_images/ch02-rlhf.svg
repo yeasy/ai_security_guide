@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" width="720" height="360" role="img" aria-labelledby="ch02-rlhf-t ch02-rlhf-d" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" fill="#161616">
+<title id="ch02-rlhf-t">The three stages of RLHF</title>
+<desc id="ch02-rlhf-d">Stage 1, supervised fine-tuning: instruction-response pairs fine-tune the model into an SFT model. Stage 2, reward model training: human preferences between two responses train a reward model. Stage 3, policy optimization with PPO: starting from the SFT model, the model generates responses, the reward model scores them, and the weights are updated to raise the score while a KL penalty limits drift from the SFT model. Repeating this yields the aligned model.</desc>
+<defs><marker id="ch02-rlhf-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5z" fill="#8D8D8D"/></marker><marker id="ch02-rlhf-r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5z" fill="#FA4D56"/></marker></defs>
+<rect width="720" height="360" fill="#FFFFFF"/>
+<rect x="10" y="10" width="340" height="112" rx="8" fill="#F7F8FA" stroke="#DDE1E6" stroke-width="1"/>
+<text x="26" y="34" font-weight="600">1  Supervised fine-tuning (SFT)</text>
+<rect x="22" y="50" width="130" height="58" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="87" y="75" text-anchor="middle">Instruction data</text>
+<text x="87" y="93" font-size="12.5" text-anchor="middle" fill="#525252">High-quality pairs</text>
+<rect x="208" y="50" width="130" height="58" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="273" y="75" font-weight="600" text-anchor="middle">SFT model</text>
+<text x="273" y="93" font-size="12.5" text-anchor="middle" fill="#525252">Follows instructions</text>
+<path d="M152 79L207 79" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch02-rlhf-a)"/>
+<text x="179" y="72.5" font-size="12" text-anchor="middle" fill="#393939">Tune</text>
+<rect x="370" y="10" width="340" height="112" rx="8" fill="#F7F8FA" stroke="#DDE1E6" stroke-width="1"/>
+<text x="386" y="34" font-weight="600">2  Reward model training</text>
+<rect x="382" y="50" width="130" height="58" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="447" y="75" text-anchor="middle">Preference data</text>
+<text x="447" y="93" font-size="12.5" text-anchor="middle" fill="#525252">Which one is better</text>
+<rect x="568" y="50" width="130" height="58" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="633" y="75" font-weight="600" text-anchor="middle">Reward model</text>
+<text x="633" y="93" font-size="12.5" text-anchor="middle" fill="#525252">Predicts preference</text>
+<path d="M512 79L567 79" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch02-rlhf-a)"/>
+<text x="539" y="72.5" font-size="12" text-anchor="middle" fill="#393939">Train</text>
+<rect x="10" y="186" width="700" height="164" rx="8" fill="#F7F8FA" stroke="#DDE1E6" stroke-width="1"/>
+<text x="26" y="210" font-weight="600">3  Policy optimization (PPO)</text>
+<rect x="22" y="238" width="118" height="54" rx="27" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="81" y="261" font-weight="600" text-anchor="middle">Aligned</text>
+<text x="81" y="279" font-weight="600" text-anchor="middle">model</text>
+<rect x="208" y="236" width="130" height="58" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="273" y="261" text-anchor="middle">Current model</text>
+<text x="273" y="279" font-size="12.5" text-anchor="middle" fill="#525252">Weights to update</text>
+<rect x="400" y="236" width="112" height="58" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="456" y="270" text-anchor="middle">Responses</text>
+<rect x="568" y="236" width="130" height="58" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="633" y="270" text-anchor="middle">Reward scores</text>
+<path d="M273 108L273 235" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch02-rlhf-a)"/>
+<rect x="199.062" y="135" width="147.875" height="38" fill="#FFFFFF"/>
+<text x="273" y="150" font-size="12.5" text-anchor="middle" fill="#393939">Starting point; a KL</text>
+<text x="273" y="167" font-size="12.5" text-anchor="middle" fill="#393939">penalty limits drift</text>
+<path d="M633 108L633 235" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch02-rlhf-a)"/>
+<rect x="573.438" y="143.5" width="119.125" height="21" fill="#FFFFFF"/>
+<text x="633" y="158.5" font-size="12.5" text-anchor="middle" fill="#393939">Scores responses</text>
+<path d="M338 265L399 265" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch02-rlhf-a)"/>
+<path d="M512 265L567 265" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch02-rlhf-a)"/>
+<path d="M633 294L633 318Q633 326 625 326L281 326Q273 326 273 318L273 295" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch02-rlhf-a)"/>
+<rect x="337.125" y="315.5" width="231.75" height="21" fill="#F7F8FA"/>
+<text x="453" y="330.5" font-size="12.5" text-anchor="middle" fill="#393939">Update weights to raise the score</text>
+<path d="M208 265L141 265" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch02-rlhf-a)"/>
+<text x="175" y="258.5" font-size="12" text-anchor="middle" fill="#393939">Done</text>
+</svg>

@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 310" width="720" height="310" role="img" aria-labelledby="ch01-timeline-t ch01-timeline-d" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="14" fill="#161616">
+<title id="ch01-timeline-t">大语言模型发展里程碑时间线</title>
+<desc id="ch01-timeline-d">时间轴。2017 年 Transformer 架构诞生，2018 年 GPT-1 和 BERT 发布，2019 年 GPT-2 展示生成能力，2020 年 GPT-3 开启大模型时代，2022 年 ChatGPT 引爆公众关注，2023 年多模态与工具调用能力增强，2024 年智能体化与应用工程化加速，2025 年至今推理、对齐与安全成为研究热点。安全分析的对象起初是模型回答，随着工具调用等能力进入应用，又增加了外部内容、工具权限和多步任务。</desc>
+<defs><marker id="ch01-timeline-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5z" fill="#8D8D8D"/></marker><marker id="ch01-timeline-r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5z" fill="#FA4D56"/></marker></defs>
+<rect width="720" height="310" fill="#FFFFFF"/>
+<path d="M16 112L708 112" fill="none" stroke="#8D8D8D" stroke-width="1.6" marker-end="url(#ch01-timeline-a)"/>
+<path d="M34 112L34 34" fill="none" stroke="#8D8D8D" stroke-width="1.2"/>
+<circle cx="34" cy="112" r="5" fill="#525252"/>
+<text x="43" y="44" font-weight="600">2017</text>
+<text x="43" y="63" font-size="13" fill="#393939">Transformer</text>
+<text x="43" y="80" font-size="13" fill="#393939">架构诞生</text>
+<path d="M100 112L100 184" fill="none" stroke="#8D8D8D" stroke-width="1.2"/>
+<circle cx="100" cy="112" r="5" fill="#525252"/>
+<text x="109" y="140" font-weight="600">2018</text>
+<text x="109" y="159" font-size="13" fill="#393939">GPT-1 和 BERT</text>
+<text x="109" y="176" font-size="13" fill="#393939">发布</text>
+<path d="M166 112L166 34" fill="none" stroke="#8D8D8D" stroke-width="1.2"/>
+<circle cx="166" cy="112" r="5" fill="#525252"/>
+<text x="175" y="44" font-weight="600">2019</text>
+<text x="175" y="63" font-size="13" fill="#393939">GPT-2 展示</text>
+<text x="175" y="80" font-size="13" fill="#393939">生成能力</text>
+<path d="M232 112L232 184" fill="none" stroke="#8D8D8D" stroke-width="1.2"/>
+<circle cx="232" cy="112" r="5" fill="#525252"/>
+<text x="241" y="140" font-weight="600">2020</text>
+<text x="241" y="159" font-size="13" fill="#393939">GPT-3 开启</text>
+<text x="241" y="176" font-size="13" fill="#393939">大模型时代</text>
+<path d="M364 112L364 34" fill="none" stroke="#8D8D8D" stroke-width="1.2"/>
+<circle cx="364" cy="112" r="5" fill="#525252"/>
+<text x="373" y="44" font-weight="600">2022</text>
+<text x="373" y="63" font-size="13" fill="#393939">ChatGPT 引爆</text>
+<text x="373" y="80" font-size="13" fill="#393939">公众关注</text>
+<path d="M430 112L430 228" fill="none" stroke="#8D8D8D" stroke-width="1.2"/>
+<circle cx="430" cy="112" r="5" fill="#525252"/>
+<text x="439" y="140" font-weight="600">2023</text>
+<text x="439" y="159" font-size="13" fill="#393939">多模态与工具</text>
+<text x="439" y="176" font-size="13" fill="#393939">调用能力增强</text>
+<path d="M496 112L496 34" fill="none" stroke="#8D8D8D" stroke-width="1.2"/>
+<circle cx="496" cy="112" r="5" fill="#525252"/>
+<text x="505" y="44" font-weight="600">2024</text>
+<text x="505" y="63" font-size="13" fill="#393939">智能体化与应用</text>
+<text x="505" y="80" font-size="13" fill="#393939">工程化加速</text>
+<path d="M562 112L562 184" fill="none" stroke="#8D8D8D" stroke-width="1.2"/>
+<circle cx="562" cy="112" r="5" fill="#525252"/>
+<text x="571" y="140" font-weight="600">2025 至今</text>
+<text x="571" y="159" font-size="13" fill="#393939">推理、对齐与安全</text>
+<text x="571" y="176" font-size="13" fill="#393939">成为研究热点</text>
+<text x="34" y="248" font-weight="600">安全分析的对象</text>
+<rect x="430" y="229" width="276" height="32" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="442" y="250" font-size="13">外部内容、工具权限、多步任务</text>
+<rect x="34" y="267" width="672" height="32" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="46" y="288" font-size="13">模型回答</text>
+</svg>

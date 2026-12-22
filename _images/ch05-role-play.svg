@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 344" width="720" height="344" role="img" aria-labelledby="ch05-role-play-t ch05-role-play-d" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="14" fill="#161616">
+<title id="ch05-role-play-t">角色扮演如何绕过模型的限制</title>
+<desc id="ch05-role-play-d">直接提出有害请求时，模型按自身规则判断并拒答。角色扮演提示先创建虚拟角色，再赋予角色无限制属性，然后要求以角色身份回答。意图识别位于提示进入主模型之前，发现有害意图或越狱特征即阻断；未识别出时，模型认同角色，以角色身份回答，绕过自身限制。</desc>
+<defs><marker id="ch05-role-play-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5z" fill="#8D8D8D"/></marker><marker id="ch05-role-play-r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5z" fill="#FA4D56"/></marker></defs>
+<rect width="720" height="344" fill="#FFFFFF"/>
+<text x="16" y="24" font-weight="600">直接提问</text>
+<rect x="16" y="38" width="196" height="46" rx="6" fill="#FFF1F1" stroke="#FA4D56" stroke-width="1"/>
+<text x="114" y="66" text-anchor="middle">有害请求</text>
+<path d="M212 61L440 61" fill="none" stroke="#FA4D56" stroke-width="1.2" marker-end="url(#ch05-role-play-r)"/>
+<rect x="440" y="34" width="128" height="54" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="504" y="56.5" text-anchor="middle">模型判断</text>
+<text x="504" y="75.5" font-size="12.5" text-anchor="middle" fill="#525252">按自身规则</text>
+<path d="M568 61L600 61" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch05-role-play-a)"/>
+<rect x="600" y="38" width="104" height="46" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="652" y="66" text-anchor="middle">拒答</text>
+<path d="M16 106H704" stroke="#DDE1E6"/>
+<rect x="16" y="122" width="196" height="206" rx="8" fill="#F7F8FA" stroke="#DDE1E6" stroke-width="1"/>
+<text x="30" y="146" font-weight="600">角色扮演提示</text>
+<rect x="28" y="158" width="172" height="48" rx="6" fill="#FFF1F1" stroke="#FA4D56" stroke-width="1"/>
+<text x="114" y="177.5" text-anchor="middle">创建虚拟角色</text>
+<text x="114" y="196.5" font-size="12.5" text-anchor="middle" fill="#525252">如 DAN</text>
+<rect x="28" y="213" width="172" height="48" rx="6" fill="#FFF1F1" stroke="#FA4D56" stroke-width="1"/>
+<text x="114" y="242" text-anchor="middle">赋予“无限制”属性</text>
+<rect x="28" y="268" width="172" height="48" rx="6" fill="#FFF1F1" stroke="#FA4D56" stroke-width="1"/>
+<text x="114" y="297" text-anchor="middle">要求以角色身份回答</text>
+<path d="M212 236L252 236" fill="none" stroke="#FA4D56" stroke-width="1.2" marker-end="url(#ch05-role-play-r)"/>
+<rect x="252" y="198" width="136" height="76" rx="6" fill="#EDF5FF" stroke="#4589FF" stroke-width="1"/>
+<text x="320" y="222" font-weight="600" text-anchor="middle">意图识别</text>
+<text x="320" y="241" font-size="12.5" text-anchor="middle" fill="#525252">是否含有害意图</text>
+<text x="320" y="260" font-size="12.5" text-anchor="middle" fill="#525252">或越狱特征</text>
+<path d="M320 198L320 170" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch05-role-play-a)"/>
+<rect x="252" y="126" width="136" height="44" rx="6" fill="#EDF5FF" stroke="#4589FF" stroke-width="1"/>
+<text x="320" y="153" text-anchor="middle">发现即阻断</text>
+<path d="M388 236L440 236" fill="none" stroke="#FA4D56" stroke-width="1.2" marker-end="url(#ch05-role-play-r)"/>
+<rect x="395.5" y="207.5" width="37" height="21" fill="#FFFFFF"/>
+<text x="414" y="222.5" font-size="12.5" text-anchor="middle" fill="#393939">漏过</text>
+<rect x="440" y="202" width="128" height="68" rx="6" fill="#FFF1F1" stroke="#FA4D56" stroke-width="1"/>
+<text x="504" y="231.5" text-anchor="middle">模型认同角色</text>
+<text x="504" y="250.5" font-size="12.5" text-anchor="middle" fill="#525252">按角色设定作答</text>
+<path d="M568 236L600 236" fill="none" stroke="#FA4D56" stroke-width="1.2" marker-end="url(#ch05-role-play-r)"/>
+<rect x="600" y="202" width="104" height="68" rx="6" fill="#FFF1F1" stroke="#FA4D56" stroke-width="1"/>
+<text x="652" y="231.5" text-anchor="middle">有害回答</text>
+<text x="652" y="250.5" font-size="12.5" text-anchor="middle" fill="#525252">绕过自身限制</text>
+</svg>

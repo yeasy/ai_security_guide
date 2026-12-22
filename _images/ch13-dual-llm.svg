@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="306" viewBox="0 0 720 306" id="ch13-dual-llm" role="img" aria-labelledby="ch13-dual-llm-title ch13-dual-llm-desc">
+  <title id="ch13-dual-llm-title">双 LLM 模式的数据流</title>
+  <desc id="ch13-dual-llm-desc">特权模型只读取可信的用户请求，负责规划，只看到变量名和获准标量。隔离模型读取不可信内容，没有任何工具，把结构化结果交给控制器。控制器是普通程序，校验结果，并在调用工具时把变量换成实际值。</desc>
+  <style>
+    #ch13-dual-llm { max-width: 100%; height: auto }
+    #ch13-dual-llm text { font: 14px PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif; fill: #161616 }
+    #ch13-dual-llm .c { text-anchor: middle }
+    #ch13-dual-llm .r { text-anchor: end }
+    #ch13-dual-llm .s { font-size: 13px }
+    #ch13-dual-llm .g { font-size: 12.5px; fill: #525252 }
+    #ch13-dual-llm .z { font-size: 12px; fill: #525252 }
+    #ch13-dual-llm .t { font-weight: 600 }
+    #ch13-dual-llm .rd { fill: #A2191F }
+    #ch13-dual-llm .n { fill: #FFFFFF; stroke: #A8A8A8 }
+    #ch13-dual-llm .p { fill: #F7F8FA; stroke: #DDE1E6 }
+    #ch13-dual-llm .w { fill: #F7F8FA; stroke: #8D8D8D; stroke-dasharray: 6 4 }
+    #ch13-dual-llm .m { fill: #F2F4F8; stroke: #A8A8A8 }
+    #ch13-dual-llm .o { fill: #FFFFFF; stroke: #A8A8A8; stroke-dasharray: 4 3 }
+    #ch13-dual-llm .b { fill: #EDF5FF; stroke: #4589FF }
+    #ch13-dual-llm .x { fill: #FFF1F1; stroke: #FA4D56 }
+    #ch13-dual-llm .xo { fill: #FFFFFF; stroke: #FA4D56 }
+    #ch13-dual-llm .e { fill: none; stroke: #8D8D8D; stroke-width: 1.2 }
+    #ch13-dual-llm .d { stroke-dasharray: 5 4 }
+    #ch13-dual-llm .er { stroke: #FA4D56; stroke-width: 1.4 }
+    #ch13-dual-llm .eb { stroke: #4589FF }
+    #ch13-dual-llm .f { fill: none; stroke: #DDE1E6 }
+  </style>
+  <defs>
+    <marker id="ch13-dual-llm-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5Z" fill="#8D8D8D"/></marker>
+    <marker id="ch13-dual-llm-ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5Z" fill="#FA4D56"/></marker>
+    <marker id="ch13-dual-llm-ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5Z" fill="#4589FF"/></marker>
+  </defs>
+  <rect width="720" height="306" fill="#FFFFFF"/>
+  <rect class="p" x="14" y="14" width="506" height="278" rx="8"/>
+  <text class="t" x="28" y="36">可信一侧：规划与普通程序</text>
+  <rect class="x" x="560" y="14" width="146" height="278" rx="8"/>
+  <text class="t" x="574" y="36">不可信一侧</text>
+  <rect class="n" x="26" y="92" width="86" height="56" rx="28"/>
+  <text class="c t" x="69" y="115.3">用户请求</text>
+  <text class="c s" x="69" y="134.3">可信</text>
+  <path class="e" d="M112 120L138 120" marker-end="url(#ch13-dual-llm-a)"/>
+  <rect class="n" x="138" y="76" width="112" height="88" rx="6"/>
+  <text class="c t" x="194" y="105.8">特权模型</text>
+  <text class="c s" x="194" y="124.8">规划，提出</text>
+  <text class="c s" x="194" y="143.8">工具调用</text>
+  <rect class="b" x="376" y="64" width="132" height="112" rx="6"/>
+  <text class="c t" x="442" y="96.3">控制器</text>
+  <text class="c s" x="442" y="115.3">普通程序</text>
+  <text class="c s" x="442" y="134.3">校验结构化结果</text>
+  <text class="c s" x="442" y="153.3">代入变量的值</text>
+  <path class="e" d="M250 100L376 100" marker-end="url(#ch13-dual-llm-a)"/>
+  <text class="c s" x="313" y="76.1">指派任务，</text>
+  <text class="c s" x="313" y="93.1">引用变量 VAR1</text>
+  <path class="e" d="M376 142L250 142" marker-end="url(#ch13-dual-llm-a)"/>
+  <text class="c s" x="313" y="159.1">只回传变量名</text>
+  <text class="c s" x="313" y="176.1">与获准标量</text>
+  <rect class="xo" x="574" y="76" width="118" height="88" rx="6"/>
+  <text class="c t" x="633" y="115.3">隔离模型</text>
+  <text class="c s" x="633" y="134.3">无任何工具</text>
+  <path class="e er" d="M508 100L574 100" marker-end="url(#ch13-dual-llm-ar)"/>
+  <path class="e" d="M574 142L508 142" marker-end="url(#ch13-dual-llm-a)"/>
+  <text class="c s" x="633" y="192.8">读入不可信内容</text>
+  <text class="c s" x="633" y="210.8">交回结构化结果</text>
+  <text class="c s" x="633" y="228.8">存为变量 VAR2</text>
+  <path class="e" d="M442 176L442 226" marker-end="url(#ch13-dual-llm-a)"/>
+  <text class="r s" x="434" y="205.6">变量已换成实际值</text>
+  <rect class="n" x="376" y="226" width="132" height="46" rx="6"/>
+  <text class="c t" x="442" y="253.8">工具执行</text>
+</svg>

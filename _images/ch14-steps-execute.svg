@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="512" viewBox="0 0 720 512" id="ch14-steps-execute" role="img" aria-labelledby="ch14-steps-execute-title ch14-steps-execute-desc">
+  <title id="ch14-steps-execute-title">获准调用的执行与隔离</title>
+  <desc id="ch14-steps-execute-desc">前提是判定为 ALLOW 或有匹配参数的批准。运行时先把意图与操作标识落盘，再交执行器执行。执行器不持有凭据，由凭据网关附委托令牌访问资源方。返回的原始结果不可信，由隔离模型按锁定契约抽取字段，再经类型校验、来源继承与副作用核验。</desc>
+  <style>
+    #ch14-steps-execute { max-width: 100%; height: auto }
+    #ch14-steps-execute text { font: 14px PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif; fill: #161616 }
+    #ch14-steps-execute .c { text-anchor: middle }
+    #ch14-steps-execute .r { text-anchor: end }
+    #ch14-steps-execute .s { font-size: 13px }
+    #ch14-steps-execute .g { font-size: 12.5px; fill: #525252 }
+    #ch14-steps-execute .z { font-size: 12px; fill: #525252 }
+    #ch14-steps-execute .t { font-weight: 600 }
+    #ch14-steps-execute .rd { fill: #A2191F }
+    #ch14-steps-execute .n { fill: #FFFFFF; stroke: #A8A8A8 }
+    #ch14-steps-execute .p { fill: #F7F8FA; stroke: #DDE1E6 }
+    #ch14-steps-execute .w { fill: #F7F8FA; stroke: #8D8D8D; stroke-dasharray: 6 4 }
+    #ch14-steps-execute .m { fill: #F2F4F8; stroke: #A8A8A8 }
+    #ch14-steps-execute .o { fill: #FFFFFF; stroke: #A8A8A8; stroke-dasharray: 4 3 }
+    #ch14-steps-execute .b { fill: #EDF5FF; stroke: #4589FF }
+    #ch14-steps-execute .x { fill: #FFF1F1; stroke: #FA4D56 }
+    #ch14-steps-execute .xo { fill: #FFFFFF; stroke: #FA4D56 }
+    #ch14-steps-execute .e { fill: none; stroke: #8D8D8D; stroke-width: 1.2 }
+    #ch14-steps-execute .d { stroke-dasharray: 5 4 }
+    #ch14-steps-execute .er { stroke: #FA4D56; stroke-width: 1.4 }
+    #ch14-steps-execute .eb { stroke: #4589FF }
+    #ch14-steps-execute .f { fill: none; stroke: #DDE1E6 }
+  </style>
+  <defs>
+    <marker id="ch14-steps-execute-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5Z" fill="#8D8D8D"/></marker>
+    <marker id="ch14-steps-execute-ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5Z" fill="#FA4D56"/></marker>
+    <marker id="ch14-steps-execute-ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5Z" fill="#4589FF"/></marker>
+  </defs>
+  <rect width="720" height="512" fill="#FFFFFF"/>
+  <path d="M80 56V498" fill="none" stroke="#C6C6C6"/>
+  <path d="M226 56V498" fill="none" stroke="#C6C6C6"/>
+  <path d="M372 56V498" fill="none" stroke="#C6C6C6"/>
+  <path d="M510 56V498" fill="none" stroke="#C6C6C6"/>
+  <path d="M650 56V498" fill="none" stroke="#C6C6C6"/>
+  <rect class="n" x="34" y="14" width="92" height="42" rx="5"/>
+  <text class="c t" x="80" y="39.8">运行时</text>
+  <rect class="n" x="180" y="14" width="92" height="42" rx="5"/>
+  <text class="c t" x="226" y="39.8">执行器</text>
+  <rect class="b" x="322" y="14" width="100" height="42" rx="5"/>
+  <text class="c t" x="372" y="39.8">凭据网关</text>
+  <rect class="n" x="464" y="14" width="92" height="42" rx="5"/>
+  <text class="c t" x="510" y="39.8">资源方</text>
+  <rect class="xo" x="604" y="14" width="92" height="42" rx="5"/>
+  <text class="c t" x="650" y="39.8">隔离模型</text>
+  <rect class="b" x="14" y="70" width="272" height="49" rx="5"/>
+  <text class="c t" x="150" y="89.8">前提：ALLOW 或匹配参数的批准</text>
+  <text class="c t" x="150" y="108.8">6 意图与操作标识先落盘</text>
+  <rect x="104.507" y="134" width="96.985" height="18" fill="#FFFFFF"/>
+  <text class="c s" x="153" y="147.6">6 执行，无凭据</text>
+  <path class="e" d="M82 153L224 153" marker-end="url(#ch14-steps-execute-a)"/>
+  <rect x="244.007" y="168" width="109.985" height="18" fill="#FFFFFF"/>
+  <text class="c s" x="299" y="181.6">7 请求与批准引用</text>
+  <path class="e" d="M228 187L370 187" marker-end="url(#ch14-steps-execute-a)"/>
+  <rect x="399.007" y="202" width="83.985" height="18" fill="#FFFFFF"/>
+  <text class="c s" x="441" y="215.6">7 附委托令牌</text>
+  <path class="e" d="M374 221L508 221" marker-end="url(#ch14-steps-execute-a)"/>
+  <rect x="391.5" y="236" width="99" height="18" fill="#FFFFFF"/>
+  <text class="c s" x="441" y="249.6">结果或未知状态</text>
+  <path class="e er d" d="M508 255L374 255" marker-end="url(#ch14-steps-execute-ar)"/>
+  <rect x="269" y="270" width="60" height="18" fill="#FFFFFF"/>
+  <text class="c s" x="299" y="283.6">原始结果</text>
+  <path class="e er d" d="M370 289L228 289" marker-end="url(#ch14-steps-execute-ar)"/>
+  <rect x="116.5" y="304" width="73" height="18" fill="#FFFFFF"/>
+  <text class="c s" x="153" y="317.6">不可信结果</text>
+  <path class="e er d" d="M224 323L82 323" marker-end="url(#ch14-steps-execute-ar)"/>
+  <rect class="b" x="14" y="337" width="538" height="30" rx="5"/>
+  <text class="c t" x="283" y="356.8">超时先查询操作状态，状态未知时不盲目重试</text>
+  <rect x="231.007" y="382" width="135.985" height="18" fill="#FFFFFF"/>
+  <text class="c s" x="299" y="395.6">8 原始结果与锁定契约</text>
+  <path class="e er" d="M82 401L648 401" marker-end="url(#ch14-steps-execute-ar)"/>
+  <rect x="249.5" y="416" width="99" height="18" fill="#FFFFFF"/>
+  <text class="c s" x="299" y="429.6">契约规定的字段</text>
+  <path class="e er d" d="M648 435L82 435" marker-end="url(#ch14-steps-execute-ar)"/>
+  <rect class="b" x="14" y="449" width="312" height="49" rx="5"/>
+  <text class="c t" x="170" y="468.8">9 类型校验、来源继承</text>
+  <text class="c t" x="170" y="487.8">存值与副作用后置核验</text>
+  <path class="e er" d="M326 474L396 474" marker-end="url(#ch14-steps-execute-ar)"/>
+  <rect x="325.5" y="454" width="47" height="18" fill="#FFFFFF"/>
+  <text class="c s" x="349" y="467.6">未通过</text>
+  <rect class="x" x="396" y="449" width="310" height="49" rx="6"/>
+  <text class="c s" x="551" y="468.8">不合规的字段丢弃；</text>
+  <text class="c s" x="551" y="487.8">副作用与获准的参数不一致时告警</text>
+</svg>

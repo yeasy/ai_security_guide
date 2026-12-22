@@ -1,0 +1,122 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="893" viewBox="0 0 720 893" id="ch14-ap2-human-not-present" role="img" aria-labelledby="ch14-ap2-human-not-present-title ch14-ap2-human-not-present-desc">
+  <title id="ch14-ap2-human-not-present-title">AP2 用户不在场模式下的一笔交易</title>
+  <desc id="ch14-ap2-human-not-present-desc">事先授权阶段，用户在可信界面确认约束，可信界面用用户密钥签名开放凭证。自主下单阶段无人参与：智能体凭商户签名的结账内容生成关闭凭证，凭据提供方逐条判定约束，通过才签发限定本次交易的令牌，总价超出上限则返回带错误的回执，不签发令牌。商户与商户支付处理方再分别核验，最后签发回执。</desc>
+  <style>
+    #ch14-ap2-human-not-present { max-width: 100%; height: auto }
+    #ch14-ap2-human-not-present text { font: 14px PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif; fill: #161616 }
+    #ch14-ap2-human-not-present .c { text-anchor: middle }
+    #ch14-ap2-human-not-present .r { text-anchor: end }
+    #ch14-ap2-human-not-present .s { font-size: 13px }
+    #ch14-ap2-human-not-present .g { font-size: 12.5px; fill: #525252 }
+    #ch14-ap2-human-not-present .z { font-size: 12px; fill: #525252 }
+    #ch14-ap2-human-not-present .t { font-weight: 600 }
+    #ch14-ap2-human-not-present .rd { fill: #A2191F }
+    #ch14-ap2-human-not-present .n { fill: #FFFFFF; stroke: #A8A8A8 }
+    #ch14-ap2-human-not-present .p { fill: #F7F8FA; stroke: #DDE1E6 }
+    #ch14-ap2-human-not-present .w { fill: #F7F8FA; stroke: #8D8D8D; stroke-dasharray: 6 4 }
+    #ch14-ap2-human-not-present .m { fill: #F2F4F8; stroke: #A8A8A8 }
+    #ch14-ap2-human-not-present .o { fill: #FFFFFF; stroke: #A8A8A8; stroke-dasharray: 4 3 }
+    #ch14-ap2-human-not-present .b { fill: #EDF5FF; stroke: #4589FF }
+    #ch14-ap2-human-not-present .x { fill: #FFF1F1; stroke: #FA4D56 }
+    #ch14-ap2-human-not-present .xo { fill: #FFFFFF; stroke: #FA4D56 }
+    #ch14-ap2-human-not-present .e { fill: none; stroke: #8D8D8D; stroke-width: 1.2 }
+    #ch14-ap2-human-not-present .d { stroke-dasharray: 5 4 }
+    #ch14-ap2-human-not-present .er { stroke: #FA4D56; stroke-width: 1.4 }
+    #ch14-ap2-human-not-present .eb { stroke: #4589FF }
+    #ch14-ap2-human-not-present .f { fill: none; stroke: #DDE1E6 }
+  </style>
+  <defs>
+    <marker id="ch14-ap2-human-not-present-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5Z" fill="#8D8D8D"/></marker>
+    <marker id="ch14-ap2-human-not-present-ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5Z" fill="#FA4D56"/></marker>
+    <marker id="ch14-ap2-human-not-present-ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5Z" fill="#4589FF"/></marker>
+  </defs>
+  <rect width="720" height="893" fill="#FFFFFF"/>
+  <rect class="p" x="10" y="66" width="700" height="240" rx="8"/>
+  <rect class="p" x="10" y="314" width="700" height="565" rx="8"/>
+  <path d="M54 58V883" fill="none" stroke="#C6C6C6"/>
+  <path d="M176 58V883" fill="none" stroke="#C6C6C6"/>
+  <path d="M306 58V883" fill="none" stroke="#C6C6C6"/>
+  <path d="M436 58V883" fill="none" stroke="#C6C6C6"/>
+  <path d="M556 58V883" fill="none" stroke="#C6C6C6"/>
+  <path d="M664 58V883" fill="none" stroke="#C6C6C6"/>
+  <rect class="n" x="18" y="14" width="72" height="44" rx="5"/>
+  <text class="c t" x="54" y="40.8">用户</text>
+  <rect class="n" x="135" y="14" width="82" height="44" rx="5"/>
+  <text class="c t" x="176" y="40.8">可信界面</text>
+  <rect class="n" x="264" y="14" width="84" height="44" rx="5"/>
+  <text class="c t" x="306" y="32.3">购物</text>
+  <text class="c t" x="306" y="49.3">智能体</text>
+  <rect class="n" x="394" y="14" width="84" height="44" rx="5"/>
+  <text class="c t" x="436" y="40.8">商户</text>
+  <rect class="n" x="510" y="14" width="92" height="44" rx="5"/>
+  <text class="c t" x="556" y="32.3">凭据</text>
+  <text class="c t" x="556" y="49.3">提供方</text>
+  <rect class="n" x="618" y="14" width="92" height="44" rx="5"/>
+  <text class="c t" x="664" y="32.3">商户支付</text>
+  <text class="c t" x="664" y="49.3">处理方</text>
+  <rect x="20" y="73" width="139.56" height="18" fill="#F7F8FA"/>
+  <text class="t" x="22" y="86">事先授权：用户在场</text>
+  <rect x="67.9375" y="97" width="224.125" height="18" fill="#F7F8FA"/>
+  <text class="c s" x="180" y="110.6">42 码跑鞋降到 120 美元以内就买一双</text>
+  <path class="e" d="M56 116L304 116" marker-end="url(#ch14-ap2-human-not-present-a)"/>
+  <rect x="185" y="123.5" width="112" height="52" fill="#F7F8FA"/>
+  <text class="c s" x="241" y="137.1">开放凭证内容：</text>
+  <text class="c s" x="241" y="154.1">商品、商户、</text>
+  <text class="c s" x="241" y="171.1">上限、智能体公钥</text>
+  <path class="e" d="M304 178L178 178" marker-end="url(#ch14-ap2-human-not-present-a)"/>
+  <rect x="78.5" y="185.5" width="73" height="35" fill="#F7F8FA"/>
+  <text class="c s" x="115" y="199.1">展示约束并</text>
+  <text class="c s" x="115" y="216.1">验证身份</text>
+  <path class="e" d="M174 223L56 223" marker-end="url(#ch14-ap2-human-not-present-a)"/>
+  <rect x="98" y="232" width="34" height="18" fill="#F7F8FA"/>
+  <text class="c s" x="115" y="245.6">同意</text>
+  <path class="e d" d="M56 251L174 251" marker-end="url(#ch14-ap2-human-not-present-a)"/>
+  <rect x="204.5" y="258.5" width="73" height="35" fill="#F7F8FA"/>
+  <text class="c s" x="241" y="272.1">用户签名的</text>
+  <text class="c s" x="241" y="289.1">开放凭证</text>
+  <path class="e" d="M178 296L304 296" marker-end="url(#ch14-ap2-human-not-present-a)"/>
+  <rect x="20" y="321" width="228.6" height="18" fill="#F7F8FA"/>
+  <text class="t" x="22" y="334">自主下单：用户已离开，无人参与</text>
+  <rect x="315" y="345" width="112" height="18" fill="#F7F8FA"/>
+  <text class="c s" x="371" y="358.6">组装购物车并结账</text>
+  <path class="e" d="M308 364L434 364" marker-end="url(#ch14-ap2-human-not-present-a)"/>
+  <rect x="315" y="371.5" width="112" height="35" fill="#F7F8FA"/>
+  <text class="c s" x="371" y="385.1">签名的结账内容，</text>
+  <text class="c s" x="371" y="402.1">总价 115 美元</text>
+  <path class="e d" d="M434 409L308 409" marker-end="url(#ch14-ap2-human-not-present-a)"/>
+  <rect class="n" x="196" y="419" width="220" height="49" rx="5"/>
+  <text class="c t" x="306" y="438.8">确定性代码生成关闭凭证</text>
+  <text class="c s" x="306" y="457.8">用智能体私钥签名</text>
+  <rect x="331.71" y="477" width="198.58" height="18" fill="#F7F8FA"/>
+  <text class="c s" x="431" y="490.6">开放与关闭的 Payment Mandate</text>
+  <path class="e" d="M308 496L554 496" marker-end="url(#ch14-ap2-human-not-present-a)"/>
+  <rect class="b" x="456" y="504" width="200" height="49" rx="5"/>
+  <text class="c t" x="556" y="523.8">校验签名与绑定，</text>
+  <text class="c t" x="556" y="542.8">逐条判定约束</text>
+  <rect x="347.472" y="560.5" width="167.055" height="35" fill="#F7F8FA"/>
+  <text class="c s" x="431" y="574.1">不通过，如总价 125 美元：</text>
+  <text class="c s" x="431" y="591.1">带错误的回执，不签发令牌</text>
+  <path class="e er d" d="M554 598L308 598" marker-end="url(#ch14-ap2-human-not-present-ar)"/>
+  <rect x="336" y="607" width="190" height="18" fill="#F7F8FA"/>
+  <text class="c s" x="431" y="620.6">通过：限定本次交易的支付令牌</text>
+  <path class="e d" d="M554 626L308 626" marker-end="url(#ch14-ap2-human-not-present-a)"/>
+  <rect x="308.5" y="633.5" width="125" height="35" fill="#F7F8FA"/>
+  <text class="c s" x="371" y="647.1">令牌与开放、关闭的</text>
+  <text class="c s" x="371" y="664.1">Checkout Mandate</text>
+  <path class="e" d="M308 671L434 671" marker-end="url(#ch14-ap2-human-not-present-a)"/>
+  <rect class="b" x="336" y="679" width="200" height="49" rx="5"/>
+  <text class="c t" x="436" y="698.8">核对结账哈希，</text>
+  <text class="c t" x="436" y="717.8">判定商品与商户约束</text>
+  <rect x="500.5" y="737" width="99" height="18" fill="#F7F8FA"/>
+  <text class="c s" x="550" y="750.6">令牌与结账哈希</text>
+  <path class="e" d="M438 756L662 756" marker-end="url(#ch14-ap2-human-not-present-a)"/>
+  <rect class="b" x="540" y="764" width="164" height="49" rx="5"/>
+  <text class="c t" x="622" y="783.8">校验 Payment Mandate</text>
+  <text class="c t" x="622" y="802.8">及其绑定</text>
+  <rect x="455" y="822" width="60" height="18" fill="#F7F8FA"/>
+  <text class="c s" x="485" y="835.6">支付回执</text>
+  <path class="e d" d="M662 841L308 841" marker-end="url(#ch14-ap2-human-not-present-a)"/>
+  <rect x="341" y="850" width="60" height="18" fill="#F7F8FA"/>
+  <text class="c s" x="371" y="863.6">结账回执</text>
+  <path class="e d" d="M434 869L308 869" marker-end="url(#ch14-ap2-human-not-present-a)"/>
+</svg>

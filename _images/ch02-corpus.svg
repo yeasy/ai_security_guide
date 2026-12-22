@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 330" width="720" height="330" role="img" aria-labelledby="ch02-corpus-t ch02-corpus-d" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="14" fill="#161616">
+<title id="ch02-corpus-t">预训练语料的形成过程与风险来源</title>
+<desc id="ch02-corpus-d">公开数据来源包括网页抓取、书籍与论文、代码仓库、论坛与社交媒体。数据经清洗过滤和去重去噪后形成预训练语料。攻击者可以在公开数据中植入恶意内容，由于数据难以逐条审核，部分恶意内容会漏过清洗进入语料。语料中的投毒与后门、个人隐私、受版权保护的内容和偏见会随训练影响模型。</desc>
+<defs><marker id="ch02-corpus-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5z" fill="#8D8D8D"/></marker><marker id="ch02-corpus-r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5z" fill="#FA4D56"/></marker></defs>
+<rect width="720" height="330" fill="#FFFFFF"/>
+<rect x="10" y="10" width="192" height="212" rx="8" fill="#F7F8FA" stroke="#DDE1E6" stroke-width="1"/>
+<text x="106" y="33" font-weight="600" text-anchor="middle">公开数据来源</text>
+<rect x="18" y="44" width="176" height="37" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="106" y="67.5" font-size="12.5" text-anchor="middle">网页抓取（CommonCrawl）</text>
+<rect x="18" y="87" width="176" height="37" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="106" y="110.5" font-size="12.5" text-anchor="middle">书籍与论文</text>
+<rect x="18" y="130" width="176" height="37" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="106" y="153.5" font-size="12.5" text-anchor="middle">代码仓库（GitHub）</text>
+<rect x="18" y="173" width="176" height="37" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="106" y="196.5" font-size="12.5" text-anchor="middle">论坛与社交媒体</text>
+<rect x="236" y="56" width="122" height="58" rx="6" fill="#EDF5FF" stroke="#4589FF" stroke-width="1"/>
+<text x="297" y="90" text-anchor="middle">清洗与过滤</text>
+<rect x="396" y="56" width="110" height="58" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="451" y="90" text-anchor="middle">去重去噪</text>
+<path d="M562 48A70 8 0 0 1 702 48V182A70 8 0 0 1 562 182Z" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<path d="M562 48A70 8 0 0 0 702 48" fill="none" stroke="#A8A8A8" stroke-width="1"/>
+<text x="632" y="125" font-weight="600" text-anchor="middle">预训练语料</text>
+<path d="M202 85L235 85" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch02-corpus-a)"/>
+<path d="M358 85L395 85" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch02-corpus-a)"/>
+<path d="M506 85L561 85" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch02-corpus-a)"/>
+<path d="M202 160L561 160" fill="none" stroke="#FA4D56" stroke-width="1.2" stroke-dasharray="4 3" marker-end="url(#ch02-corpus-r)"/>
+<text x="382" y="147.5" font-size="12.5" text-anchor="middle" fill="#A2191F">数据难以逐条审核，部分恶意内容会漏过</text>
+<rect x="46" y="278" width="120" height="38" rx="19" fill="#FFF1F1" stroke="#FA4D56" stroke-width="1"/>
+<text x="106" y="302" text-anchor="middle">攻击者</text>
+<path d="M106 278L106 223" fill="none" stroke="#FA4D56" stroke-width="1.2" marker-end="url(#ch02-corpus-r)"/>
+<rect x="62.5" y="241.5" width="87" height="21" fill="#FFFFFF"/>
+<text x="106" y="256.5" font-size="12.5" text-anchor="middle" fill="#A2191F">植入恶意内容</text>
+<rect x="236" y="236" width="474" height="82" rx="8" fill="#F7F8FA" stroke="#DDE1E6" stroke-width="1"/>
+<text x="473" y="258" font-size="13" font-weight="600" text-anchor="middle">随语料进入模型的问题</text>
+<path d="M632 190L632 235" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch02-corpus-a)"/>
+<rect x="248" y="270" width="107" height="36" rx="6" fill="#FFF1F1" stroke="#FA4D56" stroke-width="1"/>
+<text x="301.5" y="293" font-size="13" text-anchor="middle">投毒与后门</text>
+<rect x="362.5" y="270" width="107" height="36" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="416" y="293" font-size="13" text-anchor="middle">个人隐私</text>
+<rect x="477" y="270" width="107" height="36" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="530.5" y="293" font-size="13" text-anchor="middle">版权内容</text>
+<rect x="591.5" y="270" width="107" height="36" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="645" y="293" font-size="13" text-anchor="middle">偏见与歧视</text>
+</svg>

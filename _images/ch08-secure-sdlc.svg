@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 330" width="720" height="330" role="img" aria-labelledby="ch08-secure-sdlc-t ch08-secure-sdlc-d" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="14" fill="#161616">
+<title id="ch08-secure-sdlc-t">安全开发生命周期各阶段的安全活动与证据</title>
+<desc id="ch08-secure-sdlc-d">七个阶段及其安全活动和证据：需求阶段提出安全需求，证据是每条需求的验收方式；设计阶段做威胁建模，证据是威胁与对策；开发阶段做安全编码，证据是代码审查与扫描；测试阶段做安全测试，证据是可重复的测试结果；部署阶段做安全部署，证据是生产配置检查；运营阶段做安全运营，证据是监控与响应记录；退役阶段清理凭据与数据，证据是撤销与删除记录。运营中的漏洞披露、事件复盘等触发改进，回归用例留在测试集。</desc>
+<defs><marker id="ch08-secure-sdlc-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5z" fill="#8D8D8D"/></marker><marker id="ch08-secure-sdlc-r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5z" fill="#FA4D56"/></marker></defs>
+<rect width="720" height="330" fill="#FFFFFF"/>
+<text x="10" y="18" font-size="12.5" fill="#525252">阶段</text>
+<text x="10" y="92" font-size="12.5" fill="#525252">安全活动</text>
+<text x="10" y="180" font-size="12.5" fill="#525252">可检查的证据</text>
+<path d="M10.0 28H95.0L107.0 47L95.0 66H10.0Z" fill="#FFFFFF" stroke="#A8A8A8"/>
+<text x="55.5" y="51.5" font-weight="600" text-anchor="middle">需求</text>
+<rect x="10" y="102" width="91" height="54" rx="6" fill="#EDF5FF" stroke="#4589FF" stroke-width="1"/>
+<text x="55.5" y="134" font-size="13.5" text-anchor="middle">安全需求</text>
+<rect x="10" y="190" width="91" height="54" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="55.5" y="213.5" font-size="12.5" text-anchor="middle">每条需求</text>
+<text x="55.5" y="230.5" font-size="12.5" text-anchor="middle">验收方式</text>
+<path d="M110.8 28H195.8L207.8 47L195.8 66H110.8L120.8 47Z" fill="#FFFFFF" stroke="#A8A8A8"/>
+<text x="160.333" y="51.5" font-weight="600" text-anchor="middle">设计</text>
+<rect x="110.833" y="102" width="91" height="54" rx="6" fill="#EDF5FF" stroke="#4589FF" stroke-width="1"/>
+<text x="156.333" y="134" font-size="13.5" text-anchor="middle">威胁建模</text>
+<rect x="110.833" y="190" width="91" height="54" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="156.333" y="213.5" font-size="12.5" text-anchor="middle">威胁</text>
+<text x="156.333" y="230.5" font-size="12.5" text-anchor="middle">与对策</text>
+<path d="M211.7 28H296.7L308.7 47L296.7 66H211.7L221.7 47Z" fill="#FFFFFF" stroke="#A8A8A8"/>
+<text x="261.167" y="51.5" font-weight="600" text-anchor="middle">开发</text>
+<rect x="211.667" y="102" width="91" height="54" rx="6" fill="#EDF5FF" stroke="#4589FF" stroke-width="1"/>
+<text x="257.167" y="134" font-size="13.5" text-anchor="middle">安全编码</text>
+<rect x="211.667" y="190" width="91" height="54" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="257.167" y="213.5" font-size="12.5" text-anchor="middle">代码审查</text>
+<text x="257.167" y="230.5" font-size="12.5" text-anchor="middle">与扫描结果</text>
+<path d="M312.5 28H397.5L409.5 47L397.5 66H312.5L322.5 47Z" fill="#FFFFFF" stroke="#A8A8A8"/>
+<text x="362" y="51.5" font-weight="600" text-anchor="middle">测试</text>
+<rect x="312.5" y="102" width="91" height="54" rx="6" fill="#EDF5FF" stroke="#4589FF" stroke-width="1"/>
+<text x="358" y="134" font-size="13.5" text-anchor="middle">安全测试</text>
+<rect x="312.5" y="190" width="91" height="54" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="358" y="213.5" font-size="12.5" text-anchor="middle">可重复的</text>
+<text x="358" y="230.5" font-size="12.5" text-anchor="middle">测试结果</text>
+<path d="M413.3 28H498.3L510.3 47L498.3 66H413.3L423.3 47Z" fill="#FFFFFF" stroke="#A8A8A8"/>
+<text x="462.833" y="51.5" font-weight="600" text-anchor="middle">部署</text>
+<rect x="413.333" y="102" width="91" height="54" rx="6" fill="#EDF5FF" stroke="#4589FF" stroke-width="1"/>
+<text x="458.833" y="134" font-size="13.5" text-anchor="middle">安全部署</text>
+<rect x="413.333" y="190" width="91" height="54" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="458.833" y="213.5" font-size="12.5" text-anchor="middle">生产配置</text>
+<text x="458.833" y="230.5" font-size="12.5" text-anchor="middle">检查清单</text>
+<path d="M514.2 28H599.2L611.2 47L599.2 66H514.2L524.2 47Z" fill="#FFFFFF" stroke="#A8A8A8"/>
+<text x="563.667" y="51.5" font-weight="600" text-anchor="middle">运营</text>
+<rect x="514.167" y="102" width="91" height="54" rx="6" fill="#EDF5FF" stroke="#4589FF" stroke-width="1"/>
+<text x="559.667" y="134" font-size="13.5" text-anchor="middle">安全运营</text>
+<rect x="514.167" y="190" width="91" height="54" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="559.667" y="213.5" font-size="12.5" text-anchor="middle">监控与</text>
+<text x="559.667" y="230.5" font-size="12.5" text-anchor="middle">响应记录</text>
+<path d="M615.0 28H700.0L712.0 47L700.0 66H615.0L625.0 47Z" fill="#FFFFFF" stroke="#A8A8A8"/>
+<text x="664.5" y="51.5" font-weight="600" text-anchor="middle">退役</text>
+<rect x="615" y="102" width="91" height="54" rx="6" fill="#EDF5FF" stroke="#4589FF" stroke-width="1"/>
+<text x="660.5" y="125.5" font-size="13.5" text-anchor="middle">凭据与</text>
+<text x="660.5" y="142.5" font-size="13.5" text-anchor="middle">数据清理</text>
+<rect x="615" y="190" width="91" height="54" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="660.5" y="213.5" font-size="12.5" text-anchor="middle">撤销与</text>
+<text x="660.5" y="230.5" font-size="12.5" text-anchor="middle">删除记录</text>
+<path d="M559.667 244L559.667 268Q559.667 276 551.667 276L366 276Q358 276 358 268L358 245" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch08-secure-sdlc-a)"/>
+<text x="458.833" y="298" font-size="12.5" text-anchor="middle" fill="#393939">漏洞披露、事件复盘等触发改进</text>
+<text x="458.833" y="316" font-size="12.5" text-anchor="middle" fill="#393939">回归用例留在测试集</text>
+</svg>

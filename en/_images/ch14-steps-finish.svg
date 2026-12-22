@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="431" viewBox="0 0 720 431" id="ch14-steps-finish" role="img" aria-labelledby="ch14-steps-finish-title ch14-steps-finish-desc">
+  <title id="ch14-steps-finish-title">Loop decision, output checks, and final state commit</title>
+  <desc id="ch14-steps-finish-desc">The runtime persists progress and denial records, then code decides whether to stop. To continue, it returns to step 2. To stop, it sends approved source content to the response model, runs output checks on the untrusted draft, commits the final state and result, and then returns the checked response to the user.</desc>
+  <style>
+    #ch14-steps-finish { max-width: 100%; height: auto }
+    #ch14-steps-finish text { font: 14px Inter, Helvetica, Arial, sans-serif; fill: #161616 }
+    #ch14-steps-finish .c { text-anchor: middle }
+    #ch14-steps-finish .r { text-anchor: end }
+    #ch14-steps-finish .s { font-size: 13px }
+    #ch14-steps-finish .g { font-size: 12.5px; fill: #525252 }
+    #ch14-steps-finish .z { font-size: 12px; fill: #525252 }
+    #ch14-steps-finish .t { font-weight: 600 }
+    #ch14-steps-finish .rd { fill: #A2191F }
+    #ch14-steps-finish .n { fill: #FFFFFF; stroke: #A8A8A8 }
+    #ch14-steps-finish .p { fill: #F7F8FA; stroke: #DDE1E6 }
+    #ch14-steps-finish .w { fill: #F7F8FA; stroke: #8D8D8D; stroke-dasharray: 6 4 }
+    #ch14-steps-finish .m { fill: #F2F4F8; stroke: #A8A8A8 }
+    #ch14-steps-finish .o { fill: #FFFFFF; stroke: #A8A8A8; stroke-dasharray: 4 3 }
+    #ch14-steps-finish .b { fill: #EDF5FF; stroke: #4589FF }
+    #ch14-steps-finish .x { fill: #FFF1F1; stroke: #FA4D56 }
+    #ch14-steps-finish .xo { fill: #FFFFFF; stroke: #FA4D56 }
+    #ch14-steps-finish .e { fill: none; stroke: #8D8D8D; stroke-width: 1.2 }
+    #ch14-steps-finish .d { stroke-dasharray: 5 4 }
+    #ch14-steps-finish .er { stroke: #FA4D56; stroke-width: 1.4 }
+    #ch14-steps-finish .eb { stroke: #4589FF }
+    #ch14-steps-finish .f { fill: none; stroke: #DDE1E6 }
+  </style>
+  <defs>
+    <marker id="ch14-steps-finish-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5Z" fill="#8D8D8D"/></marker>
+    <marker id="ch14-steps-finish-ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5Z" fill="#FA4D56"/></marker>
+    <marker id="ch14-steps-finish-ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5Z" fill="#4589FF"/></marker>
+  </defs>
+  <rect width="720" height="431" fill="#FFFFFF"/>
+  <rect class="p" x="14" y="138" width="692" height="50" rx="8"/>
+  <rect class="p" x="14" y="198" width="692" height="211" rx="8"/>
+  <path d="M62 50V417" fill="none" stroke="#C6C6C6"/>
+  <path d="M262 50V417" fill="none" stroke="#C6C6C6"/>
+  <path d="M464 50V417" fill="none" stroke="#C6C6C6"/>
+  <path d="M646 50V417" fill="none" stroke="#C6C6C6"/>
+  <rect class="n" x="18" y="14" width="88" height="36" rx="5"/>
+  <text class="c t" x="62" y="36.8">User</text>
+  <rect class="n" x="214" y="14" width="96" height="36" rx="5"/>
+  <text class="c t" x="262" y="36.8">Runtime</text>
+  <rect class="n" x="412" y="14" width="104" height="36" rx="5"/>
+  <text class="c t" x="464" y="36.8">Session log</text>
+  <rect class="xo" x="584" y="14" width="124" height="36" rx="5"/>
+  <text class="c t" x="646" y="36.8">Response model</text>
+  <rect x="279.245" y="65" width="167.51" height="18" fill="#FFFFFF"/>
+  <text class="c s" x="363" y="78.6">10 Save progress, denials</text>
+  <path class="e" d="M264 84L462 84" marker-end="url(#ch14-steps-finish-a)"/>
+  <rect class="b" x="152" y="98" width="220" height="30" rx="5"/>
+  <text class="c t" x="262" y="117.8">Code decides whether to stop</text>
+  <rect x="24" y="145" width="68.7732" height="18" fill="#F7F8FA"/>
+  <text class="t" x="26" y="158">Continue</text>
+  <rect class="n" x="152" y="148" width="220" height="30" rx="5"/>
+  <text class="c s" x="262" y="167.8">Return to step 2 (Figure 14-3)</text>
+  <rect x="24" y="205" width="40.0578" height="18" fill="#F7F8FA"/>
+  <text class="t" x="26" y="218">Stop</text>
+  <rect x="270.925" y="213" width="184.15" height="18" fill="#F7F8FA"/>
+  <text class="c s" x="363" y="226.6">11 Approved source content</text>
+  <path class="e er" d="M264 232L644 232" marker-end="url(#ch14-steps-finish-ar)"/>
+  <rect x="276.418" y="247" width="173.165" height="18" fill="#F7F8FA"/>
+  <text class="c s" x="363" y="260.6">Untrusted draft response</text>
+  <path class="e er d" d="M644 266L264 266" marker-end="url(#ch14-steps-finish-ar)"/>
+  <rect class="b" x="142" y="280" width="240" height="49" rx="5"/>
+  <text class="c t" x="262" y="299.8">12 Output checks</text>
+  <text class="c s" x="262" y="318.8">External resources, sensitive data</text>
+  <rect x="286.33" y="344" width="153.34" height="18" fill="#F7F8FA"/>
+  <text class="c s" x="363" y="357.6">12 Commit state, result</text>
+  <path class="e" d="M264 363L462 363" marker-end="url(#ch14-steps-finish-a)"/>
+  <rect x="78.96" y="378" width="166.08" height="18" fill="#F7F8FA"/>
+  <text class="c s" x="162" y="391.6">Return checked response</text>
+  <path class="e" d="M260 397L64 397" marker-end="url(#ch14-steps-finish-a)"/>
+</svg>

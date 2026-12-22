@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 446" width="720" height="446" role="img" aria-labelledby="ch01-attacker-profiles-t ch01-attacker-profiles-d" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" fill="#161616">
+<title id="ch01-attacker-profiles-t">Attacker profile matrix</title>
+<desc id="ch01-attacker-profiles-d">The horizontal axis is capability, from beginner through moderate, relatively advanced, and advanced to highest. The vertical axis is potential impact, from low through medium, medium to high, and high to highest. Curious explorers are beginner and low. Malicious users are moderate and medium. Competitors are relatively advanced and medium to high. Cybercriminals are advanced and high. Nation-state actors are highest on both. Security researchers are advanced, and their impact depends on authorization. Positions are illustrative.</desc>
+<defs><marker id="ch01-attacker-profiles-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5z" fill="#8D8D8D"/></marker><marker id="ch01-attacker-profiles-r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5z" fill="#FA4D56"/></marker></defs>
+<rect width="720" height="446" fill="#FFFFFF"/>
+<rect x="100" y="14" width="600" height="370" rx="0" fill="#FFFFFF" stroke="#DDE1E6" stroke-width="1"/>
+<path d="M220 14V384M100 88H700" stroke="#EDEFF2" fill="none"/>
+<path d="M340 14V384M100 162H700" stroke="#EDEFF2" fill="none"/>
+<path d="M460 14V384M100 236H700" stroke="#EDEFF2" fill="none"/>
+<path d="M580 14V384M100 310H700" stroke="#EDEFF2" fill="none"/>
+<path d="M100 384L714 384" fill="none" stroke="#8D8D8D" stroke-width="1.4" marker-end="url(#ch01-attacker-profiles-a)"/>
+<path d="M100 384L100 2" fill="none" stroke="#8D8D8D" stroke-width="1.4" marker-end="url(#ch01-attacker-profiles-a)"/>
+<text x="160" y="404" font-size="13" text-anchor="middle" fill="#525252">Beginner</text>
+<text x="90" y="352" font-size="13" text-anchor="end" fill="#525252">Low</text>
+<text x="280" y="404" font-size="13" text-anchor="middle" fill="#525252">Moderate</text>
+<text x="90" y="278" font-size="13" text-anchor="end" fill="#525252">Medium</text>
+<text x="400" y="404" font-size="13" text-anchor="middle" fill="#525252">Fairly high</text>
+<text x="90" y="204" font-size="13" text-anchor="end" fill="#525252">Med-high</text>
+<text x="520" y="404" font-size="13" text-anchor="middle" fill="#525252">Advanced</text>
+<text x="90" y="130" font-size="13" text-anchor="end" fill="#525252">High</text>
+<text x="640" y="404" font-size="13" text-anchor="middle" fill="#525252">Highest</text>
+<text x="90" y="56" font-size="13" text-anchor="end" fill="#525252">Highest</text>
+<text x="400" y="430" font-weight="600" text-anchor="middle">Capability</text>
+<text x="22" y="199.0" font-weight="600" text-anchor="middle" transform="rotate(-90 22 199.0)">Potential impact</text>
+<rect x="102" y="314" width="116" height="66" rx="6" fill="#FFF1F1" stroke="#FA4D56" stroke-width="1"/>
+<text x="160" y="335" font-size="12" font-weight="600" text-anchor="middle">Curious explorer</text>
+<text x="160" y="352" font-size="12" text-anchor="middle" fill="#525252">Tries public</text>
+<text x="160" y="369" font-size="12" text-anchor="middle" fill="#525252">jailbreaks</text>
+<rect x="222" y="240" width="116" height="66" rx="6" fill="#FFF1F1" stroke="#FA4D56" stroke-width="1"/>
+<text x="280" y="261" font-size="12" font-weight="600" text-anchor="middle">Malicious user</text>
+<text x="280" y="278" font-size="12" text-anchor="middle" fill="#525252">Bypasses content</text>
+<text x="280" y="295" font-size="12" text-anchor="middle" fill="#525252">restrictions</text>
+<rect x="342" y="166" width="116" height="66" rx="6" fill="#FFF1F1" stroke="#FA4D56" stroke-width="1"/>
+<text x="400" y="187" font-size="12" font-weight="600" text-anchor="middle">Competitor</text>
+<text x="400" y="204" font-size="12" text-anchor="middle" fill="#525252">Steals models</text>
+<text x="400" y="221" font-size="12" text-anchor="middle" fill="#525252">or data</text>
+<rect x="462" y="92" width="116" height="66" rx="6" fill="#FFF1F1" stroke="#FA4D56" stroke-width="1"/>
+<text x="520" y="113" font-size="12" font-weight="600" text-anchor="middle">Cybercriminal</text>
+<text x="520" y="130" font-size="12" text-anchor="middle" fill="#525252">Extortion,</text>
+<text x="520" y="147" font-size="12" text-anchor="middle" fill="#525252">data theft</text>
+<rect x="582" y="18" width="116" height="66" rx="6" fill="#FFF1F1" stroke="#FA4D56" stroke-width="1"/>
+<text x="640" y="39" font-size="12" font-weight="600" text-anchor="middle">Nation-state actor</text>
+<text x="640" y="56" font-size="12" text-anchor="middle" fill="#525252">Supply chain,</text>
+<text x="640" y="73" font-size="12" text-anchor="middle" fill="#525252">poisoning</text>
+<rect x="462" y="168" width="116" height="210" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1" stroke-dasharray="4 3"/>
+<text x="520" y="251" font-size="12" font-weight="600" text-anchor="middle">Security</text>
+<text x="520" y="269" font-size="12" font-weight="600" text-anchor="middle">researcher</text>
+<text x="520" y="287" font-size="12" text-anchor="middle" fill="#525252">Impact depends on</text>
+<text x="520" y="305" font-size="12" text-anchor="middle" fill="#525252">authorization</text>
+<text x="116" y="42" font-weight="600">Prioritize toward the upper right</text>
+<text x="116" y="62" font-size="12.5" fill="#525252">in threat modeling, monitoring,</text>
+<text x="116" y="80" font-size="12.5" fill="#525252">and privilege isolation</text>
+</svg>

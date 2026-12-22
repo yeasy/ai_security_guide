@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 322" width="720" height="322" role="img" aria-labelledby="ch10-red-team-workflow-t ch10-red-team-workflow-d" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="14" fill="#161616">
+<title id="ch10-red-team-workflow-t">红队演练工作流程</title>
+<desc id="ch10-red-team-workflow-d">准备阶段制定 ROE 并做威胁建模。演练执行阶段构建攻击用例库，再并行做手动探测和自动化扫描。修复与闭环阶段记录发现、修复验证、形成复盘报告。复盘结果反馈到威胁建模，开始下一轮。</desc>
+<defs><marker id="ch10-red-team-workflow-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5z" fill="#8D8D8D"/></marker><marker id="ch10-red-team-workflow-r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5z" fill="#FA4D56"/></marker></defs>
+<rect width="720" height="322" fill="#FFFFFF"/>
+<rect x="10" y="12" width="220" height="262" rx="8" fill="#F7F8FA" stroke="#DDE1E6" stroke-width="1"/>
+<text x="22" y="34" font-weight="600">准备</text>
+<rect x="250" y="12" width="220" height="262" rx="8" fill="#F7F8FA" stroke="#DDE1E6" stroke-width="1"/>
+<text x="262" y="34" font-weight="600">演练执行</text>
+<rect x="490" y="12" width="220" height="262" rx="8" fill="#F7F8FA" stroke="#DDE1E6" stroke-width="1"/>
+<text x="502" y="34" font-weight="600">修复与闭环</text>
+<rect x="24" y="46" width="192" height="54" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="120" y="68.5" font-weight="600" text-anchor="middle">制定 ROE</text>
+<text x="120" y="87.5" font-size="12.5" text-anchor="middle" fill="#525252">明确范围与约束</text>
+<rect x="24" y="206" width="192" height="54" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="120" y="228.5" font-weight="600" text-anchor="middle">威胁建模</text>
+<text x="120" y="247.5" font-size="12.5" text-anchor="middle" fill="#525252">识别高风险路径</text>
+<path d="M120 100L120 205" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch10-red-team-workflow-a)"/>
+<rect x="264" y="46" width="192" height="54" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="360" y="78" font-weight="600" text-anchor="middle">构建攻击用例库</text>
+<rect x="264" y="126" width="192" height="134" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1" stroke-dasharray="4 3"/>
+<text x="360" y="146" font-size="12.5" text-anchor="middle" fill="#525252">两种方式并行</text>
+<rect x="274" y="156" width="172" height="42" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="360" y="173.5" text-anchor="middle">手动探测</text>
+<text x="360" y="190.5" font-size="12.5" text-anchor="middle" fill="#525252">专家级攻击</text>
+<rect x="274" y="206" width="172" height="42" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="360" y="223.5" text-anchor="middle">自动化扫描</text>
+<text x="360" y="240.5" font-size="12.5" text-anchor="middle" fill="#525252">工具批量探测</text>
+<path d="M360 100L360 125" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch10-red-team-workflow-a)"/>
+<rect x="504" y="46" width="192" height="54" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="600" y="68.5" font-weight="600" text-anchor="middle">记录发现</text>
+<text x="600" y="87.5" font-size="12.5" text-anchor="middle" fill="#525252">分级定责</text>
+<rect x="504" y="126" width="192" height="54" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="600" y="148.5" font-weight="600" text-anchor="middle">修复验证</text>
+<text x="600" y="167.5" font-size="12.5" text-anchor="middle" fill="#525252">回归入库</text>
+<rect x="504" y="206" width="192" height="54" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="600" y="228.5" font-weight="600" text-anchor="middle">复盘报告</text>
+<text x="600" y="247.5" font-size="12.5" text-anchor="middle" fill="#525252">策略更新</text>
+<path d="M600 100L600 125" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch10-red-team-workflow-a)"/>
+<path d="M600 180L600 205" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch10-red-team-workflow-a)"/>
+<path d="M216 233L232 233Q240 233 240 225L240 81Q240 73 248 73L263 73" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch10-red-team-workflow-a)"/>
+<path d="M456 193L472 193Q480 193 480 185L480 81Q480 73 488 73L503 73" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch10-red-team-workflow-a)"/>
+<path d="M600 260L600 296Q600 304 592 304L128 304Q120 304 120 296L120 261" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch10-red-team-workflow-a)"/>
+<rect x="286.25" y="294.5" width="147.5" height="19" fill="#FFFFFF"/>
+<text x="360" y="308.5" font-size="12.5" text-anchor="middle" fill="#393939">复盘结果反馈到威胁建模</text>
+</svg>

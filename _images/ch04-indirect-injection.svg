@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 452" width="720" height="452" role="img" aria-labelledby="ch04-indirect-injection-t ch04-indirect-injection-d" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="14" fill="#161616">
+<title id="ch04-indirect-injection-t">间接提示注入的过程与防护位置</title>
+<desc id="ch04-indirect-injection-d">第一步，攻击者在外部数据源中植入恶意 Payload，之后只需等待。第二步，受害用户正常使用 LLM 应用。第三步，应用检索或浏览数据源。第四步，数据源返回夹带 Payload 的数据，应在进入上下文之前过滤并标明来源，这只能降低成功率。第五步，响应可能被操纵；限制后果要靠权限，只开放任务所需的数据源和工具。</desc>
+<defs><marker id="ch04-indirect-injection-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5z" fill="#8D8D8D"/></marker><marker id="ch04-indirect-injection-r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5z" fill="#FA4D56"/></marker></defs>
+<rect width="720" height="452" fill="#FFFFFF"/>
+<path d="M85 50V442" stroke="#C6C6C6" stroke-width="1" fill="none"/>
+<path d="M275 50V442" stroke="#C6C6C6" stroke-width="1" fill="none"/>
+<path d="M465 50V442" stroke="#C6C6C6" stroke-width="1" fill="none"/>
+<path d="M645 50V442" stroke="#C6C6C6" stroke-width="1" fill="none"/>
+<rect x="20" y="10" width="130" height="40" rx="6" fill="#FFF1F1" stroke="#FA4D56" stroke-width="1"/>
+<text x="85" y="35" font-size="13.5" font-weight="600" text-anchor="middle">攻击者</text>
+<rect x="210" y="10" width="130" height="40" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="275" y="35" font-size="13.5" font-weight="600" text-anchor="middle">外部数据源</text>
+<rect x="400" y="10" width="130" height="40" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="465" y="35" font-size="13.5" font-weight="600" text-anchor="middle">LLM 应用</text>
+<rect x="580" y="10" width="130" height="40" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="645" y="35" font-size="13.5" font-weight="600" text-anchor="middle">受害用户</text>
+<path d="M87 100L274 100" fill="none" stroke="#FA4D56" stroke-width="1.2" marker-end="url(#ch04-indirect-injection-r)"/>
+<rect x="121.938" y="75" width="116.125" height="21" fill="#FFFFFF"/>
+<text x="180" y="90" font-size="12.5" text-anchor="middle" fill="#A2191F">植入恶意 Payload</text>
+<circle cx="85" cy="100" r="10" fill="#FFFFFF" stroke="#525252" stroke-width="1"/>
+<text x="85" y="104.5" font-size="12.5" font-weight="600" text-anchor="middle">1</text>
+<rect x="41.5" y="131" width="87" height="38" fill="#FFFFFF"/>
+<text x="85" y="146" font-size="12.5" text-anchor="middle" fill="#393939">等待受害用户</text>
+<text x="85" y="163" font-size="12.5" text-anchor="middle" fill="#393939">使用应用</text>
+<path d="M643 166L466 166" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch04-indirect-injection-a)"/>
+<rect x="524" y="141" width="62" height="21" fill="#FFFFFF"/>
+<text x="555" y="156" font-size="12.5" text-anchor="middle" fill="#393939">正常使用</text>
+<circle cx="645" cy="166" r="10" fill="#FFFFFF" stroke="#525252" stroke-width="1"/>
+<text x="645" y="170.5" font-size="12.5" font-weight="600" text-anchor="middle">2</text>
+<path d="M463 214L276 214" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch04-indirect-injection-a)"/>
+<rect x="332.75" y="189" width="74.5" height="21" fill="#FFFFFF"/>
+<text x="370" y="204" font-size="12.5" text-anchor="middle" fill="#393939">检索或浏览</text>
+<circle cx="465" cy="214" r="10" fill="#FFFFFF" stroke="#525252" stroke-width="1"/>
+<text x="465" y="218.5" font-size="12.5" font-weight="600" text-anchor="middle">3</text>
+<path d="M277 262L464 262" fill="none" stroke="#FA4D56" stroke-width="1.2" marker-end="url(#ch04-indirect-injection-r)"/>
+<rect x="289.875" y="237" width="160.25" height="21" fill="#FFFFFF"/>
+<text x="370" y="252" font-size="12.5" text-anchor="middle" fill="#A2191F">返回夹带 Payload 的数据</text>
+<circle cx="275" cy="262" r="10" fill="#FFFFFF" stroke="#525252" stroke-width="1"/>
+<text x="275" y="266.5" font-size="12.5" font-weight="600" text-anchor="middle">4</text>
+<rect x="370" y="284" width="190" height="48" rx="6" fill="#EDF5FF" stroke="#4589FF" stroke-width="1"/>
+<text x="465" y="304" font-size="13" text-anchor="middle">过滤并标明来源</text>
+<text x="465" y="322" font-size="12.5" text-anchor="middle" fill="#525252">降低成功率</text>
+<rect x="370" y="344" width="190" height="48" rx="6" fill="#EDF5FF" stroke="#4589FF" stroke-width="1"/>
+<text x="465" y="364" font-size="13" text-anchor="middle">限制数据源与工具权限</text>
+<text x="465" y="382" font-size="12.5" text-anchor="middle" fill="#525252">限制后果</text>
+<path d="M467 424L644 424" fill="none" stroke="#FA4D56" stroke-width="1.2" marker-end="url(#ch04-indirect-injection-r)"/>
+<rect x="511.5" y="399" width="87" height="21" fill="#FFFFFF"/>
+<text x="555" y="414" font-size="12.5" text-anchor="middle" fill="#A2191F">被操纵的响应</text>
+<circle cx="465" cy="424" r="10" fill="#FFFFFF" stroke="#525252" stroke-width="1"/>
+<text x="465" y="428.5" font-size="12.5" font-weight="600" text-anchor="middle">5</text>
+</svg>

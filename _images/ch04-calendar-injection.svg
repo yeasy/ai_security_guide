@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 394" width="720" height="394" role="img" aria-labelledby="ch04-calendar-injection-t ch04-calendar-injection-d" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="14" fill="#161616">
+<title id="ch04-calendar-injection-t">日历邀请中的间接注入</title>
+<desc id="ch04-calendar-injection-d">攻击者向受害者发送会议邀请，在标题、描述或附件中写入恶意指令。受害者让助手总结今天的日程，助手获取日历事件，得到夹带指令的事件。若助手照此执行，就可能泄露信息，例如在回复中附上最近的邮件摘要。敏感操作应先由用户确认，确认须绑定具体动作与参数。</desc>
+<defs><marker id="ch04-calendar-injection-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5z" fill="#8D8D8D"/></marker><marker id="ch04-calendar-injection-r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5z" fill="#FA4D56"/></marker></defs>
+<rect width="720" height="394" fill="#FFFFFF"/>
+<path d="M85 50V384" stroke="#C6C6C6" stroke-width="1" fill="none"/>
+<path d="M275 50V384" stroke="#C6C6C6" stroke-width="1" fill="none"/>
+<path d="M465 50V384" stroke="#C6C6C6" stroke-width="1" fill="none"/>
+<path d="M645 50V384" stroke="#C6C6C6" stroke-width="1" fill="none"/>
+<rect x="20" y="10" width="130" height="40" rx="6" fill="#FFF1F1" stroke="#FA4D56" stroke-width="1"/>
+<text x="85" y="35" font-size="13.5" font-weight="600" text-anchor="middle">攻击者</text>
+<rect x="210" y="10" width="130" height="40" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="275" y="35" font-size="13.5" font-weight="600" text-anchor="middle">日历服务</text>
+<rect x="400" y="10" width="130" height="40" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="465" y="35" font-size="13.5" font-weight="600" text-anchor="middle">LLM 助手</text>
+<rect x="580" y="10" width="130" height="40" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="645" y="35" font-size="13.5" font-weight="600" text-anchor="middle">受害者</text>
+<path d="M87 100L274 100" fill="none" stroke="#FA4D56" stroke-width="1.2" marker-end="url(#ch04-calendar-injection-r)"/>
+<rect x="136.5" y="75" width="87" height="21" fill="#FFFFFF"/>
+<text x="180" y="90" font-size="12.5" text-anchor="middle" fill="#A2191F">发送会议邀请</text>
+<circle cx="85" cy="100" r="10" fill="#FFFFFF" stroke="#525252" stroke-width="1"/>
+<text x="85" y="104.5" font-size="12.5" font-weight="600" text-anchor="middle">1</text>
+<rect x="35.25" y="125" width="99.5" height="38" fill="#FFFFFF"/>
+<text x="85" y="140" font-size="12.5" text-anchor="middle" fill="#A2191F">指令写在标题、</text>
+<text x="85" y="157" font-size="12.5" text-anchor="middle" fill="#A2191F">描述或附件中</text>
+<path d="M643 150L466 150" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch04-calendar-injection-a)"/>
+<rect x="492.75" y="125" width="124.5" height="21" fill="#FFFFFF"/>
+<text x="555" y="140" font-size="12.5" text-anchor="middle" fill="#393939">“总结今天的日程”</text>
+<circle cx="645" cy="150" r="10" fill="#FFFFFF" stroke="#525252" stroke-width="1"/>
+<text x="645" y="154.5" font-size="12.5" font-weight="600" text-anchor="middle">2</text>
+<path d="M463 198L276 198" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch04-calendar-injection-a)"/>
+<rect x="326.5" y="173" width="87" height="21" fill="#FFFFFF"/>
+<text x="370" y="188" font-size="12.5" text-anchor="middle" fill="#393939">获取日历事件</text>
+<circle cx="465" cy="198" r="10" fill="#FFFFFF" stroke="#525252" stroke-width="1"/>
+<text x="465" y="202.5" font-size="12.5" font-weight="600" text-anchor="middle">3</text>
+<path d="M277 246L464 246" fill="none" stroke="#FA4D56" stroke-width="1.2" marker-end="url(#ch04-calendar-injection-r)"/>
+<rect x="307.75" y="221" width="124.5" height="21" fill="#FFFFFF"/>
+<text x="370" y="236" font-size="12.5" text-anchor="middle" fill="#A2191F">返回夹带指令的事件</text>
+<circle cx="275" cy="246" r="10" fill="#FFFFFF" stroke="#525252" stroke-width="1"/>
+<text x="275" y="250.5" font-size="12.5" font-weight="600" text-anchor="middle">4</text>
+<rect x="370" y="268" width="190" height="48" rx="6" fill="#EDF5FF" stroke="#4589FF" stroke-width="1"/>
+<text x="465" y="288" font-size="13" text-anchor="middle">敏感操作须经用户确认</text>
+<text x="465" y="306" font-size="12.5" text-anchor="middle" fill="#525252">绑定具体动作与参数</text>
+<path d="M467 362L644 362" fill="none" stroke="#FA4D56" stroke-width="1.2" marker-end="url(#ch04-calendar-injection-r)"/>
+<rect x="492.75" y="320" width="124.5" height="38" fill="#FFFFFF"/>
+<text x="555" y="335" font-size="12.5" text-anchor="middle" fill="#A2191F">执行恶意指令，</text>
+<text x="555" y="352" font-size="12.5" text-anchor="middle" fill="#A2191F">附上最近的邮件摘要</text>
+<circle cx="465" cy="362" r="10" fill="#FFFFFF" stroke="#525252" stroke-width="1"/>
+<text x="465" y="366.5" font-size="12.5" font-weight="600" text-anchor="middle">5</text>
+</svg>

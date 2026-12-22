@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 560" width="720" height="560" role="img" aria-labelledby="ch04-tool-approval-t ch04-tool-approval-d" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" fill="#161616">
+<title id="ch04-tool-approval-t">Tool call approval process</title>
+<desc id="ch04-tool-approval-d">The user submits a task, and the main model asks the policy engine for a tool call. The policy engine validates the source, parameters, and permissions. Low-risk calls are allowed directly. For high-risk calls, an approval request is created, the approval service shows the user the target and scope of impact, and the user approves or denies. An approval returns to the policy engine with a token. A denial returns to the main model and nothing runs. The tool gateway executes the allowed call and returns the result and an audit record.</desc>
+<defs><marker id="ch04-tool-approval-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5z" fill="#8D8D8D"/></marker><marker id="ch04-tool-approval-r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5z" fill="#FA4D56"/></marker></defs>
+<rect width="720" height="560" fill="#FFFFFF"/>
+<rect x="10" y="212" width="700" height="232" rx="8" fill="#F7F8FA" stroke="#DDE1E6" stroke-width="1"/>
+<path d="M65 48V550" stroke="#C6C6C6" stroke-width="1" fill="none"/>
+<path d="M212 48V550" stroke="#C6C6C6" stroke-width="1" fill="none"/>
+<path d="M360 48V550" stroke="#C6C6C6" stroke-width="1" fill="none"/>
+<path d="M508 48V550" stroke="#C6C6C6" stroke-width="1" fill="none"/>
+<path d="M655 48V550" stroke="#C6C6C6" stroke-width="1" fill="none"/>
+<rect x="7" y="10" width="116" height="38" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="65" y="34" font-size="13" font-weight="600" text-anchor="middle">User</text>
+<rect x="154" y="10" width="116" height="38" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="212" y="34" font-size="13" font-weight="600" text-anchor="middle">Main model</text>
+<rect x="302" y="10" width="116" height="38" rx="6" fill="#EDF5FF" stroke="#4589FF" stroke-width="1"/>
+<text x="360" y="34" font-size="13" font-weight="600" text-anchor="middle">Policy engine</text>
+<rect x="450" y="10" width="116" height="38" rx="6" fill="#EDF5FF" stroke="#4589FF" stroke-width="1"/>
+<text x="508" y="34" font-size="13" font-weight="600" text-anchor="middle">Approval service</text>
+<rect x="600" y="10" width="110" height="38" rx="6" fill="#EDF5FF" stroke="#4589FF" stroke-width="1"/>
+<text x="655" y="34" font-size="13" font-weight="600" text-anchor="middle">Tool gateway</text>
+<path d="M67 92L211 92" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch04-tool-approval-a)"/>
+<rect x="92.1875" y="67" width="92.625" height="21" fill="#FFFFFF"/>
+<text x="138.5" y="82" font-size="12.5" text-anchor="middle" fill="#393939">Task request</text>
+<path d="M214 126L359 126" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch04-tool-approval-a)"/>
+<rect x="229.75" y="101" width="112.5" height="21" fill="#FFFFFF"/>
+<text x="286" y="116" font-size="12.5" text-anchor="middle" fill="#393939">Requests a call</text>
+<rect x="300" y="146" width="120" height="48" rx="6" fill="#EDF5FF" stroke="#4589FF" stroke-width="1"/>
+<text x="360" y="166" font-size="12.5" text-anchor="middle">Validates source,</text>
+<text x="360" y="184" font-size="12.5" text-anchor="middle">arguments, access</text>
+<rect x="20" y="220" width="154.315" height="22" fill="#F7F8FA"/>
+<text x="24" y="236" font-size="13.5" font-weight="600">High-risk calls only</text>
+<path d="M362 254L507 254" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch04-tool-approval-a)"/>
+<rect x="384.375" y="229" width="99.25" height="21" fill="#F7F8FA"/>
+<text x="434" y="244" font-size="12.5" text-anchor="middle" fill="#393939">Opens request</text>
+<path d="M506 296L66 296" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch04-tool-approval-a)"/>
+<rect x="173.438" y="271" width="225.125" height="21" fill="#F7F8FA"/>
+<text x="286" y="286" font-size="12.5" text-anchor="middle" fill="#393939">Shows target and scope of impact</text>
+<path d="M67 338L507 338" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch04-tool-approval-a)"/>
+<rect x="219.812" y="313" width="132.375" height="21" fill="#F7F8FA"/>
+<text x="286" y="328" font-size="12.5" text-anchor="middle" fill="#393939">Approves or denies</text>
+<path d="M506 384L361 384" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch04-tool-approval-a)"/>
+<rect x="377.75" y="359" width="112.5" height="21" fill="#F7F8FA"/>
+<text x="434" y="374" font-size="12.5" text-anchor="middle" fill="#393939">Approved: token</text>
+<path d="M358 426L213 426" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch04-tool-approval-a)"/>
+<rect x="229.75" y="401" width="112.5" height="21" fill="#F7F8FA"/>
+<text x="286" y="416" font-size="12.5" text-anchor="middle" fill="#393939">Denied: not run</text>
+<path d="M362 484L654 484" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch04-tool-approval-a)"/>
+<rect x="412" y="459" width="192" height="21" fill="#FFFFFF"/>
+<text x="508" y="474" font-size="12.5" text-anchor="middle" fill="#393939">Allows (token if high risk)</text>
+<rect x="600" y="496" width="110" height="26" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="655" y="514" font-size="13" text-anchor="middle">Runs the tool</text>
+<path d="M653 542L213 542" fill="none" stroke="#8D8D8D" stroke-width="1.2" stroke-dasharray="4 3" marker-end="url(#ch04-tool-approval-a)"/>
+<rect x="357.875" y="517" width="152.25" height="21" fill="#FFFFFF"/>
+<text x="434" y="532" font-size="12.5" text-anchor="middle" fill="#393939">Result + audit record</text>
+</svg>

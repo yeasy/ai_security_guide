@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 520" width="720" height="520" role="img" aria-labelledby="ch09-kgw-watermark-t ch09-kgw-watermark-d" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" fill="#161616">
+<title id="ch09-kgw-watermark-t">Embedding and detecting a KGW watermark</title>
+<desc id="ch09-kgw-watermark-d">Embedding repeats for every token. The hash of the previous token seeds a random split of the vocabulary into a green list and a red list. A bias is added to the logits of green-list tokens, and the next token is chosen. Detection rebuilds the lists with the same hash rule, counts green-list tokens, and computes z. A z above 4 means a watermark is present. Otherwise none is detected, which does not prove that a human wrote the text. With half the vocabulary on the green list and 200 tokens of text, human text averages about 100 green-list tokens and z is about 0. Watermarked text with 150 has a z of about 7.1.</desc>
+<defs><marker id="ch09-kgw-watermark-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5z" fill="#8D8D8D"/></marker><marker id="ch09-kgw-watermark-r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5z" fill="#FA4D56"/></marker></defs>
+<rect width="720" height="520" fill="#FFFFFF"/>
+<rect x="10" y="10" width="700" height="226" rx="8" fill="#F7F8FA" stroke="#DDE1E6" stroke-width="1"/>
+<text x="22" y="32" font-weight="600">Embedding</text>
+<text x="108.794" y="32" font-size="12.5" fill="#525252">Repeated for every token</text>
+<rect x="24" y="78" width="112" height="50" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="80" y="99.5" text-anchor="middle">Previous</text>
+<text x="80" y="116.5" text-anchor="middle">token</text>
+<rect x="166" y="78" width="112" height="50" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="222" y="99.5" text-anchor="middle">Hash</text>
+<text x="222" y="116.5" font-size="12.5" text-anchor="middle" fill="#525252">Used as the seed</text>
+<path d="M136 103L165 103" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch09-kgw-watermark-a)"/>
+<path d="M278 103L307 103" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch09-kgw-watermark-a)"/>
+<text x="376" y="62" font-size="13" font-weight="600" text-anchor="middle">Split the vocabulary</text>
+<rect x="308" y="72" width="30" height="28" rx="4" fill="#D9D9D9" stroke="#A8A8A8"/>
+<text x="323" y="90.5" font-size="12" text-anchor="middle">G</text>
+<rect x="342" y="72" width="30" height="28" rx="4" fill="#FFFFFF" stroke="#A8A8A8"/>
+<text x="357" y="90.5" font-size="12" text-anchor="middle">R</text>
+<rect x="376" y="72" width="30" height="28" rx="4" fill="#FFFFFF" stroke="#A8A8A8"/>
+<text x="391" y="90.5" font-size="12" text-anchor="middle">R</text>
+<rect x="410" y="72" width="30" height="28" rx="4" fill="#D9D9D9" stroke="#A8A8A8"/>
+<text x="425" y="90.5" font-size="12" text-anchor="middle">G</text>
+<rect x="308" y="104" width="30" height="28" rx="4" fill="#FFFFFF" stroke="#A8A8A8"/>
+<text x="323" y="122.5" font-size="12" text-anchor="middle">R</text>
+<rect x="342" y="104" width="30" height="28" rx="4" fill="#D9D9D9" stroke="#A8A8A8"/>
+<text x="357" y="122.5" font-size="12" text-anchor="middle">G</text>
+<rect x="376" y="104" width="30" height="28" rx="4" fill="#D9D9D9" stroke="#A8A8A8"/>
+<text x="391" y="122.5" font-size="12" text-anchor="middle">G</text>
+<rect x="410" y="104" width="30" height="28" rx="4" fill="#FFFFFF" stroke="#A8A8A8"/>
+<text x="425" y="122.5" font-size="12" text-anchor="middle">R</text>
+<path d="M442 103L471 103" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch09-kgw-watermark-a)"/>
+<text x="584" y="50" font-size="13" font-weight="600" text-anchor="middle">Add δ to green-list logits</text>
+<rect x="482" y="104" width="34" height="34" fill="#D9D9D9" stroke="#A8A8A8"/>
+<rect x="482" y="80" width="34" height="24" fill="#D9D9D9" stroke="#525252" stroke-dasharray="3 2"/>
+<text x="499" y="96.5" font-size="12" text-anchor="middle">+δ</text>
+<text x="499" y="154" font-size="12" text-anchor="middle" fill="#525252">G</text>
+<rect x="536" y="92" width="34" height="46" fill="#FFFFFF" stroke="#A8A8A8"/>
+<text x="553" y="154" font-size="12" text-anchor="middle" fill="#525252">R</text>
+<rect x="590" y="110" width="34" height="28" fill="#FFFFFF" stroke="#A8A8A8"/>
+<text x="607" y="154" font-size="12" text-anchor="middle" fill="#525252">R</text>
+<rect x="644" y="98" width="34" height="40" fill="#D9D9D9" stroke="#A8A8A8"/>
+<rect x="644" y="74" width="34" height="24" fill="#D9D9D9" stroke="#525252" stroke-dasharray="3 2"/>
+<text x="661" y="90.5" font-size="12" text-anchor="middle">+δ</text>
+<text x="661" y="154" font-size="12" text-anchor="middle" fill="#525252">G</text>
+<path d="M474 138H704" stroke="#8D8D8D"/>
+<rect x="480" y="180" width="210" height="42" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="585" y="206" text-anchor="middle">Choose the next token</text>
+<path d="M584 158L584 179" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch09-kgw-watermark-a)"/>
+<path d="M480 201L88 201Q80 201 80 193L80 129" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch09-kgw-watermark-a)"/>
+<rect x="188.875" y="191.5" width="182.25" height="19" fill="#F7F8FA"/>
+<text x="280" y="205.5" font-size="12.5" text-anchor="middle" fill="#393939">Becomes the previous token</text>
+<rect x="10" y="250" width="700" height="258" rx="8" fill="#F7F8FA" stroke="#DDE1E6" stroke-width="1"/>
+<text x="22" y="272" font-weight="600">Detection</text>
+<text x="108.794" y="272" font-size="12.5" fill="#525252">Needs only the hash rule and tokenizer, not the model</text>
+<rect x="24" y="290" width="92" height="52" rx="26" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="70" y="312.5" text-anchor="middle">Text to</text>
+<text x="70" y="329.5" text-anchor="middle">check</text>
+<rect x="140" y="290" width="132" height="52" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="206" y="311.5" text-anchor="middle">Rebuild the lists</text>
+<text x="206" y="330.5" font-size="12.5" text-anchor="middle" fill="#525252">Same hash rule</text>
+<rect x="296" y="290" width="132" height="52" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="362" y="312.5" text-anchor="middle">Count green</text>
+<text x="362" y="329.5" text-anchor="middle">tokens, get z</text>
+<path d="M468 290H522L538 316L522 342H468L452 316Z" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="495" y="321" text-anchor="middle">z &gt; 4?</text>
+<path d="M116 316L139 316" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch09-kgw-watermark-a)"/>
+<path d="M272 316L295 316" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch09-kgw-watermark-a)"/>
+<path d="M428 316L451 316" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch09-kgw-watermark-a)"/>
+<rect x="584" y="278" width="112" height="32" rx="16" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="640" y="299" font-size="13" text-anchor="middle">Watermarked</text>
+<rect x="584" y="322" width="112" height="32" rx="16" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="640" y="343" font-size="13" text-anchor="middle">Not detected</text>
+<path d="M538 316L552 316Q560 316 560 308L560 302Q560 294 568 294L583 294" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch09-kgw-watermark-a)"/>
+<path d="M538 316L552 316Q560 316 560 324L560 330Q560 338 568 338L583 338" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch09-kgw-watermark-a)"/>
+<text x="570" y="286.5" font-size="12" text-anchor="end" fill="#393939">Yes</text>
+<text x="570" y="356.5" font-size="12" text-anchor="end" fill="#393939">No</text>
+<text x="24" y="392" font-size="12.5" fill="#525252">Example: half the vocabulary is green (γ = 0.5), text length T = 200 tokens</text>
+<path d="M60 446H680" stroke="#8D8D8D"/>
+<path d="M110 442V450" stroke="#8D8D8D"/>
+<path d="M180 442V450" stroke="#8D8D8D"/>
+<path d="M250 442V450" stroke="#8D8D8D"/>
+<path d="M320 442V450" stroke="#8D8D8D"/>
+<path d="M390 442V450" stroke="#8D8D8D"/>
+<path d="M460 442V450" stroke="#8D8D8D"/>
+<path d="M530 442V450" stroke="#8D8D8D"/>
+<path d="M600 442V450" stroke="#8D8D8D"/>
+<path d="M670 442V450" stroke="#8D8D8D"/>
+<circle cx="110" cy="446" r="6" fill="#525252"/>
+<text x="110" y="432" font-size="12.5" font-weight="600" text-anchor="middle">z ≈ 0</text>
+<text x="110" y="470" font-size="12.5" text-anchor="middle" fill="#525252">Human text</text>
+<text x="110" y="488" font-size="12.5" text-anchor="middle" fill="#525252">About 100 green</text>
+<circle cx="607" cy="446" r="6" fill="#525252"/>
+<text x="607" y="432" font-size="12.5" font-weight="600" text-anchor="middle">z ≈ 7.1</text>
+<text x="607" y="470" font-size="12.5" text-anchor="middle" fill="#525252">Watermarked text</text>
+<text x="607" y="488" font-size="12.5" text-anchor="middle" fill="#525252">150 green</text>
+<path d="M390 424L390 458" fill="none" stroke="#525252" stroke-width="1.2" stroke-dasharray="7 5"/>
+<text x="390" y="418" font-size="12.5" font-weight="600" text-anchor="middle">Threshold z = 4</text>
+<text x="390" y="476" font-size="12" text-anchor="middle" fill="#525252">Human text is misjudged about 3×10⁻⁵ of the time</text>
+</svg>

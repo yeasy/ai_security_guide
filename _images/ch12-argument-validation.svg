@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="262" viewBox="0 0 720 262" id="ch12-argument-validation" role="img" aria-labelledby="ch12-argument-validation-title ch12-argument-validation-desc">
+  <title id="ch12-argument-validation-title">参数验证不足流程图</title>
+  <desc id="ch12-argument-validation-desc">含恶意内容的用户输入经 LLM 变成工具参数。验证不足时，参数直接进入工具执行，造成安全事件；验证充分时，只有白名单中的动作按代码固定的程序和参数执行，其余拒绝。</desc>
+  <style>
+    #ch12-argument-validation { max-width: 100%; height: auto }
+    #ch12-argument-validation text { font: 14px PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif; fill: #161616 }
+    #ch12-argument-validation .c { text-anchor: middle }
+    #ch12-argument-validation .r { text-anchor: end }
+    #ch12-argument-validation .s { font-size: 13px }
+    #ch12-argument-validation .g { font-size: 12.5px; fill: #525252 }
+    #ch12-argument-validation .z { font-size: 12px; fill: #525252 }
+    #ch12-argument-validation .t { font-weight: 600 }
+    #ch12-argument-validation .rd { fill: #A2191F }
+    #ch12-argument-validation .n { fill: #FFFFFF; stroke: #A8A8A8 }
+    #ch12-argument-validation .p { fill: #F7F8FA; stroke: #DDE1E6 }
+    #ch12-argument-validation .w { fill: #F7F8FA; stroke: #8D8D8D; stroke-dasharray: 6 4 }
+    #ch12-argument-validation .m { fill: #F2F4F8; stroke: #A8A8A8 }
+    #ch12-argument-validation .o { fill: #FFFFFF; stroke: #A8A8A8; stroke-dasharray: 4 3 }
+    #ch12-argument-validation .b { fill: #EDF5FF; stroke: #4589FF }
+    #ch12-argument-validation .x { fill: #FFF1F1; stroke: #FA4D56 }
+    #ch12-argument-validation .xo { fill: #FFFFFF; stroke: #FA4D56 }
+    #ch12-argument-validation .e { fill: none; stroke: #8D8D8D; stroke-width: 1.2 }
+    #ch12-argument-validation .d { stroke-dasharray: 5 4 }
+    #ch12-argument-validation .er { stroke: #FA4D56; stroke-width: 1.4 }
+    #ch12-argument-validation .eb { stroke: #4589FF }
+    #ch12-argument-validation .f { fill: none; stroke: #DDE1E6 }
+  </style>
+  <defs>
+    <marker id="ch12-argument-validation-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5Z" fill="#8D8D8D"/></marker>
+    <marker id="ch12-argument-validation-ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5Z" fill="#FA4D56"/></marker>
+    <marker id="ch12-argument-validation-ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5Z" fill="#4589FF"/></marker>
+  </defs>
+  <rect width="720" height="262" fill="#FFFFFF"/>
+  <rect class="x" x="14" y="100" width="112" height="58" rx="29"/>
+  <text class="c t" x="70" y="124.3">用户输入</text>
+  <text class="c s" x="70" y="143.3">含恶意内容</text>
+  <rect class="n" x="158" y="100" width="118" height="58" rx="6"/>
+  <text class="c t" x="217" y="124.3">LLM 解析</text>
+  <text class="c s" x="217" y="143.3">生成工具参数</text>
+  <path class="e er" d="M126 129L158 129" marker-end="url(#ch12-argument-validation-ar)"/>
+  <rect class="p" x="306" y="14" width="400" height="104" rx="8"/>
+  <text class="t" x="320" y="36">参数验证不足</text>
+  <rect class="p" x="306" y="132" width="400" height="116" rx="8"/>
+  <text class="t" x="320" y="154">参数验证充分</text>
+  <path class="e er" d="M217 100L217 83Q217 76 224 76L322 76" marker-end="url(#ch12-argument-validation-ar)"/>
+  <path class="e er" d="M217 158L217 199Q217 206 224 206L322 206" marker-end="url(#ch12-argument-validation-ar)"/>
+  <rect class="xo" x="322" y="50" width="146" height="52" rx="6"/>
+  <text class="c t" x="395" y="71.3">工具直接执行</text>
+  <text class="c s" x="395" y="90.3">参数未经严格检查</text>
+  <path class="e er" d="M468 76L546 76" marker-end="url(#ch12-argument-validation-ar)"/>
+  <rect class="x" x="546" y="50" width="146" height="52" rx="6"/>
+  <text class="c t" x="619" y="80.8">安全事件</text>
+  <path class="b" d="M336 178H454L468 206L454 234H336L322 206Z"/>
+  <text class="c t" x="395" y="201.3">白名单中</text>
+  <text class="c t" x="395" y="220.3">的动作？</text>
+  <rect class="n" x="546" y="150" width="146" height="42" rx="6"/>
+  <text class="c s" x="619" y="166.3">按代码固定的</text>
+  <text class="c s" x="619" y="185.3">程序和参数执行</text>
+  <rect class="x" x="546" y="204" width="146" height="32" rx="6"/>
+  <text class="c t" x="619" y="224.8">拒绝</text>
+  <path class="e" d="M461 193L493 193Q500 193 500 186L500 178Q500 171 507 171L546 171" marker-end="url(#ch12-argument-validation-a)"/>
+  <text class="c s" x="518" y="164.6">是</text>
+  <path class="e er" d="M461 220L546 220" marker-end="url(#ch12-argument-validation-ar)"/>
+  <text class="c s" x="518" y="236.6">否</text>
+</svg>

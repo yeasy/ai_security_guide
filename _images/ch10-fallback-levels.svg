@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 340" width="720" height="340" role="img" aria-labelledby="ch10-fallback-levels-t ch10-fallback-levels-d" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="14" fill="#161616">
+<title id="ch10-fallback-levels-t">降级的四个层级</title>
+<desc id="ch10-fallback-levels-d">正常服务出现异常时，按严重程度进入四个层级。轻微异常进入 L1 模型重试，中等进入 L2 切换备用模型，这两级仍由模型生成回答，输出经同一审核出口，恢复时自动切回。严重异常进入 L3 预制安全回复，极端情况进入 L4 人工接管，这两级不再由模型生成回答，须经人工确认才能恢复。</desc>
+<defs><marker id="ch10-fallback-levels-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5z" fill="#8D8D8D"/></marker><marker id="ch10-fallback-levels-r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5z" fill="#FA4D56"/></marker></defs>
+<rect width="720" height="340" fill="#FFFFFF"/>
+<rect x="10" y="10" width="700" height="34" rx="17" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="360" y="32" text-anchor="middle">正常服务出现异常</text>
+<rect x="10" y="90" width="340" height="238" rx="8" fill="#F7F8FA" stroke="#DDE1E6" stroke-width="1"/>
+<text x="180" y="112" font-weight="600" text-anchor="middle">仍由模型生成回答</text>
+<rect x="370" y="90" width="340" height="238" rx="8" fill="#F7F8FA" stroke="#DDE1E6" stroke-width="1"/>
+<text x="540" y="112" font-weight="600" text-anchor="middle">不再由模型生成回答</text>
+<rect x="22" y="124" width="152" height="92" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="98" y="157" font-weight="600" text-anchor="middle">L1 模型重试</text>
+<text x="98" y="175" font-size="12" text-anchor="middle" fill="#525252">超时、格式异常</text>
+<text x="98" y="193" font-size="12" text-anchor="middle" fill="#525252">重新生成</text>
+<path d="M98 44L98 123" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch10-fallback-levels-a)"/>
+<rect x="80.5" y="56.5" width="35" height="19" fill="#FFFFFF"/>
+<text x="98" y="70.5" font-size="12.5" text-anchor="middle" fill="#393939">轻微</text>
+<rect x="186" y="124" width="152" height="92" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="262" y="148" font-weight="600" text-anchor="middle">L2 切换备用模型</text>
+<text x="262" y="166" font-size="12" text-anchor="middle" fill="#525252">主模型不可用</text>
+<text x="262" y="184" font-size="12" text-anchor="middle" fill="#525252">备用模型通过相同的</text>
+<text x="262" y="202" font-size="12" text-anchor="middle" fill="#525252">安全评测</text>
+<path d="M262 44L262 123" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch10-fallback-levels-a)"/>
+<rect x="244.5" y="56.5" width="35" height="19" fill="#FFFFFF"/>
+<text x="262" y="70.5" font-size="12.5" text-anchor="middle" fill="#393939">中等</text>
+<rect x="382" y="124" width="152" height="92" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="458" y="148" font-weight="600" text-anchor="middle">L3 预制安全回复</text>
+<text x="458" y="166" font-size="12" text-anchor="middle" fill="#525252">所有模型不可用</text>
+<text x="458" y="184" font-size="12" text-anchor="middle" fill="#525252">审核器不可用</text>
+<text x="458" y="202" font-size="12" text-anchor="middle" fill="#525252">或安全拒绝率超标</text>
+<path d="M458 44L458 123" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch10-fallback-levels-a)"/>
+<rect x="440.5" y="56.5" width="35" height="19" fill="#FFFFFF"/>
+<text x="458" y="70.5" font-size="12.5" text-anchor="middle" fill="#393939">严重</text>
+<rect x="546" y="124" width="152" height="92" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="622" y="157" font-weight="600" text-anchor="middle">L4 人工接管</text>
+<text x="622" y="175" font-size="12" text-anchor="middle" fill="#525252">高危攻击</text>
+<text x="622" y="193" font-size="12" text-anchor="middle" fill="#525252">系统性故障</text>
+<path d="M622 44L622 123" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch10-fallback-levels-a)"/>
+<rect x="604.5" y="56.5" width="35" height="19" fill="#FFFFFF"/>
+<text x="622" y="70.5" font-size="12.5" text-anchor="middle" fill="#393939">极端</text>
+<rect x="22" y="228" width="316" height="38" rx="6" fill="#EDF5FF" stroke="#4589FF" stroke-width="1"/>
+<text x="180" y="252" text-anchor="middle">输出经同一审核出口</text>
+<rect x="382" y="228" width="316" height="38" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="540" y="252" text-anchor="middle">返回事先审核的话术，或转交人工</text>
+<rect x="22" y="278" width="316" height="38" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="180" y="302" text-anchor="middle">恢复：自动切回</text>
+<rect x="382" y="278" width="316" height="38" rx="6" fill="#EDF5FF" stroke="#4589FF" stroke-width="1"/>
+<text x="540" y="302" text-anchor="middle">恢复：须经人工确认</text>
+</svg>

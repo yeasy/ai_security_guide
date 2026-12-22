@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="430" viewBox="0 0 720 430" id="ch12-pipeline-redesign" role="img" aria-labelledby="ch12-pipeline-redesign-title ch12-pipeline-redesign-desc">
+  <title id="ch12-pipeline-redesign-title">Redesigning trust boundaries in a multi-agent pipeline</title>
+  <desc id="ch12-pipeline-redesign-desc">Before, three agents pass free text from stage to stage, so malicious content in an external document can reach the writing agent, which can send email. After, the retrieval agent has no tools and returns only document IDs and enumerated fields. The orchestrator and execution agent never read external content, and a draft is sent only after a deterministic check or human confirmation.</desc>
+  <style>
+    #ch12-pipeline-redesign { max-width: 100%; height: auto }
+    #ch12-pipeline-redesign text { font: 14px Inter, Helvetica, Arial, sans-serif; fill: #161616 }
+    #ch12-pipeline-redesign .c { text-anchor: middle }
+    #ch12-pipeline-redesign .r { text-anchor: end }
+    #ch12-pipeline-redesign .s { font-size: 13px }
+    #ch12-pipeline-redesign .g { font-size: 12.5px; fill: #525252 }
+    #ch12-pipeline-redesign .z { font-size: 12px; fill: #525252 }
+    #ch12-pipeline-redesign .t { font-weight: 600 }
+    #ch12-pipeline-redesign .rd { fill: #A2191F }
+    #ch12-pipeline-redesign .n { fill: #FFFFFF; stroke: #A8A8A8 }
+    #ch12-pipeline-redesign .p { fill: #F7F8FA; stroke: #DDE1E6 }
+    #ch12-pipeline-redesign .w { fill: #F7F8FA; stroke: #8D8D8D; stroke-dasharray: 6 4 }
+    #ch12-pipeline-redesign .m { fill: #F2F4F8; stroke: #A8A8A8 }
+    #ch12-pipeline-redesign .o { fill: #FFFFFF; stroke: #A8A8A8; stroke-dasharray: 4 3 }
+    #ch12-pipeline-redesign .b { fill: #EDF5FF; stroke: #4589FF }
+    #ch12-pipeline-redesign .x { fill: #FFF1F1; stroke: #FA4D56 }
+    #ch12-pipeline-redesign .xo { fill: #FFFFFF; stroke: #FA4D56 }
+    #ch12-pipeline-redesign .e { fill: none; stroke: #8D8D8D; stroke-width: 1.2 }
+    #ch12-pipeline-redesign .d { stroke-dasharray: 5 4 }
+    #ch12-pipeline-redesign .er { stroke: #FA4D56; stroke-width: 1.4 }
+    #ch12-pipeline-redesign .eb { stroke: #4589FF }
+    #ch12-pipeline-redesign .f { fill: none; stroke: #DDE1E6 }
+  </style>
+  <defs>
+    <marker id="ch12-pipeline-redesign-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5Z" fill="#8D8D8D"/></marker>
+    <marker id="ch12-pipeline-redesign-ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5Z" fill="#FA4D56"/></marker>
+    <marker id="ch12-pipeline-redesign-ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5Z" fill="#4589FF"/></marker>
+  </defs>
+  <rect width="720" height="430" fill="#FFFFFF"/>
+  <rect class="p" x="14" y="14" width="692" height="146" rx="8"/>
+  <text class="t" x="28" y="36">Before: free text passes from stage to stage</text>
+  <rect class="x" x="26" y="62" width="84" height="72" rx="6"/>
+  <text class="c t" x="68" y="93.3">External</text>
+  <text class="c t" x="68" y="112.3">text</text>
+  <rect class="xo" x="142" y="62" width="112" height="72" rx="6"/>
+  <text class="c t" x="198" y="93.3">Retrieval agent</text>
+  <text class="c s" x="198" y="112.3">Reads files</text>
+  <rect class="xo" x="316" y="62" width="112" height="72" rx="6"/>
+  <text class="c t" x="372" y="93.3">Analysis agent</text>
+  <text class="c s" x="372" y="112.3">Queries internal</text>
+  <rect class="xo" x="490" y="62" width="112" height="72" rx="6"/>
+  <text class="c t" x="546" y="93.3">Writing agent</text>
+  <text class="c s" x="546" y="112.3">Can send email</text>
+  <path class="e er" d="M110 98L142 98" marker-end="url(#ch12-pipeline-redesign-ar)"/>
+  <path class="e er" d="M254 98L316 98" marker-end="url(#ch12-pipeline-redesign-ar)"/>
+  <path class="e er" d="M428 98L490 98" marker-end="url(#ch12-pipeline-redesign-ar)"/>
+  <path class="e er" d="M602 98L628 98" marker-end="url(#ch12-pipeline-redesign-ar)"/>
+  <text class="c s" x="285" y="91.6">Free text</text>
+  <text class="c s" x="459" y="91.6">Free text</text>
+  <rect class="x" x="628" y="62" width="66" height="72" rx="6"/>
+  <text class="c t" x="661" y="93.3">Sent</text>
+  <text class="c t" x="661" y="112.3">out</text>
+  <rect class="p" x="14" y="176" width="692" height="240" rx="8"/>
+  <text class="t" x="28" y="198">After: structured results and separated privileges</text>
+  <rect class="x" x="26" y="234" width="84" height="72" rx="6"/>
+  <text class="c t" x="68" y="265.3">External</text>
+  <text class="c t" x="68" y="284.3">text</text>
+  <path class="e er" d="M110 270L142 270" marker-end="url(#ch12-pipeline-redesign-ar)"/>
+  <rect class="xo" x="142" y="234" width="112" height="72" rx="6"/>
+  <text class="c t" x="198" y="255.8">Retrieval agent</text>
+  <text class="c s" x="198" y="274.8">Reads files</text>
+  <text class="c s" x="198" y="293.8">No tools</text>
+  <rect class="n" x="330" y="234" width="112" height="72" rx="6"/>
+  <text class="c t" x="386" y="255.8">Orchestrator</text>
+  <text class="c s" x="386" y="274.8">Reads no source</text>
+  <text class="c s" x="386" y="293.8">or summary</text>
+  <rect class="n" x="512" y="234" width="124" height="72" rx="6"/>
+  <text class="c t" x="574" y="255.8">Execution agent</text>
+  <text class="c s" x="574" y="274.8">Reads no</text>
+  <text class="c s" x="574" y="293.8">external content</text>
+  <path class="e d" d="M292 204L292 404"/>
+  <text class="r t" x="280" y="361.3">Trust boundary</text>
+  <text class="r s" x="280" y="380.3">Source text stops here</text>
+  <rect x="253.81" y="231.5" width="76.38" height="35" fill="#F7F8FA"/>
+  <text class="c s" x="292" y="245.1">Doc IDs,</text>
+  <text class="c s" x="292" y="262.1">enum fields</text>
+  <text class="c s" x="477" y="245.1">Checked</text>
+  <text class="c s" x="477" y="262.1">args</text>
+  <path class="e" d="M254 270L330 270" marker-end="url(#ch12-pipeline-redesign-a)"/>
+  <path class="e" d="M442 270L512 270" marker-end="url(#ch12-pipeline-redesign-a)"/>
+  <path class="b" d="M512 338H636L650 368L636 398H512L498 368Z"/>
+  <text class="c t" x="574" y="363.3">Rule check or</text>
+  <text class="c t" x="574" y="382.3">human approval</text>
+  <path class="e" d="M574 306L574 338" marker-end="url(#ch12-pipeline-redesign-a)"/>
+  <text class="s" x="582" y="326.6">Draft</text>
+  <rect class="n" x="330" y="332" width="96" height="32" rx="6"/>
+  <text class="c" x="378" y="352.8">Sent</text>
+  <rect class="x" x="330" y="374" width="96" height="32" rx="6"/>
+  <text class="c" x="378" y="394.8">Not sent</text>
+  <path class="e" d="M505 353L426 353" marker-end="url(#ch12-pipeline-redesign-a)"/>
+  <path class="e er" d="M505 383L426 383" marker-end="url(#ch12-pipeline-redesign-ar)"/>
+  <text class="c s" x="466" y="346.6">Pass</text>
+  <text class="c s" x="466" y="399.6">Fail</text>
+</svg>

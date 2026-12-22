@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 450" width="720" height="450" role="img" aria-labelledby="ch01-risk-matrix-t ch01-risk-matrix-d" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" fill="#161616">
+<title id="ch01-risk-matrix-t">LLM security risk matrix</title>
+<desc id="ch01-risk-matrix-d">A quadrant chart. The horizontal axis is likelihood and the vertical axis is impact. Prompt injection, information disclosure, and tool call abuse are high on both and take priority. Data poisoning, supply chain attacks, and model theft are less likely but high impact, so recovery costs need assessment. Jailbreak attacks and denial of service are likely but lower impact and need monitoring. Coordinates are illustrative.</desc>
+<defs><marker id="ch01-risk-matrix-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5z" fill="#8D8D8D"/></marker><marker id="ch01-risk-matrix-r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5z" fill="#FA4D56"/></marker></defs>
+<rect width="720" height="450" fill="#FFFFFF"/>
+<rect x="390.0" y="20" width="300.0" height="200.0" fill="#FFF1F1"/>
+<rect x="90" y="20" width="600" height="400" fill="none" stroke="#DDE1E6"/><path d="M390.0 20V420M90 220.0H690" stroke="#C6C6C6" stroke-dasharray="4 3" fill="none"/>
+<path d="M90 420L706 420" fill="none" stroke="#8D8D8D" stroke-width="1.4" marker-end="url(#ch01-risk-matrix-a)"/>
+<path d="M90 420L90 8" fill="none" stroke="#8D8D8D" stroke-width="1.4" marker-end="url(#ch01-risk-matrix-a)"/>
+<text x="104" y="44" font-weight="600">Needs attention</text>
+<text x="104" y="63" font-size="12.5" fill="#525252">Assess recovery costs</text>
+<text x="404" y="44" font-weight="600">High priority</text>
+<text x="404" y="63" font-size="12.5" fill="#525252">Put blocking controls first</text>
+<text x="104" y="244" font-weight="600">Acceptable</text>
+<text x="404" y="244" font-weight="600">Needs monitoring</text>
+<text x="96" y="442" font-size="13" fill="#525252">Low</text>
+<text x="690" y="442" font-size="13" text-anchor="end" fill="#525252">High</text>
+<text x="390" y="442" font-weight="600" text-anchor="middle">Likelihood</text>
+<text x="80" y="32" font-size="13" text-anchor="end" fill="#525252">High</text>
+<text x="80" y="418" font-size="13" text-anchor="end" fill="#525252">Low</text>
+<text x="34" y="220.0" font-weight="600" text-anchor="middle" transform="rotate(-90 34 220.0)">Impact</text>
+<circle cx="600" cy="100" r="5" fill="#FA4D56"/>
+<text x="600" y="122" font-size="13" text-anchor="middle">Prompt injection</text>
+<circle cx="510" cy="120" r="5" fill="#FA4D56"/>
+<text x="510" y="142" font-size="13" text-anchor="middle">Information disclosure</text>
+<circle cx="570" cy="260" r="5" fill="#FA4D56"/>
+<text x="581" y="264.5" font-size="13">Jailbreak attacks</text>
+<circle cx="450" cy="80" r="5" fill="#FA4D56"/>
+<text x="461" y="84.5" font-size="13">Tool call abuse</text>
+<circle cx="270" cy="60" r="5" fill="#FA4D56"/>
+<text x="281" y="64.5" font-size="13">Data poisoning</text>
+<circle cx="300" cy="160" r="5" fill="#FA4D56"/>
+<text x="311" y="164.5" font-size="13">Model theft</text>
+<circle cx="420" cy="280" r="5" fill="#FA4D56"/>
+<text x="431" y="284.5" font-size="13">Denial of service</text>
+<circle cx="270" cy="80" r="5" fill="#FA4D56"/>
+<text x="259" y="84.5" font-size="13" text-anchor="end">Supply chain attacks</text>
+</svg>

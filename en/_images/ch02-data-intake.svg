@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 320" width="720" height="320" role="img" aria-labelledby="ch02-data-intake-t ch02-data-intake-d" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" fill="#161616">
+<title id="ch02-data-intake-t">Security checks before data enters the repository</title>
+<desc id="ch02-data-intake-d">After collection, data passes source verification, content filtering, data masking, and quality assessment before storage. Source verification uses an allowlist and copyright checks against data poisoning, supply chain attacks, and copyright risks. Content filtering detects malicious content and sensitive information against backdoor insertion and bias. Masking removes PII and anonymizes data against privacy leaks. Carefully crafted backdoor samples may still slip through, so the model needs dedicated testing before release. Traceability spans the whole process and supports rollback.</desc>
+<defs><marker id="ch02-data-intake-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5z" fill="#8D8D8D"/></marker><marker id="ch02-data-intake-r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5z" fill="#FA4D56"/></marker></defs>
+<rect width="720" height="320" fill="#FFFFFF"/>
+<rect x="10" y="12" width="96" height="52" rx="26" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="58" y="43" text-anchor="middle">Collection</text>
+<rect x="131" y="12" width="96" height="52" rx="6" fill="#EDF5FF" stroke="#4589FF" stroke-width="1"/>
+<text x="179" y="34" text-anchor="middle">Source</text>
+<text x="179" y="52" text-anchor="middle">verification</text>
+<path d="M106 38L130 38" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch02-data-intake-a)"/>
+<rect x="252" y="12" width="96" height="52" rx="6" fill="#EDF5FF" stroke="#4589FF" stroke-width="1"/>
+<text x="300" y="34" text-anchor="middle">Content</text>
+<text x="300" y="52" text-anchor="middle">filtering</text>
+<path d="M227 38L251 38" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch02-data-intake-a)"/>
+<rect x="373" y="12" width="96" height="52" rx="6" fill="#EDF5FF" stroke="#4589FF" stroke-width="1"/>
+<text x="421" y="34" text-anchor="middle">Data</text>
+<text x="421" y="52" text-anchor="middle">masking</text>
+<path d="M348 38L372 38" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch02-data-intake-a)"/>
+<rect x="494" y="12" width="96" height="52" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="542" y="34" text-anchor="middle">Quality</text>
+<text x="542" y="52" text-anchor="middle">assessment</text>
+<path d="M469 38L493 38" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch02-data-intake-a)"/>
+<path d="M615 20A48 8 0 0 1 711 20V60A48 8 0 0 1 615 60Z" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<path d="M615 20A48 8 0 0 0 711 20" fill="none" stroke="#A8A8A8" stroke-width="1"/>
+<text x="663" y="50" text-anchor="middle">Storage</text>
+<path d="M590 38L614 38" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch02-data-intake-a)"/>
+<text x="58" y="118" font-size="13" font-weight="600" text-anchor="middle">Checks</text>
+<text x="58" y="186" font-size="13" font-weight="600" text-anchor="middle">Risks</text>
+<path d="M10 150H470" stroke="#DDE1E6" fill="none"/>
+<path d="M179 64L179 90" fill="none" stroke="#8D8D8D" stroke-width="1.2"/>
+<text x="179" y="114" font-size="13" text-anchor="middle">Trusted allowlist</text>
+<text x="179" y="132" font-size="13" text-anchor="middle">Copyright</text>
+<text x="179" y="173" font-size="13" text-anchor="middle">Data poisoning</text>
+<text x="179" y="191" font-size="13" text-anchor="middle">Supply chain</text>
+<text x="179" y="209" font-size="13" text-anchor="middle">Copyright</text>
+<path d="M300 64L300 90" fill="none" stroke="#8D8D8D" stroke-width="1.2"/>
+<text x="300" y="114" font-size="13" text-anchor="middle">Malicious content</text>
+<text x="300" y="132" font-size="13" text-anchor="middle">Sensitive data</text>
+<text x="300" y="182" font-size="13" text-anchor="middle">Backdoors</text>
+<text x="300" y="200" font-size="13" text-anchor="middle">Bias</text>
+<path d="M421 64L421 90" fill="none" stroke="#8D8D8D" stroke-width="1.2"/>
+<text x="421" y="114" font-size="13" text-anchor="middle">PII removal</text>
+<text x="421" y="132" font-size="13" text-anchor="middle">Anonymization</text>
+<text x="421" y="191" font-size="13" text-anchor="middle">Privacy leaks</text>
+<path d="M663 68L663 103" fill="none" stroke="#FA4D56" stroke-width="1.2" stroke-dasharray="4 3" marker-end="url(#ch02-data-intake-r)"/>
+<rect x="526" y="104" width="184" height="50" rx="6" fill="#FFF1F1" stroke="#FA4D56" stroke-width="1"/>
+<text x="618" y="125" font-size="13" text-anchor="middle">May still slip through:</text>
+<text x="618" y="143" font-size="13" text-anchor="middle">crafted backdoor samples</text>
+<path d="M618 154L618 187" fill="none" stroke="#FA4D56" stroke-width="1.2" stroke-dasharray="4 3" marker-end="url(#ch02-data-intake-r)"/>
+<rect x="526" y="188" width="184" height="50" rx="6" fill="#EDF5FF" stroke="#4589FF" stroke-width="1"/>
+<text x="618" y="209" font-size="13" text-anchor="middle">Dedicated testing</text>
+<text x="618" y="227" font-size="13" text-anchor="middle">before release</text>
+<rect x="10" y="262" width="700" height="44" rx="6" fill="#EDF5FF" stroke="#4589FF" stroke-width="1"/>
+<text x="28" y="289" font-weight="600">Traceability throughout</text>
+<text x="219.92" y="289" font-size="13" fill="#393939">Records source, processing history, and version, and supports rollback</text>
+</svg>

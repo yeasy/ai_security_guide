@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 286" width="720" height="286" role="img" aria-labelledby="ch10-alert-escalation-t ch10-alert-escalation-d" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="14" fill="#161616">
+<title id="ch10-alert-escalation-t">告警逐级升级</title>
+<desc id="ch10-alert-escalation-d">告警触发后先通知值班人员。值班人员在 SLA 内响应则进入处理，超时未响应则升级至主管。主管在下一层 SLA 内响应则进入处理，超时未响应则升级至总监。</desc>
+<defs><marker id="ch10-alert-escalation-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5z" fill="#8D8D8D"/></marker><marker id="ch10-alert-escalation-r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5z" fill="#FA4D56"/></marker></defs>
+<rect width="720" height="286" fill="#FFFFFF"/>
+<rect x="10" y="12" width="104" height="46" rx="23" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="62" y="40" text-anchor="middle">告警触发</text>
+<path d="M114 35L149 35" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch10-alert-escalation-a)"/>
+<rect x="150" y="12" width="150" height="46" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="225" y="40" font-weight="600" text-anchor="middle">值班人员</text>
+<path d="M200 58L200 239" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch10-alert-escalation-a)"/>
+<path d="M300 35L432 35Q440 35 440 43L440 77" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch10-alert-escalation-a)"/>
+<text x="362" y="28.5" font-size="12.5" text-anchor="middle" fill="#393939">超时未响应</text>
+<text x="208" y="219.5" font-size="12.5" fill="#393939">SLA 内响应</text>
+<rect x="340" y="78" width="150" height="46" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="415" y="106" font-weight="600" text-anchor="middle">主管</text>
+<path d="M390 124L390 239" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch10-alert-escalation-a)"/>
+<path d="M490 101L622 101Q630 101 630 109L630 143" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch10-alert-escalation-a)"/>
+<text x="552" y="94.5" font-size="12.5" text-anchor="middle" fill="#393939">超时未响应</text>
+<text x="398" y="219.5" font-size="12.5" fill="#393939">SLA 内响应</text>
+<rect x="530" y="144" width="150" height="46" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="605" y="172" font-weight="600" text-anchor="middle">总监</text>
+<path d="M580 190L580 239" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch10-alert-escalation-a)"/>
+<text x="588" y="219.5" font-size="12.5" fill="#393939">接手</text>
+<rect x="150" y="240" width="530" height="34" rx="17" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="415" y="262" text-anchor="middle">处理中</text>
+</svg>

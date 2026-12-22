@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="386" viewBox="0 0 720 386" id="ch11-signing-service" role="img" aria-labelledby="ch11-signing-service-title ch11-signing-service-desc">
+  <title id="ch11-signing-service-title">链上智能体的签名服务与硬限制</title>
+  <desc id="ch11-signing-service-desc">智能体不持有私钥，只能提交交易请求。独立签名服务依次检查单笔金额、接收地址和每日累计，任一项不符即拒绝；都通过后，需要多签的交易等待人工多签与时间锁，其余直接签名并发送。</desc>
+  <style>
+    #ch11-signing-service { max-width: 100%; height: auto }
+    #ch11-signing-service text { font: 14px PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif; fill: #161616 }
+    #ch11-signing-service .c { text-anchor: middle }
+    #ch11-signing-service .r { text-anchor: end }
+    #ch11-signing-service .s { font-size: 13px }
+    #ch11-signing-service .g { font-size: 12.5px; fill: #525252 }
+    #ch11-signing-service .z { font-size: 12px; fill: #525252 }
+    #ch11-signing-service .t { font-weight: 600 }
+    #ch11-signing-service .rd { fill: #A2191F }
+    #ch11-signing-service .n { fill: #FFFFFF; stroke: #A8A8A8 }
+    #ch11-signing-service .p { fill: #F7F8FA; stroke: #DDE1E6 }
+    #ch11-signing-service .w { fill: #F7F8FA; stroke: #8D8D8D; stroke-dasharray: 6 4 }
+    #ch11-signing-service .m { fill: #F2F4F8; stroke: #A8A8A8 }
+    #ch11-signing-service .o { fill: #FFFFFF; stroke: #A8A8A8; stroke-dasharray: 4 3 }
+    #ch11-signing-service .b { fill: #EDF5FF; stroke: #4589FF }
+    #ch11-signing-service .x { fill: #FFF1F1; stroke: #FA4D56 }
+    #ch11-signing-service .xo { fill: #FFFFFF; stroke: #FA4D56 }
+    #ch11-signing-service .e { fill: none; stroke: #8D8D8D; stroke-width: 1.2 }
+    #ch11-signing-service .d { stroke-dasharray: 5 4 }
+    #ch11-signing-service .er { stroke: #FA4D56; stroke-width: 1.4 }
+    #ch11-signing-service .eb { stroke: #4589FF }
+    #ch11-signing-service .f { fill: none; stroke: #DDE1E6 }
+  </style>
+  <defs>
+    <marker id="ch11-signing-service-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5Z" fill="#8D8D8D"/></marker>
+    <marker id="ch11-signing-service-ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5Z" fill="#FA4D56"/></marker>
+    <marker id="ch11-signing-service-ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5Z" fill="#4589FF"/></marker>
+  </defs>
+  <rect width="720" height="386" fill="#FFFFFF"/>
+  <rect class="n" x="14" y="142" width="124" height="76" rx="6"/>
+  <text class="c t" x="76" y="165.8">智能体</text>
+  <text class="c s" x="76" y="184.8">推理与决策</text>
+  <text class="c s" x="76" y="203.8">不持有私钥</text>
+  <rect class="w" x="196" y="14" width="510" height="358" rx="8"/>
+  <text class="t" x="210" y="36">独立签名服务（硬件钱包或密钥管理系统）</text>
+  <path class="e" d="M138 180L216 180" marker-end="url(#ch11-signing-service-a)"/>
+  <text class="c s" x="167" y="153.1">交易</text>
+  <text class="c s" x="167" y="170.1">请求</text>
+  <rect class="x" x="216" y="48" width="470" height="38" rx="6"/>
+  <text class="c t" x="451" y="71.8">拒绝，不签名</text>
+  <path class="b" d="M230 150H342L356 180L342 210H230L216 180Z"/>
+  <text class="c t" x="286" y="175.3">单笔金额</text>
+  <text class="c s" x="286" y="194.3">不超过上限？</text>
+  <path class="e er" d="M286 150L286 86" marker-end="url(#ch11-signing-service-ar)"/>
+  <text class="s" x="294" y="122.6">超限</text>
+  <path class="e" d="M356 180L381 180" marker-end="url(#ch11-signing-service-a)"/>
+  <path class="b" d="M395 150H507L521 180L507 210H395L381 180Z"/>
+  <text class="c t" x="451" y="175.3">接收地址</text>
+  <text class="c s" x="451" y="194.3">在白名单内？</text>
+  <path class="e er" d="M451 150L451 86" marker-end="url(#ch11-signing-service-ar)"/>
+  <text class="s" x="459" y="122.6">不在名单</text>
+  <path class="e" d="M521 180L546 180" marker-end="url(#ch11-signing-service-a)"/>
+  <path class="b" d="M560 150H672L686 180L672 210H560L546 180Z"/>
+  <text class="c t" x="616" y="175.3">当日累计</text>
+  <text class="c s" x="616" y="194.3">不超过限额？</text>
+  <path class="e er" d="M616 150L616 86" marker-end="url(#ch11-signing-service-ar)"/>
+  <text class="s" x="624" y="122.6">超限</text>
+  <path class="e" d="M616 210L616 262" marker-end="url(#ch11-signing-service-a)"/>
+  <text class="r s" x="608" y="240.6">全部通过</text>
+  <path class="b" d="M560 262H672L686 290L672 318H560L546 290Z"/>
+  <text class="c t" x="616" y="294.8">需要多签？</text>
+  <rect class="b" x="402" y="258" width="108" height="64" rx="6"/>
+  <text class="c t" x="456" y="285.3">等待人工多签</text>
+  <text class="c t" x="456" y="304.3">与时间锁</text>
+  <path class="e" d="M546 290L510 290" marker-end="url(#ch11-signing-service-a)"/>
+  <text class="c s" x="528" y="283.6">是</text>
+  <rect class="n" x="216" y="264" width="124" height="52" rx="26"/>
+  <text class="c t" x="278" y="294.8">签名并发送</text>
+  <path class="e" d="M402 290L340 290" marker-end="url(#ch11-signing-service-a)"/>
+  <text class="c s" x="371" y="266.1">签齐并</text>
+  <text class="c s" x="371" y="283.1">到期</text>
+  <path class="e" d="M616 318L616 339Q616 346 609 346L285 346Q278 346 278 339L278 316" marker-end="url(#ch11-signing-service-a)"/>
+  <text class="r s" x="600" y="337.6">否</text>
+  <text class="c g" x="456" y="338.6">锁定期间可人工撤销</text>
+</svg>

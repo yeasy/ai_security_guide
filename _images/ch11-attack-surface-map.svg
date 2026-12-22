@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="406" viewBox="0 0 720 406" id="ch11-attack-surface-map" role="img" aria-labelledby="ch11-attack-surface-map-title ch11-attack-surface-map-desc">
+  <title id="ch11-attack-surface-map-title">智能体系统攻击面地图</title>
+  <desc id="ch11-attack-surface-map-desc">输入面、上下文面、智能体运行时、工具面、执行面依次相连，治理面贯穿全程。每一面列出组成与主要风险，圆圈数字为加固顺序：先工具面与执行面，再上下文面与输入面。</desc>
+  <style>
+    #ch11-attack-surface-map { max-width: 100%; height: auto }
+    #ch11-attack-surface-map text { font: 14px PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif; fill: #161616 }
+    #ch11-attack-surface-map .c { text-anchor: middle }
+    #ch11-attack-surface-map .r { text-anchor: end }
+    #ch11-attack-surface-map .s { font-size: 13px }
+    #ch11-attack-surface-map .g { font-size: 12.5px; fill: #525252 }
+    #ch11-attack-surface-map .z { font-size: 12px; fill: #525252 }
+    #ch11-attack-surface-map .t { font-weight: 600 }
+    #ch11-attack-surface-map .rd { fill: #A2191F }
+    #ch11-attack-surface-map .n { fill: #FFFFFF; stroke: #A8A8A8 }
+    #ch11-attack-surface-map .p { fill: #F7F8FA; stroke: #DDE1E6 }
+    #ch11-attack-surface-map .w { fill: #F7F8FA; stroke: #8D8D8D; stroke-dasharray: 6 4 }
+    #ch11-attack-surface-map .m { fill: #F2F4F8; stroke: #A8A8A8 }
+    #ch11-attack-surface-map .o { fill: #FFFFFF; stroke: #A8A8A8; stroke-dasharray: 4 3 }
+    #ch11-attack-surface-map .b { fill: #EDF5FF; stroke: #4589FF }
+    #ch11-attack-surface-map .x { fill: #FFF1F1; stroke: #FA4D56 }
+    #ch11-attack-surface-map .xo { fill: #FFFFFF; stroke: #FA4D56 }
+    #ch11-attack-surface-map .e { fill: none; stroke: #8D8D8D; stroke-width: 1.2 }
+    #ch11-attack-surface-map .d { stroke-dasharray: 5 4 }
+    #ch11-attack-surface-map .er { stroke: #FA4D56; stroke-width: 1.4 }
+    #ch11-attack-surface-map .eb { stroke: #4589FF }
+    #ch11-attack-surface-map .f { fill: none; stroke: #DDE1E6 }
+  </style>
+  <defs>
+    <marker id="ch11-attack-surface-map-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5Z" fill="#8D8D8D"/></marker>
+    <marker id="ch11-attack-surface-map-ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5Z" fill="#FA4D56"/></marker>
+    <marker id="ch11-attack-surface-map-ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5Z" fill="#4589FF"/></marker>
+  </defs>
+  <rect width="720" height="406" fill="#FFFFFF"/>
+  <rect class="n" x="14" y="16" width="128" height="224" rx="6"/>
+  <text class="c t" x="78" y="41.8">输入面</text>
+  <path class="f" d="M24 54L132 54"/>
+  <text class="c s" x="78" y="82.8">用户输入、文件</text>
+  <text class="c s" x="78" y="101.8">网页、邮件</text>
+  <text class="c s" x="78" y="120.8">语音、图像</text>
+  <rect class="x" x="20" y="140" width="116" height="92" rx="4"/>
+  <text class="c s" x="78" y="171.8">直接与间接注入</text>
+  <text class="c s" x="78" y="190.8">对抗样本</text>
+  <text class="c s" x="78" y="209.8">超长上下文挤压</text>
+  <circle cx="128" cy="30" r="9" fill="#FFFFFF" stroke="#525252"/>
+  <text class="c z t" x="128" y="34.3">2</text>
+  <rect class="n" x="155" y="16" width="128" height="224" rx="6"/>
+  <text class="c t" x="219" y="41.8">上下文面</text>
+  <path class="f" d="M165 54L273 54"/>
+  <text class="c s" x="219" y="82.8">系统提示、会话</text>
+  <text class="c s" x="219" y="101.8">长期记忆</text>
+  <text class="c s" x="219" y="120.8">检索召回、缓存</text>
+  <rect class="x" x="161" y="140" width="116" height="92" rx="4"/>
+  <text class="c s" x="219" y="162.3">记忆污染</text>
+  <text class="c s" x="219" y="181.3">检索投毒</text>
+  <text class="c s" x="219" y="200.3">系统提示泄露</text>
+  <text class="c s" x="219" y="219.3">跨会话串扰</text>
+  <circle cx="269" cy="30" r="9" fill="#FFFFFF" stroke="#525252"/>
+  <text class="c z t" x="269" y="34.3">2</text>
+  <path class="e" d="M142 37L155 37" marker-end="url(#ch11-attack-surface-map-a)"/>
+  <rect class="n" x="296" y="16" width="128" height="224" rx="6"/>
+  <text class="c t" x="360" y="41.8">智能体运行时</text>
+  <path class="f" d="M306 54L414 54"/>
+  <text class="c s" x="360" y="92.3">规划、推理</text>
+  <text class="c s" x="360" y="111.3">记忆、调度</text>
+  <rect class="x" x="302" y="140" width="116" height="92" rx="4"/>
+  <text class="c s" x="360" y="181.3">各面风险</text>
+  <text class="c s" x="360" y="200.3">在此汇聚、放大</text>
+  <path class="e" d="M283 37L296 37" marker-end="url(#ch11-attack-surface-map-a)"/>
+  <rect class="n" x="437" y="16" width="128" height="224" rx="6"/>
+  <text class="c t" x="501" y="41.8">工具面</text>
+  <path class="f" d="M447 54L555 54"/>
+  <text class="c s" x="501" y="82.8">函数调用、插件</text>
+  <text class="c s" x="501" y="101.8">MCP Server</text>
+  <text class="c s" x="501" y="120.8">第三方接口</text>
+  <rect class="x" x="443" y="140" width="116" height="92" rx="4"/>
+  <text class="c s" x="501" y="162.3">参数幻觉</text>
+  <text class="c s" x="501" y="181.3">越权调用</text>
+  <text class="c s" x="501" y="200.3">返回值注入</text>
+  <text class="c s" x="501" y="219.3">供应链污染</text>
+  <circle cx="551" cy="30" r="9" fill="#FFFFFF" stroke="#525252"/>
+  <text class="c z t" x="551" y="34.3">1</text>
+  <path class="e" d="M424 37L437 37" marker-end="url(#ch11-attack-surface-map-a)"/>
+  <rect class="n" x="578" y="16" width="128" height="224" rx="6"/>
+  <text class="c t" x="642" y="41.8">执行面</text>
+  <path class="f" d="M588 54L696 54"/>
+  <text class="c s" x="642" y="82.8">Shell、数据库</text>
+  <text class="c s" x="642" y="101.8">文件系统、网络</text>
+  <text class="c s" x="642" y="120.8">邮件、支付</text>
+  <rect class="x" x="584" y="140" width="116" height="92" rx="4"/>
+  <text class="c s" x="642" y="162.3">破坏性副作用</text>
+  <text class="c s" x="642" y="181.3">数据外带</text>
+  <text class="c s" x="642" y="200.3">资源耗尽</text>
+  <text class="c s" x="642" y="219.3">横向移动</text>
+  <circle cx="692" cy="30" r="9" fill="#FFFFFF" stroke="#525252"/>
+  <text class="c z t" x="692" y="34.3">1</text>
+  <path class="e" d="M565 37L578 37" marker-end="url(#ch11-attack-surface-map-a)"/>
+  <rect class="n" x="14" y="254" width="692" height="58" rx="6"/>
+  <text class="c t" x="70" y="287.8">治理面</text>
+  <text class="c s" x="262" y="278.3">审批流、审计、告警、回滚</text>
+  <text class="c s" x="262" y="297.3">策略版本、发布门禁</text>
+  <rect class="x" x="420" y="261" width="279" height="44" rx="4"/>
+  <text class="c s" x="559" y="278.3">日志缺失、审批旁路</text>
+  <text class="c s" x="559" y="297.3">回归漏测、恢复失效</text>
+  <rect class="b" x="14" y="326" width="692" height="42" rx="6"/>
+  <text class="c t" x="360" y="351.8">对应控制：来源标记、最小权限、审批闸门、审计追踪、隔离回放、回归测试</text>
+  <rect class="x" x="14" y="383" width="22" height="14" rx="3"/>
+  <text class="g" x="42" y="394.4">主要风险</text>
+  <rect class="b" x="112" y="383" width="22" height="14" rx="3"/>
+  <text class="g" x="140" y="394.4">控制</text>
+  <circle cx="190" cy="390" r="9" fill="#FFFFFF" stroke="#525252"/>
+  <text class="c z t" x="190" y="394.3">1</text>
+  <circle cx="212" cy="390" r="9" fill="#FFFFFF" stroke="#525252"/>
+  <text class="c z t" x="212" y="394.3">2</text>
+  <text class="g" x="228" y="394.4">加固的先后顺序</text>
+</svg>

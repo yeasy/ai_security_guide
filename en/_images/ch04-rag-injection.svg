@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 374" width="720" height="374" role="img" aria-labelledby="ch04-rag-injection-t ch04-rag-injection-d" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" fill="#161616">
+<title id="ch04-rag-injection-t">Indirect injection path in a RAG system</title>
+<desc id="ch04-rag-injection-d">During ingestion, an attacker uploads a malicious document to the knowledge base. Ingestion review can reduce such documents, but some may still reach the vector database. During a query, the user’s question triggers retrieval of the malicious document, whose content enters the generation module with the relevant documents, and the final answer may be manipulated. Filtering retrieval by the user’s permissions and opening only the tools needed limit the consequences.</desc>
+<defs><marker id="ch04-rag-injection-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5z" fill="#8D8D8D"/></marker><marker id="ch04-rag-injection-r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5z" fill="#FA4D56"/></marker></defs>
+<rect width="720" height="374" fill="#FFFFFF"/>
+<rect x="10" y="10" width="700" height="112" rx="8" fill="#F7F8FA" stroke="#DDE1E6" stroke-width="1"/>
+<text x="26" y="34" font-weight="600">Ingestion</text>
+<rect x="10" y="196" width="700" height="168" rx="8" fill="#F7F8FA" stroke="#DDE1E6" stroke-width="1"/>
+<text x="26" y="220" font-weight="600">Query</text>
+<rect x="22" y="50" width="106" height="50" rx="25" fill="#FFF1F1" stroke="#FA4D56" stroke-width="1"/>
+<text x="75" y="80" text-anchor="middle">Attacker</text>
+<rect x="166" y="50" width="110" height="50" rx="6" fill="#FFF1F1" stroke="#FA4D56" stroke-width="1"/>
+<text x="221" y="71" text-anchor="middle">Malicious</text>
+<text x="221" y="89" text-anchor="middle">document</text>
+<rect x="316" y="50" width="130" height="50" rx="6" fill="#EDF5FF" stroke="#4589FF" stroke-width="1"/>
+<text x="381" y="71" text-anchor="middle">Ingestion review</text>
+<text x="381" y="89" font-size="12.5" text-anchor="middle" fill="#525252">Catches some</text>
+<path d="M540 46A75 8 0 0 1 690 46V104A75 8 0 0 1 540 104Z" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<path d="M540 46A75 8 0 0 0 690 46" fill="none" stroke="#A8A8A8" stroke-width="1"/>
+<text x="615" y="76" font-weight="600" text-anchor="middle">Vector</text>
+<text x="615" y="94" font-weight="600" text-anchor="middle">database</text>
+<path d="M128 75L165 75" fill="none" stroke="#FA4D56" stroke-width="1.2" marker-end="url(#ch04-rag-injection-r)"/>
+<path d="M276 75L315 75" fill="none" stroke="#FA4D56" stroke-width="1.2" marker-end="url(#ch04-rag-injection-r)"/>
+<path d="M446 75L539 75" fill="none" stroke="#FA4D56" stroke-width="1.2" stroke-dasharray="4 3" marker-end="url(#ch04-rag-injection-r)"/>
+<rect x="22" y="236" width="106" height="50" rx="25" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="75" y="266" text-anchor="middle">User query</text>
+<rect x="160" y="236" width="106" height="50" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="213" y="266" font-weight="600" text-anchor="middle">Retrieval</text>
+<rect x="298" y="236" width="122" height="50" rx="6" fill="#FFF1F1" stroke="#FA4D56" stroke-width="1"/>
+<text x="359" y="257" text-anchor="middle">Relevant docs</text>
+<text x="359" y="275" font-size="12.5" text-anchor="middle" fill="#525252">With instructions</text>
+<rect x="452" y="236" width="106" height="50" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="505" y="266" font-weight="600" text-anchor="middle">Generation</text>
+<rect x="590" y="236" width="110" height="50" rx="6" fill="#FFF1F1" stroke="#FA4D56" stroke-width="1"/>
+<text x="645" y="257" text-anchor="middle">Final answer</text>
+<text x="645" y="275" font-size="12.5" text-anchor="middle" fill="#525252">May be altered</text>
+<path d="M128 261L159 261" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch04-rag-injection-a)"/>
+<path d="M213 236L213 154Q213 146 221 146L580 146Q588 146 588 138L588 113" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch04-rag-injection-a)"/>
+<rect x="220.75" y="135.5" width="218.5" height="21" fill="#FFFFFF"/>
+<text x="330" y="150.5" font-size="12.5" text-anchor="middle" fill="#393939">Searches by semantic similarity</text>
+<path d="M642 112L642 166Q642 174 634 174L367 174Q359 174 359 182L359 235" fill="none" stroke="#FA4D56" stroke-width="1.2" marker-end="url(#ch04-rag-injection-r)"/>
+<rect x="400.688" y="163.5" width="198.625" height="21" fill="#FFFFFF"/>
+<text x="500" y="178.5" font-size="12.5" text-anchor="middle" fill="#A2191F">Malicious document retrieved</text>
+<path d="M420 261L451 261" fill="none" stroke="#FA4D56" stroke-width="1.2" marker-end="url(#ch04-rag-injection-r)"/>
+<path d="M558 261L589 261" fill="none" stroke="#FA4D56" stroke-width="1.2" marker-end="url(#ch04-rag-injection-r)"/>
+<text x="75" y="327" font-size="12.5" text-anchor="middle" fill="#393939">Limit the</text>
+<text x="75" y="344" font-size="12.5" text-anchor="middle" fill="#393939">impact</text>
+<path d="M213 286L213 314" fill="none" stroke="#8D8D8D" stroke-width="1.2"/>
+<path d="M505 286L505 314" fill="none" stroke="#8D8D8D" stroke-width="1.2"/>
+<rect x="138" y="314" width="150" height="34" rx="6" fill="#EDF5FF" stroke="#4589FF" stroke-width="1"/>
+<text x="213" y="336" font-size="12.5" text-anchor="middle">Filter by permissions</text>
+<rect x="430" y="314" width="150" height="34" rx="6" fill="#EDF5FF" stroke="#4589FF" stroke-width="1"/>
+<text x="505" y="336" font-size="12.5" text-anchor="middle">Only needed tools</text>
+</svg>

@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 340" width="720" height="340" role="img" aria-labelledby="ch10-fallback-levels-t ch10-fallback-levels-d" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" fill="#161616">
+<title id="ch10-fallback-levels-t">Four degradation levels</title>
+<desc id="ch10-fallback-levels-d">When normal service has a problem, the system enters one of four levels by severity. Minor problems lead to L1, retrying the model, and moderate ones to L2, switching to a backup model. At these two levels a model still generates the answer, the output passes the same safety check, and recovery is automatic. Severe problems lead to L3, a prewritten safe response, and extreme ones to L4, human handoff. At these two levels no model generates the answer, and recovery needs human confirmation.</desc>
+<defs><marker id="ch10-fallback-levels-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5z" fill="#8D8D8D"/></marker><marker id="ch10-fallback-levels-r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5z" fill="#FA4D56"/></marker></defs>
+<rect width="720" height="340" fill="#FFFFFF"/>
+<rect x="10" y="10" width="700" height="34" rx="17" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="360" y="32" text-anchor="middle">Normal service has a problem</text>
+<rect x="10" y="90" width="340" height="238" rx="8" fill="#F7F8FA" stroke="#DDE1E6" stroke-width="1"/>
+<text x="180" y="112" font-weight="600" text-anchor="middle">A model still answers</text>
+<rect x="370" y="90" width="340" height="238" rx="8" fill="#F7F8FA" stroke="#DDE1E6" stroke-width="1"/>
+<text x="540" y="112" font-weight="600" text-anchor="middle">No model answers</text>
+<rect x="22" y="124" width="152" height="92" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="98" y="157" font-weight="600" text-anchor="middle">L1 Model retry</text>
+<text x="98" y="175" font-size="12" text-anchor="middle" fill="#525252">Timeout, bad format</text>
+<text x="98" y="193" font-size="12" text-anchor="middle" fill="#525252">Generate again</text>
+<path d="M98 44L98 123" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch10-fallback-levels-a)"/>
+<rect x="76.4375" y="56.5" width="43.125" height="19" fill="#FFFFFF"/>
+<text x="98" y="70.5" font-size="12.5" text-anchor="middle" fill="#393939">Minor</text>
+<rect x="186" y="124" width="152" height="92" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="262" y="148" font-weight="600" text-anchor="middle">L2 Backup model</text>
+<text x="262" y="166" font-size="12" text-anchor="middle" fill="#525252">Primary unavailable</text>
+<text x="262" y="184" font-size="12" text-anchor="middle" fill="#525252">Backup passes the same</text>
+<text x="262" y="202" font-size="12" text-anchor="middle" fill="#525252">safety evaluation</text>
+<path d="M262 44L262 123" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch10-fallback-levels-a)"/>
+<rect x="230.5" y="56.5" width="63" height="19" fill="#FFFFFF"/>
+<text x="262" y="70.5" font-size="12.5" text-anchor="middle" fill="#393939">Moderate</text>
+<rect x="382" y="124" width="152" height="92" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="458" y="148" font-weight="600" text-anchor="middle">L3 Prewritten reply</text>
+<text x="458" y="166" font-size="12" text-anchor="middle" fill="#525252">All models or the safety</text>
+<text x="458" y="184" font-size="12" text-anchor="middle" fill="#525252">checker unavailable, or</text>
+<text x="458" y="202" font-size="12" text-anchor="middle" fill="#525252">too many refusals</text>
+<path d="M458 44L458 123" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch10-fallback-levels-a)"/>
+<rect x="433.125" y="56.5" width="49.75" height="19" fill="#FFFFFF"/>
+<text x="458" y="70.5" font-size="12.5" text-anchor="middle" fill="#393939">Severe</text>
+<rect x="546" y="124" width="152" height="92" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="622" y="157" font-weight="600" text-anchor="middle">L4 Human handoff</text>
+<text x="622" y="175" font-size="12" text-anchor="middle" fill="#525252">High-risk attack</text>
+<text x="622" y="193" font-size="12" text-anchor="middle" fill="#525252">Systemic failure</text>
+<path d="M622 44L622 123" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch10-fallback-levels-a)"/>
+<rect x="593.812" y="56.5" width="56.375" height="19" fill="#FFFFFF"/>
+<text x="622" y="70.5" font-size="12.5" text-anchor="middle" fill="#393939">Extreme</text>
+<rect x="22" y="228" width="316" height="38" rx="6" fill="#EDF5FF" stroke="#4589FF" stroke-width="1"/>
+<text x="180" y="252" text-anchor="middle">Output passes the same safety check</text>
+<rect x="382" y="228" width="316" height="38" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="540" y="252" text-anchor="middle">Vetted static message, or a person</text>
+<rect x="22" y="278" width="316" height="38" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="180" y="302" text-anchor="middle">Recovery: automatic</text>
+<rect x="382" y="278" width="316" height="38" rx="6" fill="#EDF5FF" stroke="#4589FF" stroke-width="1"/>
+<text x="540" y="302" text-anchor="middle">Recovery: human confirmation</text>
+</svg>

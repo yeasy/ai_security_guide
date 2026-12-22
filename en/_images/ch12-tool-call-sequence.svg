@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="463" viewBox="0 0 720 463" id="ch12-tool-call-sequence" role="img" aria-labelledby="ch12-tool-call-sequence-title ch12-tool-call-sequence-desc">
+  <title id="ch12-tool-call-sequence-title">Tool call sequence diagram</title>
+  <desc id="ch12-tool-call-sequence-desc">The harness sends the context with tool definitions to the LLM. The LLM only returns a tool call request. The harness validates the arguments and decides whether to run it. If it passes, the harness calls the tool and appends the result to the context, and the LLM writes the reply. If not, nothing runs and the reason goes back to the LLM.</desc>
+  <style>
+    #ch12-tool-call-sequence { max-width: 100%; height: auto }
+    #ch12-tool-call-sequence text { font: 14px Inter, Helvetica, Arial, sans-serif; fill: #161616 }
+    #ch12-tool-call-sequence .c { text-anchor: middle }
+    #ch12-tool-call-sequence .r { text-anchor: end }
+    #ch12-tool-call-sequence .s { font-size: 13px }
+    #ch12-tool-call-sequence .g { font-size: 12.5px; fill: #525252 }
+    #ch12-tool-call-sequence .z { font-size: 12px; fill: #525252 }
+    #ch12-tool-call-sequence .t { font-weight: 600 }
+    #ch12-tool-call-sequence .rd { fill: #A2191F }
+    #ch12-tool-call-sequence .n { fill: #FFFFFF; stroke: #A8A8A8 }
+    #ch12-tool-call-sequence .p { fill: #F7F8FA; stroke: #DDE1E6 }
+    #ch12-tool-call-sequence .w { fill: #F7F8FA; stroke: #8D8D8D; stroke-dasharray: 6 4 }
+    #ch12-tool-call-sequence .m { fill: #F2F4F8; stroke: #A8A8A8 }
+    #ch12-tool-call-sequence .o { fill: #FFFFFF; stroke: #A8A8A8; stroke-dasharray: 4 3 }
+    #ch12-tool-call-sequence .b { fill: #EDF5FF; stroke: #4589FF }
+    #ch12-tool-call-sequence .x { fill: #FFF1F1; stroke: #FA4D56 }
+    #ch12-tool-call-sequence .xo { fill: #FFFFFF; stroke: #FA4D56 }
+    #ch12-tool-call-sequence .e { fill: none; stroke: #8D8D8D; stroke-width: 1.2 }
+    #ch12-tool-call-sequence .d { stroke-dasharray: 5 4 }
+    #ch12-tool-call-sequence .er { stroke: #FA4D56; stroke-width: 1.4 }
+    #ch12-tool-call-sequence .eb { stroke: #4589FF }
+    #ch12-tool-call-sequence .f { fill: none; stroke: #DDE1E6 }
+  </style>
+  <defs>
+    <marker id="ch12-tool-call-sequence-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5Z" fill="#8D8D8D"/></marker>
+    <marker id="ch12-tool-call-sequence-ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5Z" fill="#FA4D56"/></marker>
+    <marker id="ch12-tool-call-sequence-ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5Z" fill="#4589FF"/></marker>
+  </defs>
+  <rect width="720" height="463" fill="#FFFFFF"/>
+  <path d="M58 50V449" fill="none" stroke="#C6C6C6"/>
+  <path d="M214 50V449" fill="none" stroke="#C6C6C6"/>
+  <path d="M444 50V449" fill="none" stroke="#C6C6C6"/>
+  <path d="M650 50V449" fill="none" stroke="#C6C6C6"/>
+  <rect class="n" x="14" y="14" width="88" height="36" rx="5"/>
+  <text class="c t" x="58" y="36.8">User</text>
+  <rect class="n" x="166" y="14" width="96" height="36" rx="5"/>
+  <text class="c t" x="214" y="36.8">Harness</text>
+  <rect class="n" x="396" y="14" width="96" height="36" rx="5"/>
+  <text class="c t" x="444" y="36.8">LLM</text>
+  <rect class="n" x="598" y="14" width="104" height="36" rx="5"/>
+  <text class="c t" x="650" y="36.8">Tool / API</text>
+  <rect x="90.335" y="67" width="91.33" height="18" fill="#FFFFFF"/>
+  <text class="c s" x="136" y="80.6">User request</text>
+  <path class="e" d="M60 86L212 86" marker-end="url(#ch12-tool-call-sequence-a)"/>
+  <rect x="234.26" y="103" width="189.48" height="18" fill="#FFFFFF"/>
+  <text class="c s" x="329" y="116.6">Context with tool definitions</text>
+  <path class="e" d="M216 122L442 122" marker-end="url(#ch12-tool-call-sequence-a)"/>
+  <rect x="231.075" y="139" width="195.85" height="18" fill="#FFFFFF"/>
+  <text class="c s" x="329" y="152.6">Request: tool name, arguments</text>
+  <path class="e d" d="M442 158L216 158" marker-end="url(#ch12-tool-call-sequence-a)"/>
+  <rect class="b" x="114" y="172" width="200" height="49" rx="5"/>
+  <text class="c t" x="214" y="191.8">Check: validate arguments,</text>
+  <text class="c t" x="214" y="210.8">decide whether to run</text>
+  <rect x="225.225" y="236" width="207.55" height="18" fill="#FFFFFF"/>
+  <text class="c s" x="329" y="249.6">Fail: not run, return the reason</text>
+  <path class="e er" d="M216 255L442 255" marker-end="url(#ch12-tool-call-sequence-ar)"/>
+  <rect x="268.092" y="272" width="121.815" height="18" fill="#FFFFFF"/>
+  <text class="c s" x="329" y="285.6">Pass: call the tool</text>
+  <path class="e" d="M216 291L648 291" marker-end="url(#ch12-tool-call-sequence-a)"/>
+  <rect x="281.385" y="308" width="95.23" height="18" fill="#FFFFFF"/>
+  <text class="c s" x="329" y="321.6">Return result</text>
+  <path class="e d" d="M648 327L216 327" marker-end="url(#ch12-tool-call-sequence-a)"/>
+  <rect x="245.602" y="344" width="166.795" height="18" fill="#FFFFFF"/>
+  <text class="c s" x="329" y="357.6">Append result to context</text>
+  <path class="e" d="M216 363L442 363" marker-end="url(#ch12-tool-call-sequence-a)"/>
+  <rect x="245.245" y="380" width="167.51" height="18" fill="#FFFFFF"/>
+  <text class="c s" x="329" y="393.6">Reply based on the result</text>
+  <path class="e d" d="M442 399L216 399" marker-end="url(#ch12-tool-call-sequence-a)"/>
+  <rect x="86.435" y="416" width="99.13" height="18" fill="#FFFFFF"/>
+  <text class="c s" x="136" y="429.6">Final response</text>
+  <path class="e" d="M212 435L60 435" marker-end="url(#ch12-tool-call-sequence-a)"/>
+</svg>

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 288" width="720" height="288" role="img" aria-labelledby="ch03-rmf-functions-t ch03-rmf-functions-d" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" fill="#161616">
+<title id="ch03-rmf-functions-t">The four core functions of the AI RMF</title>
+<desc id="ch03-rmf-functions-d">GOVERN is the outer frame. It establishes the risk management culture, policies, and responsibilities across design, development, deployment, and operations. Inside it, MAP, MEASURE, and MANAGE repeat for each system and lifecycle stage. MAP identifies the system context and assesses potential risks. MEASURE assesses risk levels and monitors changes. MANAGE addresses identified risks and implements mitigations. After MAP, an organization can move to MEASURE or directly to MANAGE.</desc>
+<defs><marker id="ch03-rmf-functions-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5z" fill="#8D8D8D"/></marker><marker id="ch03-rmf-functions-r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5z" fill="#FA4D56"/></marker></defs>
+<rect width="720" height="288" fill="#FFFFFF"/>
+<rect x="10" y="10" width="700" height="268" rx="8" fill="#F7F8FA" stroke="#DDE1E6" stroke-width="1"/>
+<text x="28" y="36" font-weight="600">Govern (GOVERN)</text>
+<text x="168.12" y="36" font-size="12.5" fill="#525252">Culture, policies, and responsibilities across design, development, deployment, operations</text>
+<rect x="40" y="102" width="190" height="96" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="135" y="126" font-weight="600" text-anchor="middle">Map (MAP)</text>
+<text x="135" y="160.5" font-size="13" text-anchor="middle">Identify system context</text>
+<text x="135" y="179.5" font-size="13" text-anchor="middle">Assess potential risks</text>
+<rect x="265" y="102" width="190" height="96" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="360" y="126" font-weight="600" text-anchor="middle">Measure (MEASURE)</text>
+<text x="360" y="160.5" font-size="13" text-anchor="middle">Assess risk levels</text>
+<text x="360" y="179.5" font-size="13" text-anchor="middle">Monitor changes in risk</text>
+<rect x="490" y="102" width="190" height="96" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="585" y="126" font-weight="600" text-anchor="middle">Manage (MANAGE)</text>
+<text x="585" y="160.5" font-size="13" text-anchor="middle">Address identified risks</text>
+<text x="585" y="179.5" font-size="13" text-anchor="middle">Implement mitigations</text>
+<path d="M230 150L264 150" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch03-rmf-functions-a)"/>
+<path d="M455 150L489 150" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch03-rmf-functions-a)"/>
+<path d="M135 102L135 80Q135 72 143 72L577 72Q585 72 585 80L585 101" fill="none" stroke="#8D8D8D" stroke-width="1.2" stroke-dasharray="4 3" marker-end="url(#ch03-rmf-functions-a)"/>
+<rect x="273.375" y="61.5" width="173.25" height="21" fill="#F7F8FA"/>
+<text x="360" y="76.5" font-size="12.5" text-anchor="middle" fill="#393939">Or go straight to Manage</text>
+<path d="M585 198L585 234Q585 242 577 242L143 242Q135 242 135 234L135 199" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch03-rmf-functions-a)"/>
+<rect x="207.688" y="231.5" width="304.625" height="21" fill="#F7F8FA"/>
+<text x="360" y="246.5" font-size="12.5" text-anchor="middle" fill="#393939">Repeated for each system and lifecycle stage</text>
+</svg>

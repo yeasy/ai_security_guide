@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 168" width="720" height="168" role="img" aria-labelledby="ch02-alignment-goals-t ch02-alignment-goals-d" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" fill="#161616">
+<title id="ch02-alignment-goals-t">The three goals of alignment and where they conflict</title>
+<desc id="ch02-alignment-goals-d">Harmless: refuse harmful requests and avoid adverse effects. Helpful: follow the user’s intent and provide valuable information. Honest: acknowledge uncertainty and avoid deliberate deception. The goals sometimes conflict. Too much harmlessness leads to over-refusal, trying too hard to please can cause harm, and admitting ignorance may seem unhelpful.</desc>
+<defs><marker id="ch02-alignment-goals-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5z" fill="#8D8D8D"/></marker><marker id="ch02-alignment-goals-r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5z" fill="#FA4D56"/></marker></defs>
+<rect width="720" height="168" fill="#FFFFFF"/>
+<rect x="10" y="14" width="156" height="140" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="88" y="54" font-size="15" font-weight="600" text-anchor="middle">Harmless</text>
+<path d="M24 80H152" stroke="#DDE1E6"/>
+<text x="88" y="111" font-size="12" text-anchor="middle">Refuse harmful requests</text>
+<text x="88" y="131" font-size="12" text-anchor="middle">Avoid adverse effects</text>
+<rect x="282" y="14" width="156" height="140" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="360" y="54" font-size="15" font-weight="600" text-anchor="middle">Helpful</text>
+<path d="M296 80H424" stroke="#DDE1E6"/>
+<text x="360" y="111" font-size="12" text-anchor="middle">Follow the user’s intent</text>
+<text x="360" y="131" font-size="12" text-anchor="middle">Give valuable information</text>
+<rect x="554" y="14" width="156" height="140" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="632" y="54" font-size="15" font-weight="600" text-anchor="middle">Honest</text>
+<path d="M568 80H696" stroke="#DDE1E6"/>
+<text x="632" y="111" font-size="12" text-anchor="middle">Acknowledge uncertainty</text>
+<text x="632" y="131" font-size="12" text-anchor="middle">Avoid deceiving users</text>
+<path d="M166 66L281 66" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch02-alignment-goals-a)"/>
+<text x="224" y="37" font-size="12" text-anchor="middle" fill="#393939">Overdone, it leads</text>
+<text x="224" y="54" font-size="12" text-anchor="middle" fill="#393939">to over-refusal</text>
+<path d="M282 98L167 98" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch02-alignment-goals-a)"/>
+<text x="224" y="118" font-size="12" text-anchor="middle" fill="#393939">Eager to please,</text>
+<text x="224" y="135" font-size="12" text-anchor="middle" fill="#393939">it can do harm</text>
+<path d="M554 82L439 82" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch02-alignment-goals-a)"/>
+<text x="496" y="53" font-size="12" text-anchor="middle" fill="#393939">“I don’t know”</text>
+<text x="496" y="70" font-size="12" text-anchor="middle" fill="#393939">seems unhelpful</text>
+</svg>

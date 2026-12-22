@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 316" width="720" height="316" role="img" aria-labelledby="ch02-request-flow-t ch02-request-flow-d" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" fill="#161616">
+<title id="ch02-request-flow-t">How one inference request is processed</title>
+<desc id="ch02-request-flow-d">Six steps. 1 Input reception: the API gateway authenticates and enforces rate limits. 2 Prompt construction: input is validated and filtered, then combined with the system prompt and history. 3 Tokenization converts the full prompt to a token sequence. 4 Model inference generates autoregressively. 5 Postprocessing decodes to text, moderates, filters and masks content, and formats it. 6 Response delivery returns the result through the gateway. Blue marks security checks.</desc>
+<defs><marker id="ch02-request-flow-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5z" fill="#8D8D8D"/></marker><marker id="ch02-request-flow-r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5z" fill="#FA4D56"/></marker></defs>
+<rect width="720" height="316" fill="#FFFFFF"/>
+<rect x="10" y="14" width="46" height="288" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="33" y="163" font-weight="600" text-anchor="middle">User</text>
+<rect x="114" y="14" width="158" height="116" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<circle cx="132" cy="34" r="10" fill="#FFFFFF" stroke="#525252" stroke-width="1"/>
+<text x="132" y="38.5" font-size="12.5" font-weight="600" text-anchor="middle">1</text>
+<text x="148" y="39" font-size="12" font-weight="600">Input reception</text>
+<rect x="124" y="65" width="138" height="26" rx="5" fill="#EDF5FF" stroke="#4589FF" stroke-width="1"/>
+<text x="193" y="82.5" font-size="12.5" text-anchor="middle">Auth, rate limits</text>
+<text x="193" y="108" font-size="12" text-anchor="middle" fill="#525252">At the API gateway</text>
+<rect x="333" y="14" width="158" height="116" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<circle cx="351" cy="34" r="10" fill="#FFFFFF" stroke="#525252" stroke-width="1"/>
+<text x="351" y="38.5" font-size="12.5" font-weight="600" text-anchor="middle">2</text>
+<text x="367" y="39" font-size="12" font-weight="600">Prompt construction</text>
+<rect x="343" y="65" width="138" height="26" rx="5" fill="#EDF5FF" stroke="#4589FF" stroke-width="1"/>
+<text x="412" y="82.5" font-size="12.5" text-anchor="middle">Validate and filter</text>
+<text x="412" y="108" font-size="12" text-anchor="middle" fill="#525252">Add system prompt, history</text>
+<rect x="552" y="14" width="158" height="116" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<circle cx="570" cy="34" r="10" fill="#FFFFFF" stroke="#525252" stroke-width="1"/>
+<text x="570" y="38.5" font-size="12.5" font-weight="600" text-anchor="middle">3</text>
+<text x="586" y="39" font-size="12" font-weight="600">Tokenization</text>
+<text x="631" y="92" font-size="12" text-anchor="middle" fill="#525252">Text to token sequence</text>
+<rect x="552" y="186" width="158" height="116" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<circle cx="570" cy="206" r="10" fill="#FFFFFF" stroke="#525252" stroke-width="1"/>
+<text x="570" y="210.5" font-size="12.5" font-weight="600" text-anchor="middle">4</text>
+<text x="586" y="211" font-size="12" font-weight="600">Model inference</text>
+<text x="631" y="264" font-size="12" text-anchor="middle" fill="#525252">Autoregressive generation</text>
+<rect x="333" y="186" width="158" height="116" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<circle cx="351" cy="206" r="10" fill="#FFFFFF" stroke="#525252" stroke-width="1"/>
+<text x="351" y="210.5" font-size="12.5" font-weight="600" text-anchor="middle">5</text>
+<text x="367" y="211" font-size="12" font-weight="600">Postprocessing</text>
+<text x="412" y="239" font-size="12" text-anchor="middle" fill="#525252">Decode to text</text>
+<rect x="343" y="246" width="138" height="26" rx="5" fill="#EDF5FF" stroke="#4589FF" stroke-width="1"/>
+<text x="412" y="263.5" font-size="12.5" text-anchor="middle">Moderate, filter, mask</text>
+<text x="412" y="289" font-size="12" text-anchor="middle" fill="#525252">Format</text>
+<rect x="114" y="186" width="158" height="116" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<circle cx="132" cy="206" r="10" fill="#FFFFFF" stroke="#525252" stroke-width="1"/>
+<text x="132" y="210.5" font-size="12.5" font-weight="600" text-anchor="middle">6</text>
+<text x="148" y="211" font-size="12" font-weight="600">Response delivery</text>
+<text x="193" y="264" font-size="12" text-anchor="middle" fill="#525252">Through the API gateway</text>
+<path d="M56 72L113 72" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch02-request-flow-a)"/>
+<text x="85" y="63.5" font-size="12" text-anchor="middle" fill="#393939">Request</text>
+<path d="M272 72L332 72" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch02-request-flow-a)"/>
+<text x="302.5" y="47" font-size="12" text-anchor="middle" fill="#393939">User</text>
+<text x="302.5" y="64" font-size="12" text-anchor="middle" fill="#393939">message</text>
+<path d="M491 72L551 72" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch02-request-flow-a)"/>
+<text x="521.5" y="47" font-size="12" text-anchor="middle" fill="#393939">Full</text>
+<text x="521.5" y="64" font-size="12" text-anchor="middle" fill="#393939">prompt</text>
+<path d="M631 130L631 185" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch02-request-flow-a)"/>
+<rect x="579.94" y="146.5" width="102.12" height="21" fill="#FFFFFF"/>
+<text x="631" y="161.5" font-size="12" text-anchor="middle" fill="#393939">Token sequence</text>
+<path d="M552 244L492 244" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch02-request-flow-a)"/>
+<text x="521.5" y="235.5" font-size="12" text-anchor="middle" fill="#393939">Tokens</text>
+<path d="M333 244L273 244" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch02-request-flow-a)"/>
+<text x="302.5" y="235.5" font-size="12" text-anchor="middle" fill="#393939">Result</text>
+<path d="M114 244L57 244" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch02-request-flow-a)"/>
+<text x="85" y="235.5" font-size="12" text-anchor="middle" fill="#393939">Response</text>
+</svg>

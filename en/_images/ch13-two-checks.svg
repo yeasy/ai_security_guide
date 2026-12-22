@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="362" viewBox="0 0 720 362" id="ch13-two-checks" role="img" aria-labelledby="ch13-two-checks-title ch13-two-checks-desc">
+  <title id="ch13-two-checks-title">Checks at the framework hook and in the executor</title>
+  <desc id="ch13-two-checks-desc">The model proposes a call with a tool name and handles. The framework hook decides first. DENY returns the reason to the model as a tool result, ASK opens the confirmation interface, and ALLOW goes to the executor. Approval records a digest of these arguments. Rejection returns an explanation. The executor checks again with the same policy before any side effect, and does not run the call if it fails. Both checks read the same value store.</desc>
+  <style>
+    #ch13-two-checks { max-width: 100%; height: auto }
+    #ch13-two-checks text { font: 14px Inter, Helvetica, Arial, sans-serif; fill: #161616 }
+    #ch13-two-checks .c { text-anchor: middle }
+    #ch13-two-checks .r { text-anchor: end }
+    #ch13-two-checks .s { font-size: 13px }
+    #ch13-two-checks .g { font-size: 12.5px; fill: #525252 }
+    #ch13-two-checks .z { font-size: 12px; fill: #525252 }
+    #ch13-two-checks .t { font-weight: 600 }
+    #ch13-two-checks .rd { fill: #A2191F }
+    #ch13-two-checks .n { fill: #FFFFFF; stroke: #A8A8A8 }
+    #ch13-two-checks .p { fill: #F7F8FA; stroke: #DDE1E6 }
+    #ch13-two-checks .w { fill: #F7F8FA; stroke: #8D8D8D; stroke-dasharray: 6 4 }
+    #ch13-two-checks .m { fill: #F2F4F8; stroke: #A8A8A8 }
+    #ch13-two-checks .o { fill: #FFFFFF; stroke: #A8A8A8; stroke-dasharray: 4 3 }
+    #ch13-two-checks .b { fill: #EDF5FF; stroke: #4589FF }
+    #ch13-two-checks .x { fill: #FFF1F1; stroke: #FA4D56 }
+    #ch13-two-checks .xo { fill: #FFFFFF; stroke: #FA4D56 }
+    #ch13-two-checks .e { fill: none; stroke: #8D8D8D; stroke-width: 1.2 }
+    #ch13-two-checks .d { stroke-dasharray: 5 4 }
+    #ch13-two-checks .er { stroke: #FA4D56; stroke-width: 1.4 }
+    #ch13-two-checks .eb { stroke: #4589FF }
+    #ch13-two-checks .f { fill: none; stroke: #DDE1E6 }
+  </style>
+  <defs>
+    <marker id="ch13-two-checks-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5Z" fill="#8D8D8D"/></marker>
+    <marker id="ch13-two-checks-ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5Z" fill="#FA4D56"/></marker>
+    <marker id="ch13-two-checks-ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5Z" fill="#4589FF"/></marker>
+  </defs>
+  <rect width="720" height="362" fill="#FFFFFF"/>
+  <rect class="n" x="14" y="116" width="88" height="72" rx="6"/>
+  <text class="c t" x="58" y="147.3">Model</text>
+  <text class="c s" x="58" y="166.3">Asks to call</text>
+  <rect class="b" x="200" y="116" width="124" height="72" rx="6"/>
+  <text class="c t" x="262" y="147.3">First check</text>
+  <text class="c s" x="262" y="166.3">Framework hook</text>
+  <rect class="b" x="356" y="20" width="116" height="64" rx="6"/>
+  <text class="c t" x="414" y="47.3">Confirmation</text>
+  <text class="c s" x="414" y="66.3">Values, sources</text>
+  <rect class="b" x="470" y="116" width="124" height="72" rx="6"/>
+  <text class="c t" x="532" y="147.3">Second check</text>
+  <text class="c s" x="532" y="166.3">Executor</text>
+  <rect class="m" x="636" y="116" width="70" height="72" rx="6"/>
+  <text class="c t" x="671" y="147.3">External</text>
+  <text class="c t" x="671" y="166.3">system</text>
+  <path class="e" d="M102 138L200 138" marker-end="url(#ch13-two-checks-a)"/>
+  <text class="c s" x="151" y="131.6">Name, handles</text>
+  <path class="e er" d="M200 170L102 170" marker-end="url(#ch13-two-checks-ar)"/>
+  <text class="c s" x="151" y="188.6">DENY: reason</text>
+  <path class="e" d="M324 152L470 152" marker-end="url(#ch13-two-checks-a)"/>
+  <text class="c s" x="397" y="145.6">ALLOW</text>
+  <path class="e" d="M594 152L636 152" marker-end="url(#ch13-two-checks-a)"/>
+  <path class="e" d="M262 116L262 75Q262 68 269 68L356 68" marker-end="url(#ch13-two-checks-a)"/>
+  <text class="s" x="270" y="96.6">ASK</text>
+  <path class="e er" d="M356 38L65 38Q58 38 58 45L58 116" marker-end="url(#ch13-two-checks-ar)"/>
+  <text class="c s" x="207" y="31.6">Rejected: explanation as tool result</text>
+  <path class="e" d="M472 52L525 52Q532 52 532 59L532 116" marker-end="url(#ch13-two-checks-a)"/>
+  <text class="s" x="542" y="74.1">Approved: digest of</text>
+  <text class="s" x="542" y="91.1">these arguments</text>
+  <rect class="p" x="200" y="232" width="360" height="78" rx="8"/>
+  <text class="t" x="214" y="254">Shared by both</text>
+  <rect class="b" x="340" y="244" width="94" height="54" rx="6"/>
+  <text class="c t" x="387" y="266.3">Policy</text>
+  <text class="c t" x="387" y="285.3">function</text>
+  <path class="n" d="M444 248A52 6 0 0 1 548 248V294A52 6 0 0 1 444 294Z"/>
+  <path class="n" style="fill:none" d="M444 248A52 6 0 0 0 548 248"/>
+  <text class="c t" x="496" y="270.3">Value store</text>
+  <text class="c s" x="496" y="289.3">Source, readers</text>
+  <path class="e d" d="M262 232L262 188" marker-end="url(#ch13-two-checks-a)"/>
+  <path class="e d" d="M500 232L500 188" marker-end="url(#ch13-two-checks-a)"/>
+  <path class="e er" d="M577 188L577 329Q577 336 570 336L65 336Q58 336 58 329L58 188" marker-end="url(#ch13-two-checks-ar)"/>
+  <text class="c s" x="318" y="329.6">Fail: not run, reason returned to the model</text>
+</svg>

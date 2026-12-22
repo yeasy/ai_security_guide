@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 470" width="720" height="470" role="img" aria-labelledby="ch02-inference-controls-t ch02-inference-controls-d" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="14" fill="#161616">
+<title id="ch02-inference-controls-t">推理安全架构</title>
+<desc id="ch02-inference-controls-d">用户输入经 API 网关认证限流，进入上下文构建；检索、网页和文件等不受信任的内容也从这里进入，并标明来源。策略层检测注入并分流，再交给模型推理。模型给出回答时，经输出治理审核后返回用户；模型提出工具调用时，由工具门控检查参数与权限，不符就拒绝，低风险且获准的进入沙箱执行，高风险的先经人工审核，批准后执行。工具结果按不受信任内容处理，回到上下文构建。监控与告警覆盖各层。</desc>
+<defs><marker id="ch02-inference-controls-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5z" fill="#8D8D8D"/></marker><marker id="ch02-inference-controls-r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5z" fill="#FA4D56"/></marker></defs>
+<rect width="720" height="470" fill="#FFFFFF"/>
+<rect x="10" y="14" width="52" height="158" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="36" y="98" font-weight="600" text-anchor="middle">用户</text>
+<rect x="330" y="14" width="196" height="50" rx="6" fill="#EDF5FF" stroke="#4589FF" stroke-width="1"/>
+<text x="428" y="35" font-weight="600" text-anchor="middle">输出治理</text>
+<text x="428" y="53" font-size="12.5" text-anchor="middle" fill="#525252">审核内容、过滤敏感信息</text>
+<path d="M330 39L63 39" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch02-inference-controls-a)"/>
+<rect x="165" y="28.5" width="62" height="21" fill="#FFFFFF"/>
+<text x="196" y="43.5" font-size="12.5" text-anchor="middle" fill="#393939">最终输出</text>
+<rect x="100" y="108" width="132" height="60" rx="6" fill="#EDF5FF" stroke="#4589FF" stroke-width="1"/>
+<text x="166" y="134" font-weight="600" text-anchor="middle">API 网关</text>
+<text x="166" y="152" font-size="12.5" text-anchor="middle" fill="#525252">认证、限流、记录</text>
+<rect x="264" y="108" width="150" height="60" rx="6" fill="#EDF5FF" stroke="#4589FF" stroke-width="1"/>
+<text x="339" y="134" font-weight="600" text-anchor="middle">上下文构建</text>
+<text x="339" y="152" font-size="12.5" text-anchor="middle" fill="#525252">标明来源、限制长度</text>
+<rect x="446" y="108" width="126" height="60" rx="6" fill="#EDF5FF" stroke="#4589FF" stroke-width="1"/>
+<text x="509" y="134" font-weight="600" text-anchor="middle">策略层</text>
+<text x="509" y="152" font-size="12.5" text-anchor="middle" fill="#525252">注入检测与分流</text>
+<rect x="604" y="108" width="106" height="60" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="657" y="143" font-weight="600" text-anchor="middle">模型推理</text>
+<path d="M62 138L99 138" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch02-inference-controls-a)"/>
+<path d="M232 138L263 138" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch02-inference-controls-a)"/>
+<path d="M414 138L445 138" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch02-inference-controls-a)"/>
+<path d="M572 138L603 138" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch02-inference-controls-a)"/>
+<path d="M657 108L657 47Q657 39 649 39L527 39" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch02-inference-controls-a)"/>
+<rect x="638.5" y="63.5" width="37" height="21" fill="#FFFFFF"/>
+<text x="657" y="78.5" font-size="12.5" text-anchor="middle" fill="#393939">回答</text>
+<rect x="100" y="212" width="132" height="56" rx="6" fill="#FFF1F1" stroke="#FA4D56" stroke-width="1"/>
+<text x="166" y="236" font-size="13.5" font-weight="600" text-anchor="middle">不受信任内容</text>
+<text x="166" y="254" font-size="12.5" text-anchor="middle" fill="#525252">检索、网页、文件</text>
+<path d="M232 240L282 240Q290 240 290 232L290 169" fill="none" stroke="#FA4D56" stroke-width="1.2" marker-end="url(#ch02-inference-controls-r)"/>
+<rect x="560" y="232" width="150" height="70" rx="6" fill="#EDF5FF" stroke="#4589FF" stroke-width="1"/>
+<text x="635" y="254" font-weight="600" text-anchor="middle">工具门控</text>
+<text x="635" y="272" font-size="12.5" text-anchor="middle" fill="#525252">检查参数与权限</text>
+<text x="635" y="290" font-size="12.5" text-anchor="middle" fill="#525252">不符即拒绝</text>
+<path d="M657 168L657 231" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch02-inference-controls-a)"/>
+<rect x="613.5" y="188.5" width="87" height="21" fill="#FFFFFF"/>
+<text x="657" y="203.5" font-size="12.5" text-anchor="middle" fill="#393939">提出工具调用</text>
+<rect x="264" y="284" width="150" height="56" rx="6" fill="#EDF5FF" stroke="#4589FF" stroke-width="1"/>
+<text x="339" y="308" font-weight="600" text-anchor="middle">沙箱执行</text>
+<text x="339" y="326" font-size="12.5" text-anchor="middle" fill="#525252">最小权限、隔离环境</text>
+<path d="M560 298L415 298" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch02-inference-controls-a)"/>
+<rect x="463.25" y="279" width="49.5" height="38" fill="#FFFFFF"/>
+<text x="488" y="294" font-size="12.5" text-anchor="middle" fill="#393939">低风险</text>
+<text x="488" y="311" font-size="12.5" text-anchor="middle" fill="#393939">且获准</text>
+<path d="M388 284L388 169" fill="none" stroke="#8D8D8D" stroke-width="1.2" stroke-dasharray="4 3" marker-end="url(#ch02-inference-controls-a)"/>
+<rect x="344.5" y="203" width="87" height="38" fill="#FFFFFF"/>
+<text x="388" y="218" font-size="12.5" text-anchor="middle" fill="#393939">结果按不受</text>
+<text x="388" y="235" font-size="12.5" text-anchor="middle" fill="#393939">信任内容处理</text>
+<rect x="560" y="352" width="150" height="54" rx="6" fill="#EDF5FF" stroke="#4589FF" stroke-width="1"/>
+<text x="635" y="375" font-weight="600" text-anchor="middle">人工审核</text>
+<text x="635" y="393" font-size="12.5" text-anchor="middle" fill="#525252">未批准则不执行</text>
+<path d="M635 302L635 351" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch02-inference-controls-a)"/>
+<rect x="610.25" y="316.5" width="49.5" height="21" fill="#FFFFFF"/>
+<text x="635" y="331.5" font-size="12.5" text-anchor="middle" fill="#393939">高风险</text>
+<path d="M560 379L347 379Q339 379 339 371L339 341" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch02-inference-controls-a)"/>
+<rect x="431.5" y="368.5" width="37" height="21" fill="#FFFFFF"/>
+<text x="450" y="383.5" font-size="12.5" text-anchor="middle" fill="#393939">批准</text>
+<rect x="10" y="424" width="700" height="36" rx="6" fill="#EDF5FF" stroke="#4589FF" stroke-width="1"/>
+<text x="28" y="447" font-weight="600">监控与告警</text>
+<text x="118" y="447" font-size="13" fill="#393939">检测异常行为，分析审计日志，发出安全告警</text>
+</svg>

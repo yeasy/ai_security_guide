@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="316" viewBox="0 0 720 316" id="ch13-sandbox-as-tool" role="img" aria-labelledby="ch13-sandbox-as-tool-title ch13-sandbox-as-tool-desc">
+  <title id="ch13-sandbox-as-tool-title">The sandbox as a hand</title>
+  <desc id="ch13-sandbox-as-tool-desc">After the policy allows a call, the tool executor passes code tools to a code runner in the sandbox. The runner has no credentials or login state, and reaches the network only through a proxy outside the boundary. The proxy allows only listed destinations, validates the request, then swaps the placeholder for the real token and forwards it. The resource authorizes independently. Tools that do not run code stay out of the sandbox.</desc>
+  <style>
+    #ch13-sandbox-as-tool { max-width: 100%; height: auto }
+    #ch13-sandbox-as-tool text { font: 14px Inter, Helvetica, Arial, sans-serif; fill: #161616 }
+    #ch13-sandbox-as-tool .c { text-anchor: middle }
+    #ch13-sandbox-as-tool .r { text-anchor: end }
+    #ch13-sandbox-as-tool .s { font-size: 13px }
+    #ch13-sandbox-as-tool .g { font-size: 12.5px; fill: #525252 }
+    #ch13-sandbox-as-tool .z { font-size: 12px; fill: #525252 }
+    #ch13-sandbox-as-tool .t { font-weight: 600 }
+    #ch13-sandbox-as-tool .rd { fill: #A2191F }
+    #ch13-sandbox-as-tool .n { fill: #FFFFFF; stroke: #A8A8A8 }
+    #ch13-sandbox-as-tool .p { fill: #F7F8FA; stroke: #DDE1E6 }
+    #ch13-sandbox-as-tool .w { fill: #F7F8FA; stroke: #8D8D8D; stroke-dasharray: 6 4 }
+    #ch13-sandbox-as-tool .m { fill: #F2F4F8; stroke: #A8A8A8 }
+    #ch13-sandbox-as-tool .o { fill: #FFFFFF; stroke: #A8A8A8; stroke-dasharray: 4 3 }
+    #ch13-sandbox-as-tool .b { fill: #EDF5FF; stroke: #4589FF }
+    #ch13-sandbox-as-tool .x { fill: #FFF1F1; stroke: #FA4D56 }
+    #ch13-sandbox-as-tool .xo { fill: #FFFFFF; stroke: #FA4D56 }
+    #ch13-sandbox-as-tool .e { fill: none; stroke: #8D8D8D; stroke-width: 1.2 }
+    #ch13-sandbox-as-tool .d { stroke-dasharray: 5 4 }
+    #ch13-sandbox-as-tool .er { stroke: #FA4D56; stroke-width: 1.4 }
+    #ch13-sandbox-as-tool .eb { stroke: #4589FF }
+    #ch13-sandbox-as-tool .f { fill: none; stroke: #DDE1E6 }
+  </style>
+  <defs>
+    <marker id="ch13-sandbox-as-tool-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5Z" fill="#8D8D8D"/></marker>
+    <marker id="ch13-sandbox-as-tool-ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5Z" fill="#FA4D56"/></marker>
+    <marker id="ch13-sandbox-as-tool-ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5Z" fill="#4589FF"/></marker>
+  </defs>
+  <rect width="720" height="316" fill="#FFFFFF"/>
+  <rect class="b" x="12" y="72" width="104" height="86" rx="6"/>
+  <text class="c t" x="64" y="100.8">Tool executor</text>
+  <text class="c s" x="64" y="119.8">Runs after</text>
+  <text class="c s" x="64" y="138.8">policy allows</text>
+  <rect class="w" x="188" y="14" width="172" height="196" rx="8"/>
+  <text class="t" x="202" y="36">Sandbox boundary</text>
+  <rect class="n" x="200" y="52" width="148" height="140" rx="6"/>
+  <text class="c t" x="274" y="88.8">Code runner</text>
+  <text class="c s" x="274" y="107.8">Bash, Python</text>
+  <text class="c s" x="274" y="126.8">Skill scripts</text>
+  <text class="c s" x="274" y="145.8">No credentials</text>
+  <text class="c s" x="274" y="164.8">Disposable</text>
+  <rect class="b" x="426" y="52" width="142" height="140" rx="6"/>
+  <text class="c t" x="497" y="88.8">Egress and</text>
+  <text class="c t" x="497" y="107.8">credential proxy</text>
+  <text class="c s" x="497" y="126.8">Allowlist only</text>
+  <text class="c s" x="497" y="145.8">Checks requests</text>
+  <text class="c s" x="497" y="164.8">Adds real token</text>
+  <rect class="n" x="618" y="72" width="90" height="100" rx="6"/>
+  <text class="c t" x="663" y="98.3">Resource</text>
+  <text class="c s" x="663" y="117.3">Repos, APIs</text>
+  <text class="c s" x="663" y="136.3">Databases</text>
+  <text class="c s" x="663" y="155.3">Authorizes</text>
+  <path class="e" d="M116 100L200 100" marker-end="url(#ch13-sandbox-as-tool-a)"/>
+  <text class="c s" x="152" y="93.6">Code tools</text>
+  <path class="e" d="M200 132L116 132" marker-end="url(#ch13-sandbox-as-tool-a)"/>
+  <text class="c s" x="152" y="150.1">String</text>
+  <text class="c s" x="152" y="167.1">result</text>
+  <path class="e" d="M348 100L426 100" marker-end="url(#ch13-sandbox-as-tool-a)"/>
+  <text class="c s" x="393" y="93.6">Egress</text>
+  <path class="e" d="M426 132L348 132" marker-end="url(#ch13-sandbox-as-tool-a)"/>
+  <text class="c s" x="393" y="150.6">Reply</text>
+  <path class="e" d="M568 100L618 100" marker-end="url(#ch13-sandbox-as-tool-a)"/>
+  <text class="c s" x="593" y="93.6">Token</text>
+  <path class="e" d="M618 132L568 132" marker-end="url(#ch13-sandbox-as-tool-a)"/>
+  <text class="c s" x="593" y="150.6">Reply</text>
+  <path class="e er" d="M497 192L497 224" marker-end="url(#ch13-sandbox-as-tool-ar)"/>
+  <text class="r s" x="489" y="213.6">Fail</text>
+  <rect class="x" x="426" y="224" width="142" height="34" rx="6"/>
+  <text class="c t" x="497" y="245.8">Not forwarded</text>
+  <path class="e" d="M64 158L64 274Q64 281 71 281L188 281" marker-end="url(#ch13-sandbox-as-tool-a)"/>
+  <rect class="n" x="188" y="262" width="172" height="40" rx="6"/>
+  <text class="c t" x="274" y="277.3">Non-code tools</text>
+  <text class="c s" x="274" y="296.3">Stay out of the sandbox</text>
+</svg>

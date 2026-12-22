@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="431" viewBox="0 0 720 431" id="ch14-steps-finish" role="img" aria-labelledby="ch14-steps-finish-title ch14-steps-finish-desc">
+  <title id="ch14-steps-finish-title">循环判定、出口检查与终态提交</title>
+  <desc id="ch14-steps-finish-desc">运行时先把进度与拒绝记录落盘，再由代码判定是否停止。继续则返回第 2 步。停止则把获准原文交给答复模型，对不可信的答复草稿做出口检查，先提交终态与结果，再把已检查的答复返回用户。</desc>
+  <style>
+    #ch14-steps-finish { max-width: 100%; height: auto }
+    #ch14-steps-finish text { font: 14px PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif; fill: #161616 }
+    #ch14-steps-finish .c { text-anchor: middle }
+    #ch14-steps-finish .r { text-anchor: end }
+    #ch14-steps-finish .s { font-size: 13px }
+    #ch14-steps-finish .g { font-size: 12.5px; fill: #525252 }
+    #ch14-steps-finish .z { font-size: 12px; fill: #525252 }
+    #ch14-steps-finish .t { font-weight: 600 }
+    #ch14-steps-finish .rd { fill: #A2191F }
+    #ch14-steps-finish .n { fill: #FFFFFF; stroke: #A8A8A8 }
+    #ch14-steps-finish .p { fill: #F7F8FA; stroke: #DDE1E6 }
+    #ch14-steps-finish .w { fill: #F7F8FA; stroke: #8D8D8D; stroke-dasharray: 6 4 }
+    #ch14-steps-finish .m { fill: #F2F4F8; stroke: #A8A8A8 }
+    #ch14-steps-finish .o { fill: #FFFFFF; stroke: #A8A8A8; stroke-dasharray: 4 3 }
+    #ch14-steps-finish .b { fill: #EDF5FF; stroke: #4589FF }
+    #ch14-steps-finish .x { fill: #FFF1F1; stroke: #FA4D56 }
+    #ch14-steps-finish .xo { fill: #FFFFFF; stroke: #FA4D56 }
+    #ch14-steps-finish .e { fill: none; stroke: #8D8D8D; stroke-width: 1.2 }
+    #ch14-steps-finish .d { stroke-dasharray: 5 4 }
+    #ch14-steps-finish .er { stroke: #FA4D56; stroke-width: 1.4 }
+    #ch14-steps-finish .eb { stroke: #4589FF }
+    #ch14-steps-finish .f { fill: none; stroke: #DDE1E6 }
+  </style>
+  <defs>
+    <marker id="ch14-steps-finish-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5Z" fill="#8D8D8D"/></marker>
+    <marker id="ch14-steps-finish-ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5Z" fill="#FA4D56"/></marker>
+    <marker id="ch14-steps-finish-ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5Z" fill="#4589FF"/></marker>
+  </defs>
+  <rect width="720" height="431" fill="#FFFFFF"/>
+  <rect class="p" x="14" y="138" width="692" height="50" rx="8"/>
+  <rect class="p" x="14" y="198" width="692" height="211" rx="8"/>
+  <path d="M62 50V417" fill="none" stroke="#C6C6C6"/>
+  <path d="M262 50V417" fill="none" stroke="#C6C6C6"/>
+  <path d="M464 50V417" fill="none" stroke="#C6C6C6"/>
+  <path d="M646 50V417" fill="none" stroke="#C6C6C6"/>
+  <rect class="n" x="18" y="14" width="88" height="36" rx="5"/>
+  <text class="c t" x="62" y="36.8">用户</text>
+  <rect class="n" x="214" y="14" width="96" height="36" rx="5"/>
+  <text class="c t" x="262" y="36.8">运行时</text>
+  <rect class="n" x="412" y="14" width="104" height="36" rx="5"/>
+  <text class="c t" x="464" y="36.8">会话日志</text>
+  <rect class="xo" x="584" y="14" width="124" height="36" rx="5"/>
+  <text class="c t" x="646" y="36.8">答复模型</text>
+  <rect x="291.465" y="65" width="143.07" height="18" fill="#FFFFFF"/>
+  <text class="c s" x="363" y="78.6">10 落盘进度与拒绝记录</text>
+  <path class="e" d="M264 84L462 84" marker-end="url(#ch14-steps-finish-a)"/>
+  <rect class="b" x="152" y="98" width="220" height="30" rx="5"/>
+  <text class="c t" x="262" y="117.8">由代码判定是否停止</text>
+  <rect x="24" y="145" width="35.68" height="18" fill="#F7F8FA"/>
+  <text class="t" x="26" y="158">继续</text>
+  <rect class="n" x="152" y="148" width="220" height="30" rx="5"/>
+  <text class="c s" x="262" y="167.8">返回第 2 步，见图 14-3</text>
+  <rect x="24" y="205" width="35.68" height="18" fill="#F7F8FA"/>
+  <text class="t" x="26" y="218">停止</text>
+  <rect x="323.965" y="213" width="78.07" height="18" fill="#F7F8FA"/>
+  <text class="c s" x="363" y="226.6">11 获准原文</text>
+  <path class="e er" d="M264 232L644 232" marker-end="url(#ch14-steps-finish-ar)"/>
+  <rect x="313.5" y="247" width="99" height="18" fill="#F7F8FA"/>
+  <text class="c s" x="363" y="260.6">不可信答复草稿</text>
+  <path class="e er d" d="M644 266L264 266" marker-end="url(#ch14-steps-finish-ar)"/>
+  <rect class="b" x="142" y="280" width="240" height="49" rx="5"/>
+  <text class="c t" x="262" y="299.8">12 出口检查</text>
+  <text class="c s" x="262" y="318.8">检查外部资源与敏感数据</text>
+  <rect x="304.465" y="344" width="117.07" height="18" fill="#F7F8FA"/>
+  <text class="c s" x="363" y="357.6">12 提交终态与结果</text>
+  <path class="e" d="M264 363L462 363" marker-end="url(#ch14-steps-finish-a)"/>
+  <rect x="106" y="378" width="112" height="18" fill="#F7F8FA"/>
+  <text class="c s" x="162" y="391.6">返回已检查的答复</text>
+  <path class="e" d="M260 397L64 397" marker-end="url(#ch14-steps-finish-a)"/>
+</svg>

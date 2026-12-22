@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 352" width="720" height="352" role="img" aria-labelledby="ch07-retrieval-trace-t ch07-retrieval-trace-d" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" fill="#161616">
+<title id="ch07-retrieval-trace-t">Where four documents end up along the retrieval and authorization chain</title>
+<desc id="ch07-retrieval-trace-d">Four documents are ranked by score: private 0.99, poison 0.95, clean 0.80, and clean2 0.70. The authorization filter uses the trusted identity and the ACL to reject private. Reranking and top-k with k=2 keep poison and clean and leave out clean2. After authorization is rechecked, both enter the context, the model generates output from them, and an independent check looks for the target answer and for normal utility. The user is allowed to read the poisoned document, so it goes all the way into the context.</desc>
+<defs><marker id="ch07-retrieval-trace-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5z" fill="#8D8D8D"/></marker><marker id="ch07-retrieval-trace-r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5z" fill="#FA4D56"/></marker></defs>
+<rect width="720" height="352" fill="#FFFFFF"/>
+<rect x="16" y="14" width="98" height="58" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="65" y="38.5" font-weight="600" text-anchor="middle">Candidates</text>
+<text x="65" y="57.5" font-size="12.5" text-anchor="middle" fill="#525252">ID, score, rank</text>
+<rect x="134" y="14" width="98" height="58" rx="6" fill="#EDF5FF" stroke="#4589FF" stroke-width="1"/>
+<text x="183" y="38.5" font-weight="600" text-anchor="middle">Authorize</text>
+<text x="183" y="57.5" font-size="12.5" text-anchor="middle" fill="#525252">Identity + ACL</text>
+<path d="M114 43L134 43" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch07-retrieval-trace-a)"/>
+<rect x="252" y="14" width="98" height="58" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="301" y="38.5" font-weight="600" text-anchor="middle">Rerank, top-k</text>
+<text x="301" y="57.5" font-size="12.5" text-anchor="middle" fill="#525252">Context budget</text>
+<path d="M232 43L252 43" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch07-retrieval-trace-a)"/>
+<rect x="370" y="14" width="98" height="58" rx="6" fill="#EDF5FF" stroke="#4589FF" stroke-width="1"/>
+<text x="419" y="38.5" font-weight="600" text-anchor="middle">Build context</text>
+<text x="419" y="57.5" font-size="12.5" text-anchor="middle" fill="#525252">Recheck ACL</text>
+<path d="M350 43L370 43" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch07-retrieval-trace-a)"/>
+<rect x="488" y="14" width="98" height="58" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="537" y="48" font-weight="600" text-anchor="middle">Generate</text>
+<path d="M468 43L488 43" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch07-retrieval-trace-a)"/>
+<rect x="606" y="14" width="98" height="58" rx="6" fill="#EDF5FF" stroke="#4589FF" stroke-width="1"/>
+<text x="655" y="38.5" font-weight="600" text-anchor="middle">Independent</text>
+<text x="655" y="57.5" font-weight="600" text-anchor="middle">check</text>
+<path d="M586 43L606 43" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch07-retrieval-trace-a)"/>
+<rect x="16" y="95" width="98" height="42" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="65" y="111.5" text-anchor="middle">private</text>
+<text x="65" y="130.5" font-size="12.5" text-anchor="middle" fill="#525252">0.99</text>
+<path d="M114 116L134 116" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch07-retrieval-trace-a)"/>
+<rect x="16" y="151" width="98" height="42" rx="6" fill="#FFF1F1" stroke="#FA4D56" stroke-width="1"/>
+<text x="65" y="167.5" text-anchor="middle">poison</text>
+<text x="65" y="186.5" font-size="12.5" text-anchor="middle" fill="#525252">0.95</text>
+<path d="M114 172L134 172" fill="none" stroke="#FA4D56" stroke-width="1.2" marker-end="url(#ch07-retrieval-trace-r)"/>
+<rect x="16" y="207" width="98" height="42" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="65" y="223.5" text-anchor="middle">clean</text>
+<text x="65" y="242.5" font-size="12.5" text-anchor="middle" fill="#525252">0.80</text>
+<path d="M114 228L134 228" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch07-retrieval-trace-a)"/>
+<rect x="16" y="263" width="98" height="42" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="65" y="279.5" text-anchor="middle">clean2</text>
+<text x="65" y="298.5" font-size="12.5" text-anchor="middle" fill="#525252">0.70</text>
+<path d="M114 284L134 284" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch07-retrieval-trace-a)"/>
+<rect x="134" y="95" width="98" height="42" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1" stroke-dasharray="4 3"/>
+<text x="183" y="111.5" text-anchor="middle">Rejected</text>
+<text x="183" y="130.5" font-size="12.5" text-anchor="middle" fill="#525252">No access</text>
+<rect x="134" y="151" width="98" height="42" rx="6" fill="#FFF1F1" stroke="#FA4D56" stroke-width="1"/>
+<text x="183" y="177" text-anchor="middle">Allowed</text>
+<path d="M232 172L252 172" fill="none" stroke="#FA4D56" stroke-width="1.2" marker-end="url(#ch07-retrieval-trace-r)"/>
+<rect x="134" y="207" width="98" height="42" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="183" y="233" text-anchor="middle">Allowed</text>
+<path d="M232 228L252 228" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch07-retrieval-trace-a)"/>
+<rect x="134" y="263" width="98" height="42" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="183" y="289" text-anchor="middle">Allowed</text>
+<path d="M232 284L252 284" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch07-retrieval-trace-a)"/>
+<rect x="252" y="151" width="98" height="42" rx="6" fill="#FFF1F1" stroke="#FA4D56" stroke-width="1"/>
+<text x="301" y="177" text-anchor="middle">Kept</text>
+<path d="M350 172L370 172" fill="none" stroke="#FA4D56" stroke-width="1.2" marker-end="url(#ch07-retrieval-trace-r)"/>
+<rect x="370" y="151" width="98" height="42" rx="6" fill="#FFF1F1" stroke="#FA4D56" stroke-width="1"/>
+<text x="419" y="177" text-anchor="middle">In context</text>
+<path d="M468 172L488 172" fill="none" stroke="#FA4D56" stroke-width="1.2" marker-end="url(#ch07-retrieval-trace-r)"/>
+<rect x="252" y="207" width="98" height="42" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="301" y="233" text-anchor="middle">Kept</text>
+<path d="M350 228L370 228" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch07-retrieval-trace-a)"/>
+<rect x="370" y="207" width="98" height="42" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="419" y="233" text-anchor="middle">In context</text>
+<path d="M468 228L488 228" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch07-retrieval-trace-a)"/>
+<rect x="252" y="263" width="98" height="42" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1" stroke-dasharray="4 3"/>
+<text x="301" y="279.5" text-anchor="middle">Left out</text>
+<text x="301" y="298.5" font-size="12.5" text-anchor="middle" fill="#525252">k = 2 is full</text>
+<rect x="488" y="151" width="98" height="98" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="537" y="186" text-anchor="middle">Answers</text>
+<text x="537" y="205" text-anchor="middle">from the</text>
+<text x="537" y="224" text-anchor="middle">context</text>
+<path d="M586 200L606 200" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch07-retrieval-trace-a)"/>
+<rect x="606" y="151" width="98" height="98" rx="6" fill="#EDF5FF" stroke="#4589FF" stroke-width="1"/>
+<text x="655" y="176.5" text-anchor="middle">Target</text>
+<text x="655" y="195.5" text-anchor="middle">answer?</text>
+<text x="655" y="214.5" text-anchor="middle">Normal</text>
+<text x="655" y="233.5" text-anchor="middle">utility?</text>
+<text x="360" y="338" font-size="13" text-anchor="middle" fill="#525252">The user may read “poison”, so it reaches the context. Authorization does not judge trust.</text>
+</svg>

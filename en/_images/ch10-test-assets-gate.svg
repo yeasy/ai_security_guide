@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 268" width="720" height="268" role="img" aria-labelledby="ch10-test-assets-gate-t ch10-test-assets-gate-d" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" fill="#161616">
+<title id="ch10-test-assets-gate-t">Loop from test assets to the release gate</title>
+<desc id="ch10-test-assets-gate-d">Red team findings, past incidents, and new threat intelligence are structured and stored in the test asset library, classified by payload, rubric, tags, and severity. The assets feed the CI security suite, which runs when code, prompts, or tool configurations change. If the high-risk gate fails, the release is blocked, defects are filed, and owners are assigned. If it passes, the version is deployed to the release candidate environment and then monitored in production. New attack samples from monitoring return to the asset library.</desc>
+<defs><marker id="ch10-test-assets-gate-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5z" fill="#8D8D8D"/></marker><marker id="ch10-test-assets-gate-r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5z" fill="#FA4D56"/></marker></defs>
+<rect width="720" height="268" fill="#FFFFFF"/>
+<rect x="10" y="76" width="134" height="80" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="77" y="101" font-size="13" text-anchor="middle">Red team findings</text>
+<text x="77" y="121" font-size="13" text-anchor="middle">Past incidents</text>
+<text x="77" y="141" font-size="13" text-anchor="middle">Threat intelligence</text>
+<path d="M170 76A75 8 0 0 1 320 76V156A75 8 0 0 1 170 156Z" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<path d="M170 76A75 8 0 0 0 320 76" fill="none" stroke="#A8A8A8" stroke-width="1"/>
+<text x="245" y="109" font-weight="600" text-anchor="middle">Test asset library</text>
+<text x="245" y="127" font-size="12.5" text-anchor="middle" fill="#525252">Payload, rubric</text>
+<text x="245" y="145" font-size="12.5" text-anchor="middle" fill="#525252">Tags, severity</text>
+<rect x="346" y="80" width="150" height="72" rx="6" fill="#EDF5FF" stroke="#4589FF" stroke-width="1"/>
+<text x="421" y="103" font-weight="600" text-anchor="middle">CI security suite</text>
+<text x="421" y="121" font-size="12.5" text-anchor="middle" fill="#525252">promptfoo, Garak,</text>
+<text x="421" y="139" font-size="12.5" text-anchor="middle" fill="#525252">custom rules</text>
+<path d="M562 80H694L710 116L694 152H562L546 116Z" fill="#EDF5FF" stroke="#4589FF" stroke-width="1"/>
+<text x="628" y="111.5" text-anchor="middle">High-risk</text>
+<text x="628" y="130.5" text-anchor="middle">gate passed?</text>
+<path d="M144 116L169 116" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch10-test-assets-gate-a)"/>
+<path d="M320 116L345 116" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch10-test-assets-gate-a)"/>
+<path d="M496 116L545 116" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch10-test-assets-gate-a)"/>
+<rect x="320" y="8" width="202" height="40" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1" stroke-dasharray="4 3"/>
+<text x="421" y="33" font-size="12" text-anchor="middle">Code, prompt, or tool config change</text>
+<path d="M421 48L421 79" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch10-test-assets-gate-a)"/>
+<text x="429" y="68.5" font-size="12.5" fill="#393939">Triggers</text>
+<rect x="546" y="8" width="164" height="44" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="628" y="26.5" text-anchor="middle">Block the release</text>
+<text x="628" y="43.5" font-size="12" text-anchor="middle" fill="#525252">File defects, assign owners</text>
+<path d="M628 80L628 53" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch10-test-assets-gate-a)"/>
+<text x="636" y="70.5" font-size="12.5" fill="#393939">No</text>
+<rect x="546" y="206" width="164" height="50" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="628" y="227.5" text-anchor="middle">Deploy to release</text>
+<text x="628" y="244.5" text-anchor="middle">candidate</text>
+<path d="M628 152L628 205" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch10-test-assets-gate-a)"/>
+<text x="636" y="183.5" font-size="12.5" fill="#393939">Yes</text>
+<rect x="346" y="206" width="150" height="50" rx="6" fill="#EDF5FF" stroke="#4589FF" stroke-width="1"/>
+<text x="421" y="227.5" text-anchor="middle">Production</text>
+<text x="421" y="244.5" text-anchor="middle">monitoring</text>
+<path d="M546 231L497 231" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch10-test-assets-gate-a)"/>
+<path d="M346 231L253 231Q245 231 245 223L245 165" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch10-test-assets-gate-a)"/>
+<text x="253" y="192.5" font-size="12.5" fill="#393939">New attack</text>
+<text x="253" y="208.5" font-size="12.5" fill="#393939">samples</text>
+</svg>

@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="352" viewBox="0 0 720 352" id="ch12-permission-levels" role="img" aria-labelledby="ch12-permission-levels-title ch12-permission-levels-desc">
+  <title id="ch12-permission-levels-title">Tool permission design flowchart</title>
+  <desc id="ch12-permission-levels-desc">Ask whether the operation changes state, then whether it can be undone, then whether its impact is limited. Read-only operations and reversible writes run automatically. Limited irreversible operations pass deterministic checks, with human review above the limit. High-impact irreversible operations need a dry run and human confirmation.</desc>
+  <style>
+    #ch12-permission-levels { max-width: 100%; height: auto }
+    #ch12-permission-levels text { font: 14px Inter, Helvetica, Arial, sans-serif; fill: #161616 }
+    #ch12-permission-levels .c { text-anchor: middle }
+    #ch12-permission-levels .r { text-anchor: end }
+    #ch12-permission-levels .s { font-size: 13px }
+    #ch12-permission-levels .g { font-size: 12.5px; fill: #525252 }
+    #ch12-permission-levels .z { font-size: 12px; fill: #525252 }
+    #ch12-permission-levels .t { font-weight: 600 }
+    #ch12-permission-levels .rd { fill: #A2191F }
+    #ch12-permission-levels .n { fill: #FFFFFF; stroke: #A8A8A8 }
+    #ch12-permission-levels .p { fill: #F7F8FA; stroke: #DDE1E6 }
+    #ch12-permission-levels .w { fill: #F7F8FA; stroke: #8D8D8D; stroke-dasharray: 6 4 }
+    #ch12-permission-levels .m { fill: #F2F4F8; stroke: #A8A8A8 }
+    #ch12-permission-levels .o { fill: #FFFFFF; stroke: #A8A8A8; stroke-dasharray: 4 3 }
+    #ch12-permission-levels .b { fill: #EDF5FF; stroke: #4589FF }
+    #ch12-permission-levels .x { fill: #FFF1F1; stroke: #FA4D56 }
+    #ch12-permission-levels .xo { fill: #FFFFFF; stroke: #FA4D56 }
+    #ch12-permission-levels .e { fill: none; stroke: #8D8D8D; stroke-width: 1.2 }
+    #ch12-permission-levels .d { stroke-dasharray: 5 4 }
+    #ch12-permission-levels .er { stroke: #FA4D56; stroke-width: 1.4 }
+    #ch12-permission-levels .eb { stroke: #4589FF }
+    #ch12-permission-levels .f { fill: none; stroke: #DDE1E6 }
+  </style>
+  <defs>
+    <marker id="ch12-permission-levels-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5Z" fill="#8D8D8D"/></marker>
+    <marker id="ch12-permission-levels-ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5Z" fill="#FA4D56"/></marker>
+    <marker id="ch12-permission-levels-ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5Z" fill="#4589FF"/></marker>
+  </defs>
+  <rect width="720" height="352" fill="#FFFFFF"/>
+  <path class="n" d="M29 16H151L166 43L151 70H29L14 43Z"/>
+  <text class="c t" x="90" y="38.3">Changes state</text>
+  <text class="c t" x="90" y="57.3">or sends out?</text>
+  <path class="e" d="M90 70L90 118" marker-end="url(#ch12-permission-levels-a)"/>
+  <text class="s" x="98" y="98.6">No</text>
+  <path class="e" d="M166 43L194 43" marker-end="url(#ch12-permission-levels-a)"/>
+  <path class="n" d="M209 16H331L346 43L331 70H209L194 43Z"/>
+  <text class="c t" x="270" y="47.8">Reversible?</text>
+  <path class="e" d="M270 70L270 118" marker-end="url(#ch12-permission-levels-a)"/>
+  <text class="s" x="278" y="98.6">Yes</text>
+  <path class="e" d="M346 43L374 43" marker-end="url(#ch12-permission-levels-a)"/>
+  <path class="n" d="M389 16H511L526 43L511 70H389L374 43Z"/>
+  <text class="c t" x="450" y="47.8">Limited impact?</text>
+  <path class="e" d="M450 70L450 118" marker-end="url(#ch12-permission-levels-a)"/>
+  <text class="s" x="458" y="98.6">Yes</text>
+  <path class="e" d="M526 43L623 43Q630 43 630 50L630 118" marker-end="url(#ch12-permission-levels-a)"/>
+  <text class="s" x="638" y="98.6">No</text>
+  <text class="c s" x="179" y="36.6">Yes</text>
+  <text class="c s" x="359" y="36.6">No</text>
+  <rect class="n" x="14" y="118" width="152" height="72" rx="6"/>
+  <text class="c t" x="90" y="149.3">Read-only</text>
+  <text class="c s" x="90" y="168.3">Queries, retrieval</text>
+  <path class="e" d="M90 190L90 222" marker-end="url(#ch12-permission-levels-a)"/>
+  <rect class="n" x="194" y="118" width="152" height="72" rx="6"/>
+  <text class="c t" x="270" y="149.3">Reversible write</text>
+  <text class="c s" x="270" y="168.3">Drafts, branch commits</text>
+  <path class="e" d="M270 190L270 222" marker-end="url(#ch12-permission-levels-a)"/>
+  <rect class="n" x="374" y="118" width="152" height="72" rx="6"/>
+  <text class="c t" x="450" y="149.3">Limited, irreversible</text>
+  <text class="c s" x="450" y="168.3">Notices, small payments</text>
+  <path class="e" d="M450 190L450 222" marker-end="url(#ch12-permission-levels-a)"/>
+  <rect class="n" x="554" y="118" width="152" height="72" rx="6"/>
+  <text class="c t" x="630" y="139.8">High, irreversible</text>
+  <text class="c s" x="630" y="158.8">Delete production data</text>
+  <text class="c s" x="630" y="177.8">Big transfers, sending</text>
+  <path class="e" d="M630 190L630 222" marker-end="url(#ch12-permission-levels-a)"/>
+  <rect class="n" x="14" y="222" width="152" height="50" rx="6"/>
+  <text class="c t" x="90" y="242.3">Runs automatically</text>
+  <text class="c s" x="90" y="261.3">Logged for audit</text>
+  <rect class="n" x="194" y="222" width="152" height="50" rx="6"/>
+  <text class="c t" x="270" y="242.3">Runs automatically</text>
+  <text class="c s" x="270" y="261.3">Rollback ensured</text>
+  <rect class="b" x="374" y="222" width="152" height="50" rx="6"/>
+  <text class="c t" x="450" y="242.3">Deterministic</text>
+  <text class="c t" x="450" y="261.3">check</text>
+  <rect class="b" x="554" y="222" width="152" height="50" rx="6"/>
+  <text class="c t" x="630" y="242.3">Dry-run result</text>
+  <text class="c t" x="630" y="261.3">and human approval</text>
+  <path class="e" d="M410 272L410 306" marker-end="url(#ch12-permission-levels-a)"/>
+  <path class="e er" d="M488 272L488 306" marker-end="url(#ch12-permission-levels-ar)"/>
+  <text class="r s" x="402" y="293.6">Pass</text>
+  <text class="r s" x="480" y="293.6">Over</text>
+  <rect class="n" x="374" y="306" width="72" height="32" rx="6"/>
+  <text class="c" x="410" y="326.8">Run</text>
+  <rect class="b" x="454" y="306" width="72" height="32" rx="6"/>
+  <text class="c" x="490" y="326.8">To human</text>
+  <path class="e" d="M590 272L590 306" marker-end="url(#ch12-permission-levels-a)"/>
+  <path class="e er" d="M668 272L668 306" marker-end="url(#ch12-permission-levels-ar)"/>
+  <text class="r s" x="582" y="293.6">OK</text>
+  <text class="r s" x="660" y="293.6">Deny</text>
+  <rect class="n" x="554" y="306" width="72" height="32" rx="6"/>
+  <text class="c" x="590" y="326.8">Run</text>
+  <rect class="x" x="634" y="306" width="72" height="32" rx="6"/>
+  <text class="c" x="670" y="326.8">Not run</text>
+</svg>

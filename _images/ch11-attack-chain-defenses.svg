@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="330" viewBox="0 0 720 330" id="ch11-attack-chain-defenses" role="img" aria-labelledby="ch11-attack-chain-defenses-title ch11-attack-chain-defenses-desc">
+  <title id="ch11-attack-chain-defenses-title">攻击链与四种防御</title>
+  <desc id="ch11-attack-chain-defenses-desc">攻击链依次经过不可信内容、敏感访问、对外动作。隔离不可信内容、收窄敏感访问、管住对外动作，做到任何一项都能切断攻击链；三项都必须保留时，对外动作须加监督。</desc>
+  <style>
+    #ch11-attack-chain-defenses { max-width: 100%; height: auto }
+    #ch11-attack-chain-defenses text { font: 14px PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif; fill: #161616 }
+    #ch11-attack-chain-defenses .c { text-anchor: middle }
+    #ch11-attack-chain-defenses .r { text-anchor: end }
+    #ch11-attack-chain-defenses .s { font-size: 13px }
+    #ch11-attack-chain-defenses .g { font-size: 12.5px; fill: #525252 }
+    #ch11-attack-chain-defenses .z { font-size: 12px; fill: #525252 }
+    #ch11-attack-chain-defenses .t { font-weight: 600 }
+    #ch11-attack-chain-defenses .rd { fill: #A2191F }
+    #ch11-attack-chain-defenses .n { fill: #FFFFFF; stroke: #A8A8A8 }
+    #ch11-attack-chain-defenses .p { fill: #F7F8FA; stroke: #DDE1E6 }
+    #ch11-attack-chain-defenses .w { fill: #F7F8FA; stroke: #8D8D8D; stroke-dasharray: 6 4 }
+    #ch11-attack-chain-defenses .m { fill: #F2F4F8; stroke: #A8A8A8 }
+    #ch11-attack-chain-defenses .o { fill: #FFFFFF; stroke: #A8A8A8; stroke-dasharray: 4 3 }
+    #ch11-attack-chain-defenses .b { fill: #EDF5FF; stroke: #4589FF }
+    #ch11-attack-chain-defenses .x { fill: #FFF1F1; stroke: #FA4D56 }
+    #ch11-attack-chain-defenses .xo { fill: #FFFFFF; stroke: #FA4D56 }
+    #ch11-attack-chain-defenses .e { fill: none; stroke: #8D8D8D; stroke-width: 1.2 }
+    #ch11-attack-chain-defenses .d { stroke-dasharray: 5 4 }
+    #ch11-attack-chain-defenses .er { stroke: #FA4D56; stroke-width: 1.4 }
+    #ch11-attack-chain-defenses .eb { stroke: #4589FF }
+    #ch11-attack-chain-defenses .f { fill: none; stroke: #DDE1E6 }
+  </style>
+  <defs>
+    <marker id="ch11-attack-chain-defenses-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5Z" fill="#8D8D8D"/></marker>
+    <marker id="ch11-attack-chain-defenses-ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5Z" fill="#FA4D56"/></marker>
+    <marker id="ch11-attack-chain-defenses-ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5Z" fill="#4589FF"/></marker>
+  </defs>
+  <rect width="720" height="330" fill="#FFFFFF"/>
+  <rect class="x" x="14" y="16" width="190" height="108" rx="6"/>
+  <text class="c t" x="109" y="36.8">不可信内容 [A]</text>
+  <text class="c s" x="109" y="55.8">检索文档（第七章）</text>
+  <text class="c s" x="109" y="74.8">工具与 MCP（12.1）</text>
+  <text class="c s" x="109" y="93.8">技能市场（12.2）</text>
+  <text class="c s" x="109" y="112.8">其他智能体（12.7）</text>
+  <rect class="n" x="252" y="16" width="190" height="108" rx="6"/>
+  <text class="c t" x="347" y="55.8">敏感访问 [B]</text>
+  <text class="c s" x="347" y="74.8">邮箱、文档</text>
+  <text class="c s" x="347" y="93.8">凭据、生产系统</text>
+  <rect class="n" x="490" y="16" width="190" height="108" rx="6"/>
+  <text class="c t" x="585" y="55.8">对外动作 [C]</text>
+  <text class="c s" x="585" y="74.8">写入、执行、支付</text>
+  <text class="c s" x="585" y="93.8">发送、渲染外链</text>
+  <path class="e er" d="M204 70L252 70" marker-end="url(#ch11-attack-chain-defenses-ar)"/>
+  <path class="e er" d="M442 70L490 70" marker-end="url(#ch11-attack-chain-defenses-ar)"/>
+  <rect class="b" x="14" y="170" width="190" height="70" rx="6"/>
+  <text class="c t" x="109" y="190.8">隔离不可信内容</text>
+  <text class="c s" x="109" y="209.8">13.1.2 来源控制</text>
+  <text class="c s" x="109" y="228.8">13.2 隔离</text>
+  <path class="e eb" d="M109 170L109 124" marker-end="url(#ch11-attack-chain-defenses-ab)"/>
+  <text class="s" x="117" y="152.6">切断</text>
+  <rect class="b" x="252" y="170" width="190" height="70" rx="6"/>
+  <text class="c t" x="347" y="190.8">收窄敏感访问</text>
+  <text class="c s" x="347" y="209.8">13.3 沙箱</text>
+  <text class="c s" x="347" y="228.8">13.4 身份</text>
+  <path class="e eb" d="M347 170L347 124" marker-end="url(#ch11-attack-chain-defenses-ab)"/>
+  <text class="s" x="355" y="152.6">切断</text>
+  <rect class="b" x="490" y="170" width="190" height="70" rx="6"/>
+  <text class="c t" x="585" y="190.8">管住对外动作</text>
+  <text class="c s" x="585" y="209.8">13.2 策略</text>
+  <text class="c s" x="585" y="228.8">13.3 出口</text>
+  <path class="e eb" d="M585 170L585 124" marker-end="url(#ch11-attack-chain-defenses-ab)"/>
+  <text class="s" x="593" y="152.6">切断</text>
+  <rect class="b" x="14" y="274" width="666" height="42" rx="6"/>
+  <text class="c t" x="347" y="299.8">三项都必须保留：加监督（13.1.3 监督、14.6 控制）</text>
+  <path class="e eb" d="M680 295L693 295Q700 295 700 288L700 77Q700 70 693 70L680 70" marker-end="url(#ch11-attack-chain-defenses-ab)"/>
+  <text class="c g" x="347" y="261.6">以上做到任何一项，攻击链即被切断</text>
+</svg>

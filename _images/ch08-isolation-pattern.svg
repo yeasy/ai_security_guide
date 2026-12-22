@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 338" width="720" height="338" role="img" aria-labelledby="ch08-isolation-pattern-t ch08-isolation-pattern-d" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="14" fill="#161616">
+<title id="ch08-isolation-pattern-t">隔离模式</title>
+<desc id="ch08-isolation-pattern-d">可信域内有用户接口和业务逻辑，数据域内有数据存储，隔离域内有 LLM 沙箱、代码执行沙箱和工具沙箱。业务逻辑只通过受限接口与三个沙箱交互，数据存储只与业务逻辑相连。沙箱失陷时，影响限制在沙箱边界之内。</desc>
+<defs><marker id="ch08-isolation-pattern-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5z" fill="#8D8D8D"/></marker><marker id="ch08-isolation-pattern-r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5z" fill="#FA4D56"/></marker></defs>
+<rect width="720" height="338" fill="#FFFFFF"/>
+<rect x="10" y="12" width="220" height="196" rx="8" fill="#F7F8FA" stroke="#DDE1E6" stroke-width="1"/>
+<text x="22" y="34" font-weight="600">可信域</text>
+<rect x="30" y="48" width="180" height="46" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="120" y="76" font-weight="600" text-anchor="middle">用户接口</text>
+<rect x="30" y="138" width="180" height="50" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="120" y="168" font-weight="600" text-anchor="middle">业务逻辑</text>
+<path d="M120 94L120 137" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch08-isolation-pattern-a)"/>
+<rect x="10" y="240" width="220" height="86" rx="8" fill="#F7F8FA" stroke="#DDE1E6" stroke-width="1"/>
+<text x="22" y="262" font-weight="600">数据域</text>
+<path d="M30 274A90 6 0 0 1 210 274V310A90 6 0 0 1 30 310Z" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<path d="M30 274A90 6 0 0 0 210 274" fill="none" stroke="#A8A8A8" stroke-width="1"/>
+<text x="120" y="303" font-weight="600" text-anchor="middle">数据存储</text>
+<path d="M150 189L150 267" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch08-isolation-pattern-a)" marker-start="url(#ch08-isolation-pattern-a)"/>
+<rect x="316" y="12" width="84" height="314" rx="6" fill="#EDF5FF" stroke="#4589FF" stroke-width="1"/>
+<text x="358" y="174" font-weight="600" text-anchor="middle">受限接口</text>
+<path d="M211 163L315 163" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch08-isolation-pattern-a)" marker-start="url(#ch08-isolation-pattern-a)"/>
+<rect x="486" y="12" width="224" height="314" rx="8" fill="#F7F8FA" stroke="#8D8D8D" stroke-width="1.2" stroke-dasharray="6 4"/>
+<text x="498" y="34" font-weight="600">隔离域</text>
+<rect x="504" y="46" width="188" height="56" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="598" y="79" font-weight="600" text-anchor="middle">LLM 沙箱</text>
+<path d="M401 74L503 74" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch08-isolation-pattern-a)" marker-start="url(#ch08-isolation-pattern-a)"/>
+<rect x="504" y="122" width="188" height="56" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="598" y="155" font-weight="600" text-anchor="middle">代码执行沙箱</text>
+<path d="M401 150L503 150" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch08-isolation-pattern-a)" marker-start="url(#ch08-isolation-pattern-a)"/>
+<rect x="504" y="198" width="188" height="56" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="598" y="231" font-weight="600" text-anchor="middle">工具沙箱</text>
+<path d="M401 226L503 226" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch08-isolation-pattern-a)" marker-start="url(#ch08-isolation-pattern-a)"/>
+<text x="598" y="285" font-size="12.5" text-anchor="middle" fill="#525252">沙箱失陷时，影响</text>
+<text x="598" y="303" font-size="12.5" text-anchor="middle" fill="#525252">限制在沙箱边界之内</text>
+</svg>

@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 534" width="720" height="534" role="img" aria-labelledby="ch08-layer-redundancy-t ch08-layer-redundancy-d" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" fill="#161616">
+<title id="ch08-layer-redundancy-t">One malicious input passing through each layer</title>
+<desc id="ch08-layer-redundancy-d">A malicious input meets input detection, model refusal, the tool permission check, output detection, and monitoring and alerts in turn. The detection layers block some attacks and are bypassed by others. The tool permission check does not judge the content of the input. It rejects unauthorized actions and lets through only actions within permissions. Monitoring detects and responds after the fact, and what goes undetected is an attack that slips through.</desc>
+<defs><marker id="ch08-layer-redundancy-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5z" fill="#8D8D8D"/></marker><marker id="ch08-layer-redundancy-r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5z" fill="#FA4D56"/></marker></defs>
+<rect width="720" height="534" fill="#FFFFFF"/>
+<rect x="90" y="14" width="200" height="38" rx="6" fill="#FFF1F1" stroke="#FA4D56" stroke-width="1"/>
+<text x="190" y="38" font-weight="600" text-anchor="middle">Malicious input</text>
+<path d="M190 52L190 81" fill="none" stroke="#FA4D56" stroke-width="1.2" marker-end="url(#ch08-layer-redundancy-r)"/>
+<rect x="24" y="82" width="332" height="50" rx="6" fill="#EDF5FF" stroke="#4589FF" stroke-width="1"/>
+<text x="190" y="102.5" font-weight="600" text-anchor="middle">Input detection</text>
+<text x="190" y="121.5" font-size="12.5" text-anchor="middle" fill="#525252">A detector, can be bypassed</text>
+<path d="M190 132L190 161" fill="none" stroke="#FA4D56" stroke-width="1.2" marker-end="url(#ch08-layer-redundancy-r)"/>
+<text x="200" y="150.5" font-size="12.5" fill="#A2191F">Bypassed</text>
+<path d="M356 107L575 107" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch08-layer-redundancy-a)"/>
+<text x="464" y="100.5" font-size="12.5" text-anchor="middle" fill="#393939">Blocks some attacks</text>
+<rect x="24" y="162" width="332" height="50" rx="6" fill="#EDF5FF" stroke="#4589FF" stroke-width="1"/>
+<text x="190" y="182.5" font-weight="600" text-anchor="middle">Model refusal</text>
+<text x="190" y="201.5" font-size="12.5" text-anchor="middle" fill="#525252">Model judgment, can be bypassed</text>
+<path d="M190 212L190 241" fill="none" stroke="#FA4D56" stroke-width="1.2" marker-end="url(#ch08-layer-redundancy-r)"/>
+<text x="200" y="230.5" font-size="12.5" fill="#A2191F">Bypassed</text>
+<path d="M356 187L575 187" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch08-layer-redundancy-a)"/>
+<text x="464" y="180.5" font-size="12.5" text-anchor="middle" fill="#393939">Blocks some attacks</text>
+<rect x="24" y="242" width="332" height="50" rx="6" fill="#EDF5FF" stroke="#4589FF" stroke-width="1"/>
+<text x="190" y="262.5" font-weight="600" text-anchor="middle">Tool permission check</text>
+<text x="190" y="281.5" font-size="12.5" text-anchor="middle" fill="#525252">Checks permissions, not content</text>
+<path d="M190 292L190 321" fill="none" stroke="#FA4D56" stroke-width="1.2" marker-end="url(#ch08-layer-redundancy-r)"/>
+<text x="200" y="310.5" font-size="12.5" fill="#A2191F">Only actions within permissions</text>
+<path d="M356 267L575 267" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch08-layer-redundancy-a)"/>
+<text x="464" y="260.5" font-size="12.5" text-anchor="middle" fill="#393939">Rejects unauthorized actions</text>
+<rect x="24" y="322" width="332" height="50" rx="6" fill="#EDF5FF" stroke="#4589FF" stroke-width="1"/>
+<text x="190" y="342.5" font-weight="600" text-anchor="middle">Output detection</text>
+<text x="190" y="361.5" font-size="12.5" text-anchor="middle" fill="#525252">A detector, can be bypassed</text>
+<path d="M190 372L190 401" fill="none" stroke="#FA4D56" stroke-width="1.2" marker-end="url(#ch08-layer-redundancy-r)"/>
+<text x="200" y="390.5" font-size="12.5" fill="#A2191F">Bypassed</text>
+<path d="M356 347L575 347" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch08-layer-redundancy-a)"/>
+<text x="464" y="340.5" font-size="12.5" text-anchor="middle" fill="#393939">Blocks some attacks</text>
+<rect x="24" y="402" width="332" height="50" rx="6" fill="#EDF5FF" stroke="#4589FF" stroke-width="1"/>
+<text x="190" y="422.5" font-weight="600" text-anchor="middle">Monitoring and alerts</text>
+<text x="190" y="441.5" font-size="12.5" text-anchor="middle" fill="#525252">After the fact, blocks nothing in transit</text>
+<path d="M190 452L190 481" fill="none" stroke="#FA4D56" stroke-width="1.2" marker-end="url(#ch08-layer-redundancy-r)"/>
+<text x="200" y="470.5" font-size="12.5" fill="#A2191F">Undetected</text>
+<path d="M356 427L575 427" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch08-layer-redundancy-a)"/>
+<text x="464" y="420.5" font-size="12.5" text-anchor="middle" fill="#393939">Detects and responds later</text>
+<rect x="90" y="482" width="200" height="38" rx="6" fill="#FFF1F1" stroke="#FA4D56" stroke-width="1"/>
+<text x="190" y="506" font-weight="600" text-anchor="middle">Attack slips through</text>
+<rect x="576" y="82" width="130" height="370" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="641" y="262.5" font-weight="600" text-anchor="middle">Blocked or</text>
+<text x="641" y="281.5" font-weight="600" text-anchor="middle">addressed</text>
+</svg>

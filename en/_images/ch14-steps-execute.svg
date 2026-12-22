@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="546" viewBox="0 0 720 546" id="ch14-steps-execute" role="img" aria-labelledby="ch14-steps-execute-title ch14-steps-execute-desc">
+  <title id="ch14-steps-execute-title">Execution and isolation of an authorized call</title>
+  <desc id="ch14-steps-execute-desc">The call needs ALLOW or an approval that matches its arguments. The runtime persists the intent and operation ID before the executor runs it. The executor has no credentials. The credential gateway attaches a delegated token to reach the resource provider. The raw result is untrusted, so the isolated model extracts fields under the locked contract, and the runtime validates types, inherits provenance, and verifies side effects.</desc>
+  <style>
+    #ch14-steps-execute { max-width: 100%; height: auto }
+    #ch14-steps-execute text { font: 14px Inter, Helvetica, Arial, sans-serif; fill: #161616 }
+    #ch14-steps-execute .c { text-anchor: middle }
+    #ch14-steps-execute .r { text-anchor: end }
+    #ch14-steps-execute .s { font-size: 13px }
+    #ch14-steps-execute .g { font-size: 12.5px; fill: #525252 }
+    #ch14-steps-execute .z { font-size: 12px; fill: #525252 }
+    #ch14-steps-execute .t { font-weight: 600 }
+    #ch14-steps-execute .rd { fill: #A2191F }
+    #ch14-steps-execute .n { fill: #FFFFFF; stroke: #A8A8A8 }
+    #ch14-steps-execute .p { fill: #F7F8FA; stroke: #DDE1E6 }
+    #ch14-steps-execute .w { fill: #F7F8FA; stroke: #8D8D8D; stroke-dasharray: 6 4 }
+    #ch14-steps-execute .m { fill: #F2F4F8; stroke: #A8A8A8 }
+    #ch14-steps-execute .o { fill: #FFFFFF; stroke: #A8A8A8; stroke-dasharray: 4 3 }
+    #ch14-steps-execute .b { fill: #EDF5FF; stroke: #4589FF }
+    #ch14-steps-execute .x { fill: #FFF1F1; stroke: #FA4D56 }
+    #ch14-steps-execute .xo { fill: #FFFFFF; stroke: #FA4D56 }
+    #ch14-steps-execute .e { fill: none; stroke: #8D8D8D; stroke-width: 1.2 }
+    #ch14-steps-execute .d { stroke-dasharray: 5 4 }
+    #ch14-steps-execute .er { stroke: #FA4D56; stroke-width: 1.4 }
+    #ch14-steps-execute .eb { stroke: #4589FF }
+    #ch14-steps-execute .f { fill: none; stroke: #DDE1E6 }
+  </style>
+  <defs>
+    <marker id="ch14-steps-execute-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5Z" fill="#8D8D8D"/></marker>
+    <marker id="ch14-steps-execute-ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5Z" fill="#FA4D56"/></marker>
+    <marker id="ch14-steps-execute-ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5Z" fill="#4589FF"/></marker>
+  </defs>
+  <rect width="720" height="546" fill="#FFFFFF"/>
+  <path d="M80 56V532" fill="none" stroke="#C6C6C6"/>
+  <path d="M226 56V532" fill="none" stroke="#C6C6C6"/>
+  <path d="M372 56V532" fill="none" stroke="#C6C6C6"/>
+  <path d="M510 56V532" fill="none" stroke="#C6C6C6"/>
+  <path d="M650 56V532" fill="none" stroke="#C6C6C6"/>
+  <rect class="n" x="34" y="14" width="92" height="42" rx="5"/>
+  <text class="c t" x="80" y="39.8">Runtime</text>
+  <rect class="n" x="180" y="14" width="92" height="42" rx="5"/>
+  <text class="c t" x="226" y="39.8">Executor</text>
+  <rect class="b" x="322" y="14" width="100" height="42" rx="5"/>
+  <text class="c t" x="372" y="31.3">Credential</text>
+  <text class="c t" x="372" y="48.3">gateway</text>
+  <rect class="n" x="464" y="14" width="92" height="42" rx="5"/>
+  <text class="c t" x="510" y="31.3">Resource</text>
+  <text class="c t" x="510" y="48.3">provider</text>
+  <rect class="xo" x="604" y="14" width="92" height="42" rx="5"/>
+  <text class="c t" x="650" y="31.3">Isolated</text>
+  <text class="c t" x="650" y="48.3">model</text>
+  <rect class="b" x="14" y="70" width="272" height="49" rx="5"/>
+  <text class="c t" x="150" y="89.8">Needs ALLOW or matching approval</text>
+  <text class="c t" x="150" y="108.8">6 Persist intent and operation ID</text>
+  <rect x="106.977" y="132.5" width="92.045" height="35" fill="#FFFFFF"/>
+  <text class="c s" x="153" y="146.1">6 Run without</text>
+  <text class="c s" x="153" y="163.1">credentials</text>
+  <path class="e" d="M82 170L224 170" marker-end="url(#ch14-steps-execute-a)"/>
+  <rect x="234.42" y="183.5" width="129.16" height="35" fill="#FFFFFF"/>
+  <text class="c s" x="299" y="197.1">7 Request,</text>
+  <text class="c s" x="299" y="214.1">approval reference</text>
+  <path class="e" d="M228 221L370 221" marker-end="url(#ch14-steps-execute-a)"/>
+  <rect x="380.808" y="236" width="120.385" height="18" fill="#FFFFFF"/>
+  <text class="c s" x="441" y="249.6">7 Delegated token</text>
+  <path class="e" d="M374 255L508 255" marker-end="url(#ch14-steps-execute-a)"/>
+  <rect x="380.808" y="270" width="120.385" height="18" fill="#FFFFFF"/>
+  <text class="c s" x="441" y="283.6">Result or unknown</text>
+  <path class="e er d" d="M508 289L374 289" marker-end="url(#ch14-steps-execute-ar)"/>
+  <rect x="262.012" y="304" width="73.975" height="18" fill="#FFFFFF"/>
+  <text class="c s" x="299" y="317.6">Raw result</text>
+  <path class="e er d" d="M370 323L228 323" marker-end="url(#ch14-steps-execute-ar)"/>
+  <rect x="94.7575" y="338" width="116.485" height="18" fill="#FFFFFF"/>
+  <text class="c s" x="153" y="351.6">Untrusted result</text>
+  <path class="e er d" d="M224 357L82 357" marker-end="url(#ch14-steps-execute-ar)"/>
+  <rect class="b" x="14" y="371" width="538" height="30" rx="5"/>
+  <text class="c t" x="283" y="390.8">On timeout, check operation status first. If unknown, do not retry blindly</text>
+  <rect x="192.04" y="416" width="213.92" height="18" fill="#FFFFFF"/>
+  <text class="c s" x="299" y="429.6">8 Raw result and locked contract</text>
+  <path class="e er" d="M82 435L648 435" marker-end="url(#ch14-steps-execute-ar)"/>
+  <rect x="219.145" y="450" width="159.71" height="18" fill="#FFFFFF"/>
+  <text class="c s" x="299" y="463.6">Contract-defined fields</text>
+  <path class="e er d" d="M648 469L82 469" marker-end="url(#ch14-steps-execute-ar)"/>
+  <rect class="b" x="14" y="483" width="312" height="49" rx="5"/>
+  <text class="c t" x="170" y="502.8">9 Validate types, inherit provenance</text>
+  <text class="c t" x="170" y="521.8">Store values, verify side effects</text>
+  <path class="e er" d="M326 508L396 508" marker-end="url(#ch14-steps-execute-ar)"/>
+  <rect x="333.267" y="488" width="31.465" height="18" fill="#FFFFFF"/>
+  <text class="c s" x="349" y="501.6">Fail</text>
+  <rect class="x" x="396" y="483" width="310" height="49" rx="6"/>
+  <text class="c s" x="551" y="502.8">Drop invalid fields. Alert if side effects</text>
+  <text class="c s" x="551" y="521.8">differ from the approved arguments</text>
+</svg>

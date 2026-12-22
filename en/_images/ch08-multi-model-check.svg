@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 178" width="720" height="178" role="img" aria-labelledby="ch08-multi-model-check-t ch08-multi-model-check-d" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" fill="#161616">
+<title id="ch08-multi-model-check-t">The multi-model validation pattern</title>
+<desc id="ch08-multi-model-check-d">An independent safety model checks the user input first. Input that passes goes to the primary LLM. The safety model then checks the output, which is returned if it passes. Content that fails either check is rejected or modified.</desc>
+<defs><marker id="ch08-multi-model-check-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5z" fill="#8D8D8D"/></marker><marker id="ch08-multi-model-check-r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5z" fill="#FA4D56"/></marker></defs>
+<rect width="720" height="178" fill="#FFFFFF"/>
+<rect x="10" y="20" width="80" height="48" rx="24" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="50" y="40.5" text-anchor="middle">User</text>
+<text x="50" y="57.5" text-anchor="middle">input</text>
+<path d="M142 12H250L266 44L250 76H142L126 44Z" fill="#EDF5FF" stroke="#4589FF" stroke-width="1"/>
+<text x="196" y="39.5" text-anchor="middle">Safety model</text>
+<text x="196" y="58.5" text-anchor="middle">checks input</text>
+<rect x="316" y="20" width="88" height="48" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="360" y="40.5" text-anchor="middle">Primary</text>
+<text x="360" y="57.5" text-anchor="middle">LLM</text>
+<path d="M456 12H564L580 44L564 76H456L440 44Z" fill="#EDF5FF" stroke="#4589FF" stroke-width="1"/>
+<text x="510" y="39.5" text-anchor="middle">Safety model</text>
+<text x="510" y="58.5" text-anchor="middle">checks output</text>
+<rect x="630" y="20" width="80" height="48" rx="24" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="670" y="40.5" text-anchor="middle">Return</text>
+<text x="670" y="57.5" text-anchor="middle">output</text>
+<path d="M90 44L125 44" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch08-multi-model-check-a)"/>
+<path d="M266 44L315 44" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch08-multi-model-check-a)"/>
+<path d="M404 44L439 44" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch08-multi-model-check-a)"/>
+<path d="M580 44L629 44" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch08-multi-model-check-a)"/>
+<text x="290" y="36.5" font-size="12.5" text-anchor="middle" fill="#393939">Pass</text>
+<text x="604" y="36.5" font-size="12.5" text-anchor="middle" fill="#393939">Pass</text>
+<rect x="126" y="128" width="454" height="38" rx="19" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="353" y="152" text-anchor="middle">Reject or modify</text>
+<path d="M196 76L196 127" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch08-multi-model-check-a)"/>
+<text x="204" y="106.5" font-size="12.5" fill="#393939">Fail</text>
+<path d="M510 76L510 127" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch08-multi-model-check-a)"/>
+<text x="518" y="106.5" font-size="12.5" fill="#393939">Fail</text>
+</svg>

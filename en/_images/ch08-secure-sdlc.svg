@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 330" width="720" height="330" role="img" aria-labelledby="ch08-secure-sdlc-t ch08-secure-sdlc-d" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" fill="#161616">
+<title id="ch08-secure-sdlc-t">Security activities and evidence in each phase of the secure development lifecycle</title>
+<desc id="ch08-secure-sdlc-d">Seven phases with their activities and evidence. Requirements: security requirements, with acceptance criteria. Design: threat modeling, with threats and controls. Development: secure coding, with code review and scans. Testing: security testing, with repeatable test results. Deployment: secure deployment, with production configuration checks. Operations: security operations, with monitoring and response records. Retirement: credential and data cleanup, with revocation and deletion records. Vulnerability reports and incident reviews from operations trigger improvements, and the regression cases stay in the test suite.</desc>
+<defs><marker id="ch08-secure-sdlc-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5z" fill="#8D8D8D"/></marker><marker id="ch08-secure-sdlc-r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.5L10 5L0 9.5z" fill="#FA4D56"/></marker></defs>
+<rect width="720" height="330" fill="#FFFFFF"/>
+<text x="10" y="18" font-size="12.5" fill="#525252">Phase</text>
+<text x="10" y="92" font-size="12.5" fill="#525252">Security activity</text>
+<text x="10" y="180" font-size="12.5" fill="#525252">Evidence that can be checked</text>
+<path d="M10.0 28H95.0L107.0 47L95.0 66H10.0Z" fill="#FFFFFF" stroke="#A8A8A8"/>
+<text x="55.5" y="51.5" font-size="12" font-weight="600" text-anchor="middle">Requirements</text>
+<rect x="10" y="102" width="91" height="54" rx="6" fill="#EDF5FF" stroke="#4589FF" stroke-width="1"/>
+<text x="55.5" y="125.5" font-size="12.5" text-anchor="middle">Security</text>
+<text x="55.5" y="142.5" font-size="12.5" text-anchor="middle">requirements</text>
+<rect x="10" y="190" width="91" height="54" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="55.5" y="213.5" font-size="12.5" text-anchor="middle">Acceptance</text>
+<text x="55.5" y="230.5" font-size="12.5" text-anchor="middle">criteria</text>
+<path d="M110.8 28H195.8L207.8 47L195.8 66H110.8L120.8 47Z" fill="#FFFFFF" stroke="#A8A8A8"/>
+<text x="160.333" y="51.5" font-size="12" font-weight="600" text-anchor="middle">Design</text>
+<rect x="110.833" y="102" width="91" height="54" rx="6" fill="#EDF5FF" stroke="#4589FF" stroke-width="1"/>
+<text x="156.333" y="125.5" font-size="12.5" text-anchor="middle">Threat</text>
+<text x="156.333" y="142.5" font-size="12.5" text-anchor="middle">modeling</text>
+<rect x="110.833" y="190" width="91" height="54" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="156.333" y="213.5" font-size="12.5" text-anchor="middle">Threats</text>
+<text x="156.333" y="230.5" font-size="12.5" text-anchor="middle">and controls</text>
+<path d="M211.7 28H296.7L308.7 47L296.7 66H211.7L221.7 47Z" fill="#FFFFFF" stroke="#A8A8A8"/>
+<text x="261.167" y="51.5" font-size="12" font-weight="600" text-anchor="middle">Development</text>
+<rect x="211.667" y="102" width="91" height="54" rx="6" fill="#EDF5FF" stroke="#4589FF" stroke-width="1"/>
+<text x="257.167" y="125.5" font-size="12.5" text-anchor="middle">Secure</text>
+<text x="257.167" y="142.5" font-size="12.5" text-anchor="middle">coding</text>
+<rect x="211.667" y="190" width="91" height="54" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="257.167" y="213.5" font-size="12.5" text-anchor="middle">Review and</text>
+<text x="257.167" y="230.5" font-size="12.5" text-anchor="middle">scan results</text>
+<path d="M312.5 28H397.5L409.5 47L397.5 66H312.5L322.5 47Z" fill="#FFFFFF" stroke="#A8A8A8"/>
+<text x="362" y="51.5" font-size="12" font-weight="600" text-anchor="middle">Testing</text>
+<rect x="312.5" y="102" width="91" height="54" rx="6" fill="#EDF5FF" stroke="#4589FF" stroke-width="1"/>
+<text x="358" y="125.5" font-size="12.5" text-anchor="middle">Security</text>
+<text x="358" y="142.5" font-size="12.5" text-anchor="middle">testing</text>
+<rect x="312.5" y="190" width="91" height="54" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="358" y="213.5" font-size="12.5" text-anchor="middle">Repeatable</text>
+<text x="358" y="230.5" font-size="12.5" text-anchor="middle">test results</text>
+<path d="M413.3 28H498.3L510.3 47L498.3 66H413.3L423.3 47Z" fill="#FFFFFF" stroke="#A8A8A8"/>
+<text x="462.833" y="51.5" font-size="12" font-weight="600" text-anchor="middle">Deployment</text>
+<rect x="413.333" y="102" width="91" height="54" rx="6" fill="#EDF5FF" stroke="#4589FF" stroke-width="1"/>
+<text x="458.833" y="125.5" font-size="12.5" text-anchor="middle">Secure</text>
+<text x="458.833" y="142.5" font-size="12.5" text-anchor="middle">deployment</text>
+<rect x="413.333" y="190" width="91" height="54" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="458.833" y="213.5" font-size="12.5" text-anchor="middle">Production</text>
+<text x="458.833" y="230.5" font-size="12.5" text-anchor="middle">config checks</text>
+<path d="M514.2 28H599.2L611.2 47L599.2 66H514.2L524.2 47Z" fill="#FFFFFF" stroke="#A8A8A8"/>
+<text x="563.667" y="51.5" font-size="12" font-weight="600" text-anchor="middle">Operations</text>
+<rect x="514.167" y="102" width="91" height="54" rx="6" fill="#EDF5FF" stroke="#4589FF" stroke-width="1"/>
+<text x="559.667" y="125.5" font-size="12.5" text-anchor="middle">Security</text>
+<text x="559.667" y="142.5" font-size="12.5" text-anchor="middle">operations</text>
+<rect x="514.167" y="190" width="91" height="54" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="559.667" y="213.5" font-size="12.5" text-anchor="middle">Monitoring,</text>
+<text x="559.667" y="230.5" font-size="12.5" text-anchor="middle">response logs</text>
+<path d="M615.0 28H700.0L712.0 47L700.0 66H615.0L625.0 47Z" fill="#FFFFFF" stroke="#A8A8A8"/>
+<text x="664.5" y="51.5" font-size="12" font-weight="600" text-anchor="middle">Retirement</text>
+<rect x="615" y="102" width="91" height="54" rx="6" fill="#EDF5FF" stroke="#4589FF" stroke-width="1"/>
+<text x="660.5" y="125.5" font-size="12.5" text-anchor="middle">Credential,</text>
+<text x="660.5" y="142.5" font-size="12.5" text-anchor="middle">data cleanup</text>
+<rect x="615" y="190" width="91" height="54" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="660.5" y="213.5" font-size="12.5" text-anchor="middle">Revocation,</text>
+<text x="660.5" y="230.5" font-size="12.5" text-anchor="middle">deletion logs</text>
+<path d="M559.667 244L559.667 268Q559.667 276 551.667 276L366 276Q358 276 358 268L358 245" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#ch08-secure-sdlc-a)"/>
+<text x="458.833" y="298" font-size="12.5" text-anchor="middle" fill="#393939">Vulnerability reports and incident reviews trigger improvements</text>
+<text x="458.833" y="316" font-size="12.5" text-anchor="middle" fill="#393939">Regression cases stay in the test suite</text>
+</svg>
