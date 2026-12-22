@@ -56,7 +56,7 @@ Returning an existing `RESERVED`, `UNKNOWN`, or terminal state reports only the 
 
 ## Verifying That the Acceptance Tests Can Fail
 
-The tests first establish acceptance criteria for the intended behavior. Before reservation is implemented, it returns `UNIMPLEMENTED`, which differs from the expected `RESERVED`, so the test fails. Once reservation is implemented, the tests cover concurrent connections, replays, argument changes, user and recipient scope, expiration, amount types, state persistence, and terminal-state boundaries.
+The tests first check the correct implementation, covering concurrent connections, replays, argument changes, user and recipient scope, expiration, amount types, state persistence, and terminal-state boundaries.
 
 The mutation tests load controlled copies of the local source and run the same acceptance checks against real temporary databases. They do not substitute function return values.
 

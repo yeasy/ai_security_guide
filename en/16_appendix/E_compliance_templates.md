@@ -558,8 +558,8 @@ Regulators (as required by applicable laws and regulations):
   - EU, AI Act Article 73: Providers report serious incidents involving high-risk AI systems no later than 15 days after becoming aware of them,
     10 days in the event of a death, and 2 days for a widespread infringement or a serious and irreversible disruption of critical infrastructure.
   - US: For critical safety incidents involving frontier models, 15 days under California SB 53 and 72 hours in New York and Illinois
-    (from January 1, 2027), or 24 hours in all three where there is an imminent risk of death or serious injury. In California and New York, that
-    24-hour notice goes to a law enforcement or public safety authority. State and industry rules govern data breach notices separately.
+    (from January 1, 2027). In all three, an imminent risk of death or serious injury requires notice within 24 hours to an appropriate
+    authority, such as a law enforcement or public safety agency. State and industry rules govern data breach notices separately.
   - China: For cybersecurity incidents rated “relatively major” or above, 1 hour for critical information infrastructure, 2 hours for central Party and state organs,
     and 4 hours for other network operators, with a summary report within 30 days after handling ends. The Personal Information Protection Law governs notices of personal information leaks separately.
 
