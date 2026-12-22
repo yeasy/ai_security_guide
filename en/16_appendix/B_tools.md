@@ -26,7 +26,7 @@ This index covers open-source projects, research prototypes, cloud services, and
 
 | Tool | Description | Status | Link |
 |----------|------|------|------|
-| NeMo Guardrails | NVIDIA’s programmable guardrail framework. It uses Colang to define five types of guardrails for input, retrieval, dialogue, execution, and output. | Actively maintained. Colang 2.0 remains in beta. | [NVIDIA-NeMo/Guardrails](https://github.com/NVIDIA-NeMo/Guardrails) |
+| NeMo Guardrails | NVIDIA’s programmable guardrail framework. It uses Colang to define five types of guardrails for input, retrieval, dialogue, execution, and output. | Actively maintained. The Colang runtimes are deprecated as of 0.25.0. | [NVIDIA-NeMo/Guardrails](https://github.com/NVIDIA-NeMo/Guardrails) |
 | Guardrails AI | Framework for input/output validation and structured data validation | Actively maintained. The project announced that hosted remote inference would end on August 25, 2026, and moved validators to PyPI packages. | [guardrails-ai/guardrails](https://github.com/guardrails-ai/guardrails) |
 | LlamaFirewall (Meta) | Guardrail framework that orchestrates Prompt Guard 2, AlignmentCheck (audits agent reasoning and action sequences), and CodeShield (statically analyzes generated code) | MIT license for the framework, Llama license for model weights | [meta-llama/PurpleLlama](https://github.com/meta-llama/PurpleLlama) |
 | Invariant Guardrails | Rule-based agent guardrails that intercept tool calls through an MCP or LLM proxy. Rules can express flows across calls. | Updates to the open-source repository stopped after Snyk acquired the company. The hosted Explorer has shut down. | [Invariant Labs](https://invariantlabs.ai/) |

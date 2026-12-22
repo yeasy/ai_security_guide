@@ -26,7 +26,7 @@
 
 | 工具名称 | 描述 | 状态 | 链接 |
 |----------|------|------|------|
-| NeMo Guardrails | NVIDIA 的可编程护栏框架，用 Colang 定义输入、检索、对话、执行、输出五类护栏 | 活跃维护；Colang 2.0 仍为测试版 | [NVIDIA-NeMo/Guardrails](https://github.com/NVIDIA-NeMo/Guardrails) |
+| NeMo Guardrails | NVIDIA 的可编程护栏框架，用 Colang 定义输入、检索、对话、执行、输出五类护栏 | 活跃维护；Colang 运行时自 0.25.0 版起弃用 | [NVIDIA-NeMo/Guardrails](https://github.com/NVIDIA-NeMo/Guardrails) |
 | Guardrails AI | 输入/输出校验与结构化验证框架 | 活跃维护；项目宣布于 2026 年 8 月 25 日停止托管的远程推理，验证器改为 PyPI 包 | [guardrails-ai/guardrails](https://github.com/guardrails-ai/guardrails) |
 | LlamaFirewall（Meta） | 编排 Prompt Guard 2、AlignmentCheck（审计智能体推理与动作序列）与 CodeShield（生成代码静态分析）的护栏框架 | 框架 MIT，模型权重走 Llama 许可 | [meta-llama/PurpleLlama](https://github.com/meta-llama/PurpleLlama) |
 | Invariant Guardrails | 规则式智能体护栏，以 MCP 或 LLM 代理方式拦截工具调用，规则可表达跨调用的流 | 公司被 Snyk 收购后开源仓库停更，托管的 Explorer 已关停 | [Invariant Labs](https://invariantlabs.ai/) |
