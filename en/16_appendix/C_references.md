@@ -80,11 +80,11 @@ This appendix lists the principal sources consulted in writing this book.
 
 ### Surveys and Reports
 
-27. Tsinghua University AIR Team. *Survey Work on LLM Security*. Institute for AI Industry Research, Tsinghua University.
+27. Cui T., Wang Y., Fu C., et al. (2024). *Risk Taxonomy, Mitigation, and Assessment Benchmarks of Large Language Model Systems*. [arXiv:2401.05778](https://arxiv.org/abs/2401.05778) (survey by Zhongguancun Laboratory, Tsinghua University, and other institutions)
 
 28. Alibaba Cloud, China Academy of Information and Communications Technology, et al. (2024). *Foundation Model Security Research Report (2024)*. [Repost on secrss.com](https://www.secrss.com/articles/70528)
 
-29. National AI Standardization Coordination Group. *Documents on AI Security Standards*. [National Public Service Platform for Standards Information](https://std.samr.gov.cn/)
+29. State Administration for Market Regulation and Standardization Administration of China. (2025). *GB/T 45654-2025: Cybersecurity Technology—Basic Security Requirements for Generative Artificial Intelligence Service*. [National Standards Full-Text Disclosure System](https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=F67D3F376E0A0A0FF5317FB36B32A30A)
 
 **Chinese-Language Academic Resources**
 Readers should consult Chinese-language academic databases such as the China National Knowledge Infrastructure (CNKI) and Wanfang Data for the latest research papers and industry reports on LLM security.

@@ -80,11 +80,11 @@
 
 ### 综述与报告
 
-27. 清华大学 AIR 团队. *LLM 安全综述相关工作*. 清华大学智能产业研究院.
+27. Cui T., Wang Y., Fu C., et al. (2024). *Risk Taxonomy, Mitigation, and Assessment Benchmarks of Large Language Model Systems*. [arXiv:2401.05778](https://arxiv.org/abs/2401.05778)（中关村实验室、清华大学等机构合作的综述）
 
 28. 阿里云、中国信息通信研究院等. (2024). *大模型安全研究报告（2024 年）*. [安全内参转载](https://www.secrss.com/articles/70528)
 
-29. 国家人工智能标准化总体组. *AI 安全标准相关文件*. [全国标准信息公共服务平台](https://std.samr.gov.cn/)
+29. 国家市场监督管理总局、国家标准化管理委员会. (2025). *GB/T 45654-2025 网络安全技术 生成式人工智能服务安全基本要求*. [国家标准全文公开系统](https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=F67D3F376E0A0A0FF5317FB36B32A30A)
 
 **中文学术资源**：
 读者应当查阅 CNKI（中国知网）、万方数据等中文学术数据库，获取最新的 LLM 安全相关研究论文和行业报告。
