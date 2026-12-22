@@ -137,7 +137,9 @@ class ToolCallGuardTests(unittest.TestCase):
         for ns in self.each():
             build = lambda verdict: ns["ToolCallGuard"](ns["guard"].tools, lambda value: verdict)
             ok, bad = {"order_id": "ORD-000001"}, {"order_id": "x"}
-            self.assertEqual(build(True).check("query_order", ok)[0], "confirm")
+            self.assertEqual(build(False).check("query_order", ok)[0], "allow")
+            for verdict in (True, None, "", 0):  # Only an explicit False means no hit.
+                self.assertEqual(build(verdict).check("query_order", ok)[0], "confirm")
             for verdict in (True, False):
                 self.assertEqual(build(verdict).check("query_order", bad)[0], "deny")
 

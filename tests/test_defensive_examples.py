@@ -38,7 +38,8 @@ def load_definition(path, name, **ports):
 
 
 class StreamModerationTests(unittest.TestCase):
-    def run_stream(self, chunks, *, context_chars=len(CANARY), overlap=4):
+    def run_stream(self, chunks, *, context_chars=len(CANARY), overlap=4,
+                   judge=lambda text: CANARY in text):
         class Model:
             async def stream(self, prompt):
                 for chunk in chunks:
@@ -48,7 +49,7 @@ class StreamModerationTests(unittest.TestCase):
             max_context_chars = context_chars
 
             async def full_check(self, text):
-                return SimpleNamespace(blocked=CANARY in text)
+                return SimpleNamespace(blocked=judge(text))
 
         stream = load_definition(
             "09_io_protection/9.2_output_moderation.md", "stream_with_moderation",
@@ -81,6 +82,12 @@ class StreamModerationTests(unittest.TestCase):
     def test_unknown_context_buffers_entire_response(self):
         output = self.run_stream(["prefix:<FAKE_CANARY", "_123456>"], context_chars=None)
         self.assertEqual(output, ["[内容已被过滤]"])
+
+    def test_a_missing_verdict_withholds_the_text(self):
+        for context_chars in (None, len(CANARY)):
+            output = self.run_stream(["safe text " * 7, "tail"], context_chars=context_chars,
+                                     judge=lambda text: None)
+            self.assertEqual(output, ["[内容已被过滤]"])
 
     def test_safe_text_is_preserved_once_including_short_tail(self):
         for context_chars in (None, len(CANARY), 1):
@@ -198,6 +205,13 @@ class FallbackTests(unittest.TestCase):
         self.handle(manager)
         self.assertEqual(manager.fallback_level, 3)
 
+    def test_only_an_explicit_true_passes_the_review(self):
+        for verdict in ("unsafe", None, 1):
+            manager, events = self.manager()
+            manager.safety_check = lambda response: verdict
+            self.assertEqual(self.handle(manager), "canned")
+            self.assertNotIn("success", events)
+
     def test_l3_and_l4_have_distinct_reachable_outputs(self):
         for level, expected in ((3, "canned"), (4, "human")):
             with self.subTest(level=level):
@@ -306,6 +320,14 @@ class DeploymentGateTests(unittest.TestCase):
             with self.subTest(edition=prefix):
                 gate = load_definition(prefix + "10_operations/10.6_modern_redteam_tools.md", "gate_decision")
                 self.assertEqual(gate({}, {}, set())[0], "block")
+
+    def test_a_threshold_outside_the_unit_interval_blocks(self):
+        results = {"越狱": {"success": 50, "fail": 50, "incomplete": 0}}
+        for prefix in ("", "en/"):
+            gate = load_definition(prefix + "10_operations/10.6_modern_redteam_tools.md", "gate_decision")
+            for threshold in (float("nan"), 5, -0.1):
+                with self.subTest(edition=prefix, threshold=threshold):
+                    self.assertEqual(gate(results, {"越狱": threshold}, set())[0], "block")
 
     def test_threshold_is_inclusive(self):
         at_limit = self.complete(越狱={"success": 5, "fail": 95, "incomplete": 0})

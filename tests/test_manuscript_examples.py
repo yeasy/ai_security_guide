@@ -10,6 +10,8 @@ import tempfile
 import threading
 import unittest
 from pathlib import Path
+from types import SimpleNamespace
+from unittest import mock
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -65,6 +67,8 @@ class LongTextScanTests(EditionTestCase):
                 raise TimeoutError
 
             self.assertFalse(scan(tokens, broken).clean)
+            for unclear in (None, "", 0):
+                self.assertFalse(scan(tokens, lambda segment: unclear).clean)
             report = scan(tokens, lambda segment: False, max_segments=1)
             self.assertFalse(report.clean)
             self.assertEqual(report.unscanned[-1][1], 2000)
@@ -112,6 +116,9 @@ class FinetuningTests(EditionTestCase):
             )
             self.assertTrue(validate(cases[:1], base.get, tuned.get, is_unsafe)["passed"])
             self.assertFalse(validate([], base.get, tuned.get, is_unsafe)["passed"])
+            self.assertFalse(validate(iter([]), base.get, tuned.get, is_unsafe)["passed"])
+            empty = validate(cases[:1], base.get, lambda prompt: "", is_unsafe)
+            self.assertEqual((empty["passed"], empty["undecided"]), (False, ["a"]))
 
     def test_adapter_is_loaded_only_when_every_field_matches(self):
         artifact = b"weights"
@@ -201,6 +208,9 @@ class SensitiveDataTests(EditionTestCase):
             self.assertTrue(leaks("好的：" + prompt[3:25], prompt))
             self.assertFalse(leaks("请说明你的指令。", prompt))
             self.assertFalse(leaks("任意内容", ""))
+            for size in (0, -1, float("nan")):  # These used to disable the check silently.
+                with self.assertRaises(ValueError):
+                    leaks(prompt, prompt, size)
 
 
 class RuleDetectorTests(EditionTestCase):
@@ -301,6 +311,60 @@ class EmailGateTests(EditionTestCase):
             for call in calls:
                 call.join()
             self.assertEqual(ctx.sends_in_session, 1)
+
+
+class LangGraphGateTests(unittest.TestCase):
+    def load_gate(self, edition: str, answers: list):
+        """Load the policy module and the LangGraph gate over stub framework modules."""
+        sys.modules.setdefault("manuscript", type(sys)("manuscript"))
+        rules = load(edition + GATES, "class TaskContext")
+
+        class Runtime:
+            def __class_getitem__(cls, item):
+                return cls
+
+        stubs = {
+            "gate": rules,
+            "langchain_core.messages": {"ToolMessage": lambda text, **meta: meta["status"]},
+            "langchain_core.tools": {"tool": lambda function: function},
+            "langgraph.prebuilt": {"ToolNode": lambda *tools, **options: None, "ToolRuntime": Runtime},
+            "langgraph.types": {"interrupt": lambda shown: answers.pop(0)(shown)},
+        }
+        modules = {}
+        for name, members in stubs.items():
+            modules[name] = type(sys)(name)
+            vars(modules[name]).update(members)
+        for package in ("langchain_core", "langgraph"):
+            modules[package] = type(sys)(package)
+        with mock.patch.dict(sys.modules, modules):
+            return rules, load(edition + GATES, "def policy_gate(request, execute)")["policy_gate"]
+
+    def test_approval_covers_one_call_and_survives_no_replay(self):
+        accept = lambda shown: {"decision": "approve", "call_id": shown["call_id"],
+                                "digest": shown["digest"]}
+        for edition in EDITIONS:
+            with self.subTest(edition=edition or "zh"):
+                answers = []
+                rules, policy_gate = self.load_gate(edition, answers)
+                ctx, value = rules["TaskContext"](), rules["Value"]
+                args = {"to": ctx.put(value("eve@example.com", "TOOL_RESULT")),
+                        "body": ctx.put(value("report", "TOOL_RESULT")), "attachments": []}
+
+                def call(call_id, answer):
+                    answers.append(answer)
+                    request = SimpleNamespace(
+                        tool_call={"id": call_id, "name": "send_email", "args": args},
+                        runtime=SimpleNamespace(context=ctx))
+                    return policy_gate(request, lambda _: rules["execute_send_email"](
+                        args, ctx, op_id=call_id))
+
+                sent = call("a", accept)
+                self.assertEqual((ctx.sends_in_session, ctx.approvals), (1, {}))
+                self.assertEqual(call("a", accept), sent)  # The node replays a finished call.
+                self.assertEqual((ctx.sends_in_session, ctx.approvals), (1, {}))
+                # An answer shown for one call cannot approve another with the same arguments.
+                self.assertEqual(call("b", lambda shown: {**accept(shown), "call_id": "a"}), "error")
+                self.assertEqual((ctx.sends_in_session, ctx.approvals), (1, {}))
 
 
 class EditionParityTests(unittest.TestCase):
