@@ -1,17 +1,17 @@
 # Chapter 14 Agent Security in Practice
 
-Test security controls across complete tasks. How does repository content influence commands? Can the model bypass oversight? Can authorization be bound to the arguments actually used at execution time? Does a failure leave records that can be verified? This chapter examines these questions using specific systems and test scenarios.
+Security designs have to be verified across complete tasks. Can repository content turn into commands? Can the model bypass oversight? Is authorization bound to the arguments actually used at execution time? Does a failure leave records that can be verified? This chapter examines these questions using specific systems and test scenarios.
 
 ## Learning Objectives
 
 After reading this chapter, you should be able to:
 
-1. Model threats, separate capabilities, and design data flow policies for an email and document assistant. Test the design against attack chains and document residual risks and costs.
-2. Trace a request through policy checks, human confirmation, credential attachment, and stop conditions. Use a comprehensive security checklist to review each component’s responsibilities.
-3. Explain why coding agents have all three properties by default and describe how to harden repository content, configuration files, generated code, distribution channels, and continuous integration.
-4. Select required controls, tool combinations, rollout sequences, and acceptance tests for scenarios involving RAG knowledge assistants, customer support, browsers, MCP services, and multi-agent systems.
-5. Check that payment authorization binds to the actual execution arguments and verify execution limits as budgets and system state change.
-6. Distinguish the questions that covert sabotage and misalignment evaluations address. Explain which guarantees system prompts and monitoring of model reasoning cannot provide on their own.
+1. Separate capabilities and design data flow policies for an email and document assistant, retest the design against each attack chain, and list the residual risks and costs.
+2. Trace a request through the twelve steps and identify which component is responsible for policy checks, human confirmation, credential attachment, and stop decisions.
+3. Decide when a coding agent may skip confirmation and who should determine whether tests pass.
+4. Choose the mandatory Phase 1 controls for a business scenario, and distinguish deterministic tests that must all pass from attack success rates, which only establish frequency.
+5. Explain what payment mandates can prove and why cumulative budgets still need a trusted ledger.
+6. Explain what system prompts and monitoring of model reasoning each cannot guarantee.
 
 ## Reading Path
 

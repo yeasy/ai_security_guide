@@ -29,6 +29,7 @@
       .ra-note { font: 500 11.5px Arial, sans-serif; fill: #34495e; }
       .ra-noteb { font: 700 11.5px Arial, sans-serif; fill: #1f2a33; }
       .ra-sw { fill: #ffffff; stroke-width: 2.2; }
+      .ra-sw.ra-f-untrusted { fill: #fff3e0; }
     </style>
     <marker id="ra-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#5f7184" /></marker>
     <marker id="ra-arrow-g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#8a99a8" /></marker>
@@ -175,13 +176,13 @@
   <text class="ra-note" x="87" y="674">Denials at 4 or 5 and stop requests at 3 go to step 10 for logging and a decision.</text>
   <text class="ra-noteb" x="15" y="696">Retries</text>
   <text class="ra-note" x="87" y="696">Retry only availability failures with the same operation ID and valid approval. Never retry a denial automatically.</text>
-  <rect class="ra-sw ra-z-enforce" x="15" y="714" width="20" height="12" rx="3" /><text class="ra-note" x="41" y="724">Fixed logic</text>
-  <rect class="ra-sw ra-z-model" x="135" y="714" width="20" height="12" rx="3" /><text class="ra-note" x="161" y="724">Untrusted output</text>
-  <rect class="ra-sw ra-z-model ra-f-untrusted" x="279" y="714" width="20" height="12" rx="3" /><text class="ra-note" x="305" y="724">Untrusted inputs</text>
-  <rect class="ra-sw ra-z-data" x="399" y="714" width="20" height="12" rx="3" /><text class="ra-note" x="425" y="724">Data and state</text>
-  <rect class="ra-sw ra-z-untrusted" x="15" y="736" width="20" height="12" rx="3" /><text class="ra-note" x="41" y="746">Peer</text>
-  <rect class="ra-sw ra-z-user" x="83" y="736" width="20" height="12" rx="3" /><text class="ra-note" x="109" y="746">User</text>
-  <path class="ra-line-o" d="M 139 742 L 169 742" /><text class="ra-note" x="175" y="746">Untrusted</text>
-  <path class="ra-dash" d="M 251 742 L 281 742" /><text class="ra-note" x="287" y="746">State or data dependency</text>
+  <rect class="ra-sw ra-z-enforce" x="15" y="714" width="20" height="12" rx="3" /><text class="ra-note" x="41" y="724">Code</text>
+  <rect class="ra-sw ra-z-model" x="135" y="714" width="20" height="12" rx="3" /><text class="ra-note" x="161" y="724">Model (untrusted)</text>
+  <rect class="ra-sw ra-z-model ra-f-untrusted" x="279" y="714" width="20" height="12" rx="3" /><text class="ra-note" x="305" y="724">Reads untrusted content</text>
+  <rect class="ra-sw ra-z-data" x="441" y="714" width="20" height="12" rx="3" /><text class="ra-note" x="467" y="724">Data and state</text>
+  <rect class="ra-sw ra-z-untrusted" x="15" y="736" width="20" height="12" rx="3" /><text class="ra-note" x="41" y="746">External</text>
+  <rect class="ra-sw ra-z-user" x="99" y="736" width="20" height="12" rx="3" /><text class="ra-note" x="125" y="746">People</text>
+  <path class="ra-line-o" d="M 177 742 L 207 742" /><text class="ra-note" x="213" y="746">Untrusted content</text>
+  <path class="ra-dash" d="M 319 742 L 349 742" /><text class="ra-note" x="355" y="746">State or data dependency</text>
   <text class="ra-note" x="15" y="768" style="fill:#6b7a89">The outline shows scope, not trust. Dashed boxes mark release checks. Memory and sandbox results also go through step 8.</text>
 </svg>

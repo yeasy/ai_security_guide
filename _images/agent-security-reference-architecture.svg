@@ -29,6 +29,7 @@
       .ra-note { font: 500 11.5px 'Microsoft YaHei', 'PingFang SC', sans-serif; fill: #34495e; }
       .ra-noteb { font: 700 11.5px 'Microsoft YaHei', 'PingFang SC', sans-serif; fill: #1f2a33; }
       .ra-sw { fill: #ffffff; stroke-width: 2.2; }
+      .ra-sw.ra-f-untrusted { fill: #fff3e0; }
     </style>
     <marker id="ra-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#5f7184" /></marker>
     <marker id="ra-arrow-g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#8a99a8" /></marker>

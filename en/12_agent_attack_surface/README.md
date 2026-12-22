@@ -1,16 +1,16 @@
 # Chapter 12 The Agent Attack Surface
 
-Untrusted content can come from tool descriptions, skill files, memory, web pages, screens, or messages from other agents. Even a human reviewer may approve an action on the strength of untrusted material. Map the attack surface by tracing how content enters the system, where it persists, and which actions it can trigger. Storing content internally does not make it trustworthy.
+An attacker may have written any of the tool descriptions, skill files, memory entries, web pages, screen text, and peer messages an agent reads, and may even exploit human confirmation to get an action executed. One judgment runs through this chapter: whether content is trustworthy depends on who wrote it and what it was derived from, not on where it is stored. Map the attack surface by checking the boundaries as content enters the system, persists, moves between components, and triggers actions.
 
 ## Learning Objectives
 
 After reading this chapter, you should be able to:
 
-1. Compile a complete inventory of entry points for untrusted content in your system, including tool descriptions, memory, and messages from other agents. Identify sources the system trusts based on where the content is stored rather than who wrote it.
-2. Explain the risks posed by tool descriptions, MCP startup commands, and OAuth tokens, along with the corresponding safeguards. These include pinning description hashes, running local servers in a sandbox, binding tokens to their intended audience, and never passing tokens through.
-3. Identify what to check when installing skills, writing to memory, and sending outbound requests. Check whether the system scans both code and documentation, tracks the provenance of memory entries and controls writes, and routes all outbound requests through a single default-deny proxy.
-4. Distinguish the question a signature can answer, “Who sent this message?”, from the one it cannot, “Can this message be trusted?” Use that distinction to restrict messaging channels and permission delegation between agents.
-5. Explain how approval fatigue and manipulation of human reviewers can weaken human oversight, what a confirmation interface should display, and what each approval should be bound to.
+1. List every entry point for untrusted content in your system and identify the sources it currently trusts based on where the content is stored rather than who wrote it.
+2. Explain the risks posed by tool descriptions, MCP startup commands, and OAuth tokens, along with the corresponding safeguards: pinning description hashes, running local servers in a sandbox, binding tokens to their audience, and never passing them through.
+3. Decide what to check before installing a skill, writing to memory, or sending a request: scans of both code and documentation, provenance and write controls for memory, and whether all outbound traffic goes through a single default-deny proxy.
+4. Distinguish the question a signature can answer, “Who sent this message?”, from the one it cannot, “Can this message be trusted?” Use that distinction to constrain messages and permission delegation between agents.
+5. Explain how approval fatigue and human manipulation weaken human review, what a confirmation interface should display, and what each approval should be bound to.
 
 ## Reading Guide
 

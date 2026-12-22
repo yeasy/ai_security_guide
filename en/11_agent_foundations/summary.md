@@ -1,8 +1,11 @@
 ## Chapter Summary
 
-The model makes requests, and the runtime executes them. An unreliable agent may make mistakes on its own or be manipulated by external content. Both risks require action checks outside the model.
+**The model only makes requests. Any action that could cause harm must first pass a check outside the model.** Whether an error originates in the model or in manipulation by external content, the consequences are the same, and so is the check.
 
-When untrusted content, access to sensitive resources, and external actions coexist, separate these capabilities or require deterministic checks or human confirmation for specific actions. Permission reviews must examine combinations of tools. Audit records must capture the source, call arguments, policy decisions, approvals, and execution results.
+- When untrusted content, sensitive access, and external actions coexist, separate these capabilities or require deterministic validation or human confirmation for specific actions.
+- Permission governance must examine combinations of tools, narrow authorization for each task, and use reversibility to decide when a person must confirm.
+- Audit records must capture sources, call arguments, policy decisions, approvals, and execution results. Without them, no one can determine which input caused an action.
+- For financial transactions, keep private keys and signing decisions independent of the model. Check the amount, recipient, and cumulative limits before signing, and send high-value transactions through multiple human signatures and a timelock. For authorization credentials and trusted budgets, see [14.5](../14_agent_practice/14.5_payment_security.md).
 
 The CAS principle in [11.5](11.5_cas_principle.md) uses the following definitions:
 
@@ -11,8 +14,6 @@ The CAS principle in [11.5](11.5_cas_principle.md) uses the following definition
 - **Security**: The consequences of untrusted content stay within the bounds approved by a trusted authority. That authority is either a set of rules or a person who confirms actions at runtime. Mechanisms outside the model enforce those bounds.
 
 Under these definitions, no system can achieve all three properties. Security and autonomy require rules to authorize all actions, which limits the scope of tasks. Security and generality require human confirmation for some consequences that rules cannot fully specify. Generality and autonomy leave only probabilistic safeguards.
-
-[11.9](11.9_web3_agents.md) uses financial transactions to illustrate the signing boundary. The model proposes a transaction, and an independent signing component checks the amount, recipient, and cumulative limits. For high-value transactions, policy may also require multiple human signatures and a time lock. For details on implementing authorization credentials and trusted budgets, see [14.5](../14_agent_practice/14.5_payment_security.md).
 
 ### Review and Exercises
 

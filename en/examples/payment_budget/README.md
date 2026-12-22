@@ -62,8 +62,9 @@ The mutation tests load controlled copies of the local source and run the same a
 
 - Remove transaction locking and the single commit for the entire operation. Use a synchronization barrier to force both connections to read the balance before either inserts a reservation. Both 60-yuan reservations succeed, and the same concurrency check must reject the result.
 - Remove the primary key on the operation ID and the branch that binds replays to the original arguments. A duplicate row with the same ID is actually inserted, and the budget is charged against the reservation a second time. The same replay check must reject the result.
+- Exclude `SETTLED` from the amounts that count against the budget, then run the entire command in a subprocess. Spent budget is wrongly released, and the command must exit with code 1.
 
-The mutations exist only in the test process’s memory. They do not change the distributed source code. When the full test command reports that the mutation tests passed, it means the acceptance checks caught the faulty versions.
+The mutations exist only in the memory of the test process and its subprocess. They do not change the distributed source code. When the full test command reports that the mutation tests passed, it means the acceptance checks caught the faulty versions.
 
 ## Relationship to AP2 and Limitations
 

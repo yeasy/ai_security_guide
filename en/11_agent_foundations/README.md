@@ -6,12 +6,11 @@ Agents connect models to tools, memory, and the external environment. A single m
 
 After reading this chapter, you should be able to:
 
-- Explain what the model reads and produces in the agent loop, identify the three points where external content enters the context, and locate where execution actually occurs.
-- Distinguish random model errors from manipulation, explain why they have the same consequences and how they differ, and describe why both must pass through the same gate.
+- Identify the three points in the agent loop where external content enters the context, and locate where execution actually occurs.
+- Explain why random model errors and manipulation have the same consequences and must pass through the same gate, and describe how they differ.
 - Examine a given agent for untrusted content [A], sensitive access [B], and external actions [C]. Determine whether an attack chain is possible, how strong the gate must be, and which form of defense could apply.
 - Use the CAS principle to explain which of generality, autonomy, and security must be sacrificed when choosing any two.
-- Plan permission management and audit logging for high-risk actions, including rules for dangerous combinations, levels of human confirmation based on reversibility, and tracing that answers “Which input passage led to which action?”
-- Use financial transactions to explain why signing authority should remain independent of the model and identify pre-execution constraints such as amount, recipient, and cumulative limits.
+- For high-risk actions, including financial transactions, define rules for dangerous combinations, confirmation levels, pre-execution constraints, and audit records that can answer “Which input passage led to which action?”
 
 ## Reading Path
 

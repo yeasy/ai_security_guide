@@ -1,21 +1,18 @@
 # Chapter 13 Agent Security Architecture
 
-An agent’s security architecture must limit the harm a mistaken request can cause. Controls include capability separation, data flow restrictions, execution isolation, outbound checks, and delegated authorization. Model-side detection can reduce the frequency of errors, but it cannot replace these execution boundaries.
+Once a model has been persuaded to make a bad request, only execution boundaries outside the model can limit the damage. A policy check sits between the model and the executor and consults trusted authorization state to deny a call, allow it, or require confirmation. Immediately before acting, the executor verifies that the approval still matches the actual parameters. A sandbox restricts file and network access during execution, an egress gateway limits where data can go, and delegated authorization limits whose identity is used and which resources it can reach.
 
-A tool call begins when the runtime gives the model a task and supporting material. The model returns a tool name and parameters. A policy check consults trusted authorization state and decides whether to deny the call, allow it, or require confirmation. The executor uses the approved parameters to access a restricted resource and returns the result to the runtime. The runtime controls whether the loop continues.
-
-The policy check sits between the model and the executor. Immediately before acting, the executor verifies that the approval still matches the actual parameters. Neither the model nor third-party material can rewrite policy, expand credential scope, or generate a valid approval independently. A sandbox restricts file and network access during execution, and an egress gateway limits where data can go. Together with pre-call checks, these controls form the execution boundary.
+Neither the model nor third-party material can rewrite policy, expand credential scope, or generate a valid approval. Model-side detection only reduces the frequency of errors. It cannot replace these boundaries.
 
 ## Learning Objectives
 
 After reading this chapter, you should be able to:
 
-1. Apply the Rule of Two to determine whether an agent can read untrusted content, access sensitive resources, and take external actions within a single session. Explain which capability to remove and how to enforce that restriction.
-2. Distinguish architectural defenses from probabilistic defenses by asking, “Does the guarantee still hold if an attacker completely controls the model’s output?” Explain the properties guaranteed by dual LLMs, CaMeL, information flow control, and policy-based access control, along with the costs of each approach.
-3. Check whether a sandbox isolates both the file system and the network, verify that credentials remain outside the sandbox, and identify execution paths that bypass it.
+1. Determine whether an agent combines untrusted content, sensitive access, and external actions within a single session. Identify which one to remove and the mechanism that enforces its removal.
+2. Distinguish architectural from probabilistic defenses by asking whether a constraint still holds when an attacker completely controls the model’s output. Explain what dual LLMs, CaMeL, information flow control, and policy-based access control each guarantee and what each costs.
+3. Check whether a sandbox isolates both the file system and the network and whether credentials stay outside it. Identify execution paths that bypass it.
 4. Distinguish among shared service accounts, user impersonation, and explicit delegation. Explain how privileges diminish along a delegation chain and who enforces those limits.
-5. Determine whether each category of security tool provides a deterministic guarantee or merely reduces the frequency of adverse events. Check the limits stated in its documentation.
-6. Apply the same deterministic policy before tool calls in the OpenAI Agents SDK, Claude Agent SDK, LangGraph, or Google ADK, and bind human confirmation to specific parameters.
+5. Apply a deterministic policy before tool calls in an agent framework, bind human confirmation to specific parameters, and identify the gaps in coverage of the tools you choose.
 
 ## Reading Path
 
