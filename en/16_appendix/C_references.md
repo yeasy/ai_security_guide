@@ -6,7 +6,7 @@ This appendix lists the principal sources consulted in writing this book.
 
 1. OWASP. *OWASP Top 10 for LLM Applications (Project Home Page)*. [OWASP](https://genai.owasp.org/)
 
-2. NIST. (2023). *Artificial Intelligence Risk Management Framework (AI RMF 1.0)*. [NIST](https://www.nist.gov/itl/ai-risk-management-framework)
+2. NIST. (2023). *Artificial Intelligence Risk Management Framework (AI RMF 1.0)*. [NIST](https://doi.org/10.6028/NIST.AI.100-1)
 
 3. European Union. (2024). *Regulation (EU) 2024/1689 laying down harmonised rules on artificial intelligence (AI Act)*. [EUR-Lex](https://eur-lex.europa.eu/eli/reg/2024/1689/oj)
 
@@ -16,21 +16,21 @@ This appendix lists the principal sources consulted in writing this book.
 
 ### Safety Alignment
 
-5. Ouyang, L., et al. (2022). *Training language models to follow instructions with human feedback*. NeurIPS 2022.
+5. Ouyang, L., et al. (2022). *Training language models to follow instructions with human feedback*. NeurIPS 2022. [arXiv:2203.02155](https://arxiv.org/abs/2203.02155)
 
-6. Bai, Y., et al. (2022). *Constitutional AI: Harmlessness from AI Feedback*. arXiv preprint.
+6. Bai, Y., et al. (2022). *Constitutional AI: Harmlessness from AI Feedback*. arXiv preprint. [arXiv:2212.08073](https://arxiv.org/abs/2212.08073)
 
-7. Rafailov, R., et al. (2023). *Direct Preference Optimization: Your Language Model is Secretly a Reward Model*. NeurIPS 2023.
+7. Rafailov, R., et al. (2023). *Direct Preference Optimization: Your Language Model is Secretly a Reward Model*. NeurIPS 2023. [arXiv:2305.18290](https://arxiv.org/abs/2305.18290)
 
 ### Attack Techniques
 
-8. Schulhoff, S., Pinto, J., Khan, A., et al. (2023). *Ignore This Title and HackAPrompt: Exposing Systemic Vulnerabilities of LLMs through a Global Scale Prompt Hacking Competition*. EMNLP 2023. [ACL Anthology](https://aclanthology.org/2023.emnlp-main.302/)
+8. Schulhoff, S., Pinto, J., Khan, A., et al. (2023). *Ignore This Title and HackAPrompt: Exposing Systemic Vulnerabilities of LLMs Through a Global Prompt Hacking Competition*. EMNLP 2023. [ACL Anthology](https://aclanthology.org/2023.emnlp-main.302/)
 
-9. Greshake, K., et al. (2023). *Not what you've signed up for: Compromising Real-World LLM-Integrated Applications with Indirect Prompt Injection*. AISec 2023.
+9. Greshake, K., et al. (2023). *Not what you've signed up for: Compromising Real-World LLM-Integrated Applications with Indirect Prompt Injection*. AISec 2023. [arXiv:2302.12173](https://arxiv.org/abs/2302.12173)
 
-10. Zou, A., et al. (2023). *Universal and Transferable Adversarial Attacks on Aligned Language Models*. arXiv preprint.
+10. Zou, A., et al. (2023). *Universal and Transferable Adversarial Attacks on Aligned Language Models*. arXiv preprint. [arXiv:2307.15043](https://arxiv.org/abs/2307.15043)
 
-11. Wei, A., et al. (2023). *Jailbroken: How Does LLM Safety Training Fail?*. NeurIPS 2023.
+11. Wei, A., et al. (2023). *Jailbroken: How Does LLM Safety Training Fail?*. NeurIPS 2023. [arXiv:2307.02483](https://arxiv.org/abs/2307.02483)
 
 ### Defense Techniques
 
@@ -38,43 +38,43 @@ This appendix lists the principal sources consulted in writing this book.
 
 ### Privacy and Data Security
 
-13. Carlini, N., et al. (2021). *Extracting Training Data from Large Language Models*. USENIX Security 2021.
+13. Carlini, N., et al. (2021). *Extracting Training Data from Large Language Models*. USENIX Security 2021. [arXiv:2012.07805](https://arxiv.org/abs/2012.07805)
 
-14. Carlini, N., et al. (2023). *Quantifying Memorization Across Neural Language Models*. ICLR 2023.
+14. Carlini, N., et al. (2023). *Quantifying Memorization Across Neural Language Models*. ICLR 2023. [arXiv:2202.07646](https://arxiv.org/abs/2202.07646)
 
-15. Nasr, M., et al. (2023). *Scalable Extraction of Training Data from (Production) Language Models*. arXiv preprint.
+15. Nasr, M., et al. (2023). *Scalable Extraction of Training Data from (Production) Language Models*. arXiv preprint. [arXiv:2311.17035](https://arxiv.org/abs/2311.17035)
 
 ### Model Security
 
-16. Goldblum, M., et al. (2022). *Dataset Security for Machine Learning: Data Poisoning, Backdoor Attacks, and Defenses*. IEEE TPAMI.
+16. Goldblum, M., et al. (2022). *Dataset Security for Machine Learning: Data Poisoning, Backdoor Attacks, and Defenses*. IEEE TPAMI. [arXiv:2012.10544](https://arxiv.org/abs/2012.10544)
 
-17. Tramèr, F., et al. (2016). *Stealing Machine Learning Models via Prediction APIs*. USENIX Security 2016.
+17. Tramèr, F., et al. (2016). *Stealing Machine Learning Models via Prediction APIs*. USENIX Security 2016. [arXiv:1609.02943](https://arxiv.org/abs/1609.02943)
 
 ## Technical Reports and White Papers
 
-18. OpenAI. (2023). *GPT-4 System Card*. OpenAI Technical Report.
+18. OpenAI. (2023). *GPT-4 System Card*. [OpenAI](https://cdn.openai.com/papers/gpt-4-system-card.pdf)
 
 19. Anthropic. (2023). *Claude's Constitution*. [Anthropic](https://www.anthropic.com/news/claudes-constitution/)
 
 20. Google. (2023). *Secure AI Framework (SAIF)*. [Google Cloud](https://cloud.google.com/use-cases/secure-ai-framework)
 
-21. Microsoft. (2022). *Responsible AI Standard, v2*. [Microsoft](https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/bade/documents/products-and-services/en-us/ai/RAIS-Reference-Guide-v2.pdf)
+21. Microsoft. (2022). *Responsible AI Standard, v2*. [Microsoft](https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/final/en-us/microsoft-brand/documents/Microsoft-Responsible-AI-Standard-General-Requirements.pdf)
 
 ## Books
 
-22. Goodfellow, I., Bengio, Y., & Courville, A. (2016). *Deep Learning*. MIT Press.
+22. Goodfellow, I., Bengio, Y., & Courville, A. (2016). *Deep Learning*. MIT Press. [deeplearningbook.org](https://www.deeplearningbook.org/)
 
 ## Additional Papers
 
-23. Kurakin, A., Goodfellow, I., & Bengio, S. (2017). *Adversarial examples in the physical world*. ICLR Workshop.
+23. Kurakin, A., Goodfellow, I., & Bengio, S. (2017). *Adversarial examples in the physical world*. ICLR Workshop. [arXiv:1607.02533](https://arxiv.org/abs/1607.02533)
 
 ## Industry Reports
 
-24. Gartner. (2025). *Hype Cycle for Artificial Intelligence*.
+24. Khandabattu, H., & Tamersoy, B. / Gartner. (2025). *Hype Cycle for Artificial Intelligence, 2025*. [Gartner](https://www.gartner.com/en/documents/6579402)
 
-25. McKinsey. (2025). *The State of AI in 2025*.
+25. McKinsey. (2025). *The state of AI in 2025: Agents, innovation, and transformation*. [McKinsey](https://www.mckinsey.com/capabilities/quantumblack/our-insights/the-state-of-ai-2025)
 
-26. Stanford HAI. (2025). *Artificial Intelligence Index Report 2025*.
+26. Stanford HAI. (2025). *Artificial Intelligence Index Report 2025*. [Stanford HAI](https://hai.stanford.edu/ai-index/2025-ai-index-report)
 
 ## Chinese-Language Academic References
 
@@ -82,20 +82,20 @@ This appendix lists the principal sources consulted in writing this book.
 
 27. Tsinghua University AIR Team. *Survey Work on LLM Security*. Institute for AI Industry Research, Tsinghua University.
 
-28. China Academy of Information and Communications Technology. (2024). *Foundation Model Security Report*. [CAICT](https://www.caict.ac.cn/)
+28. Alibaba Cloud, China Academy of Information and Communications Technology, et al. (2024). *Foundation Model Security Research Report (2024)*. [Repost on secrss.com](https://www.secrss.com/articles/70528)
 
-29. National AI Standardization Coordination Group. *Documents on AI Security Standards*. [National Public Service Platform for Standards Information](https://www.sac.gov.cn/)
+29. National AI Standardization Coordination Group. *Documents on AI Security Standards*. [National Public Service Platform for Standards Information](https://std.samr.gov.cn/)
 
 **Chinese-Language Academic Resources**
 Readers should consult Chinese-language academic databases such as the China National Knowledge Infrastructure (CNKI) and Wanfang Data for the latest research papers and industry reports on LLM security.
 
 ## Regulations and Policies
 
-30. Cyberspace Administration of China. (2023). *Interim Measures for the Management of Generative Artificial Intelligence Services*.
+30. Cyberspace Administration of China. (2023). *Interim Measures for the Management of Generative Artificial Intelligence Services*. [Cyberspace Administration of China](https://www.cac.gov.cn/2023-07/13/c_1690898327029107.htm)
 
 31. Federal Register. (2023). *Executive Order 14110: Safe, Secure, and Trustworthy Development and Use of Artificial Intelligence* (historical document, later revoked by §2(ggg) of Executive Order 14148 in 2025, [revocation provision](https://www.federalregister.gov/documents/2025/01/28/2025-01901/initial-rescissions-of-harmful-executive-orders-and-actions)). [Federal Register](https://www.federalregister.gov/documents/2023/11/01/2023-24283/safe-secure-and-trustworthy-development-and-use-of-artificial-intelligence)
 
-32. UK AI Safety Institute. (2024). *International Scientific Report on the Safety of Advanced AI*.
+32. UK AI Safety Institute. (2024). *International Scientific Report on the Safety of Advanced AI: Interim Report*. [GOV.UK](https://www.gov.uk/government/publications/international-scientific-report-on-the-safety-of-advanced-ai)
 
 ## Online Resources
 
@@ -103,11 +103,11 @@ Readers should consult Chinese-language academic databases such as the China Nat
 
 34. LangChain. *Security Policy*. [LangChain Docs](https://docs.langchain.com/oss/python/security-policy)
 
-35. OpenAI. *Safety & Alignment*. [OpenAI Safety](https://openai.com/safety)
+35. OpenAI. *Research and releases* (safety and alignment). [OpenAI](https://openai.com/safety-alignment/)
 
 ## Incident Reports and Regulatory Updates
 
-36. OpenAI. (2023). *March 20 ChatGPT outage: Here's what happened*. [OpenAI Research](https://openai.com/research/march-20-chatgpt-outage)
+36. OpenAI. (2023). *March 20 ChatGPT outage: Here's what happened*. [OpenAI](https://openai.com/index/march-20-chatgpt-outage/)
 
 37. The White House. (2025). *Executive Order 14179: Removing Barriers to American Leadership in Artificial Intelligence*. [White House](https://www.whitehouse.gov/presidential-actions/2025/01/removing-barriers-to-american-leadership-in-artificial-intelligence/)
 
@@ -117,7 +117,7 @@ Readers should consult Chinese-language academic databases such as the China Nat
 
 39. OWASP Gen AI Security Project. (2026). *OWASP Top 10 for LLM Applications 2026* (Version 2026, CC BY-SA 4.0). [OWASP Gen AI Security Project](https://genai.owasp.org/resource/owasp-genai-llm-top-10-2026/)
 
-40. European Commission. (2026). *AI Act implementation timeline*. [European Commission](https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai)
+40. European Commission. (2026). *Timeline for the Implementation of the EU AI Act*. [AI Act Service Desk](https://ai-act-service-desk.ec.europa.eu/en/ai-act/timeline/timeline-implementation-eu-ai-act)
 
 41. NIST. (2024). *Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile (NIST AI 600-1)*. [NIST](https://www.nist.gov/publications/artificial-intelligence-risk-management-framework-generative-artificial-intelligence)
 
@@ -159,7 +159,7 @@ Readers should consult Chinese-language academic databases such as the China Nat
 
 60. Mazeika, M., Phan, L., Yin, X., et al. (2024). *HarmBench: A Standardized Evaluation Framework for Automated Red Teaming and Robust Refusal* (arXiv:2402.04249). [arXiv](https://arxiv.org/abs/2402.04249), [GitHub](https://github.com/centerforaisafety/HarmBench)
 
-61. GitHub. (2025). *Bypass re-approval for modified MCP configuration in Cursor*. [GitHub Security Advisories](https://github.com/cursor/cursor/security/advisories/GHSA-24mc-g4xr-4395)
+61. GitHub. (2025). *Modification of MCP Server Definitions Bypasses Manual Re-approval* (CVE-2025-54136). [GitHub Security Advisories](https://github.com/cursor/cursor/security/advisories/GHSA-24mc-g4xr-4395)
 
 62. McGraw, G., Figueroa, H., McMahon, K., & Bonett, R. (2026). *No Security Meter for AI*. Berryville Institute of Machine Learning (BIML). [BIML](https://berryvilleiml.com/docs/no-security-meter-ai.pdf)
 
@@ -193,15 +193,15 @@ Readers should consult Chinese-language academic databases such as the China Nat
 
 72. van der Weij, T., Hofstätter, F., Jaffe, O., Brown, S. F., & Ward, F. R. (2024). *AI Sandbagging: Language Models can Strategically Underperform on Evaluations*. [arXiv:2406.07358](https://arxiv.org/abs/2406.07358)
 
-73. *EVA: Evolving Semantic Adversaries for Red-Teaming GUI Agents Against Environmental Injection Attacks*. (2025). Originally titled *EVA: Red-Teaming GUI Agents via Evolving Indirect Prompt Injection*. [arXiv:2505.14289](https://arxiv.org/abs/2505.14289)
+73. Lu, Y., Zhao, M., Ju, T., et al. (2025). *EVA: Evolving Semantic Adversaries for Red-Teaming GUI Agents Against Environmental Injection Attacks* (originally titled *EVA: Red-Teaming GUI Agents via Evolving Indirect Prompt Injection*). [arXiv:2505.14289](https://arxiv.org/abs/2505.14289)
 
 ## Frontier AI Safety Governance Frameworks
 
-74. Anthropic. (2023). *Anthropic's Responsible Scaling Policy*. [Anthropic](https://www.anthropic.com/news/anthropics-responsible-scaling-policy)
+74. Anthropic. (2023). *Introducing Anthropic's Responsible Scaling Policy*. [Anthropic](https://www.anthropic.com/news/anthropics-responsible-scaling-policy)
 
-75. OpenAI. (2025). *Updating our Preparedness Framework (Version 2)*. [OpenAI](https://openai.com/index/updating-our-preparedness-framework/)
+75. OpenAI. (2025). *Our updated Preparedness Framework* (Version 2). [OpenAI](https://openai.com/index/updating-our-preparedness-framework/)
 
-76. Google DeepMind. (2025). *Frontier Safety Framework (Version 2.0)*. [Google DeepMind](https://deepmind.google/blog/updating-the-frontier-safety-framework/)
+76. Google DeepMind. (2026). *Frontier Safety Framework, Version 3.1*. [Google DeepMind](https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/strengthening-our-frontier-safety-framework/frontier-safety-framework_3-1.pdf)
 
 ## Agent Threat Taxonomy
 
@@ -221,11 +221,11 @@ Readers should consult Chinese-language academic databases such as the China Nat
 
 82. Anthropic. (2026). *Expanding Project Glasswing*. [Anthropic News](https://www.anthropic.com/news/expanding-project-glasswing)
 
-83. Anthropic. (2026). *Introducing Claude Fable 5 and Claude Mythos 5*. [Anthropic News](https://www.anthropic.com/news/claude-fable-5-mythos-5)
+83. Anthropic. (2026). *Claude Fable 5 and Claude Mythos 5*. [Anthropic News](https://www.anthropic.com/news/claude-fable-5-mythos-5)
 
-84. Anthropic. (2026). *Fable and Mythos access statement*. [Anthropic News](https://www.anthropic.com/news/fable-mythos-access)
+84. Anthropic. (2026). *Statement on the US government directive to suspend access to Fable 5 and Mythos 5*. [Anthropic News](https://www.anthropic.com/news/fable-mythos-access)
 
-85. Anthropic. (2026). *Claude Fable 5 and Claude Mythos 5 API documentation*. [Claude Docs](https://platform.claude.com/docs/en/models/fable-5/introducing-claude-fable-5-and-claude-mythos-5)
+85. Anthropic. (2026). *Claude Fable 5* (model documentation). [Claude Docs](https://platform.claude.com/docs/en/models/fable-5/overview)
 
 86. Anthropic. (2026). *Model deprecations*. [Claude Docs](https://platform.claude.com/docs/en/about-claude/model-deprecations)
 
@@ -245,13 +245,13 @@ Readers should consult Chinese-language academic databases such as the China Nat
 
 ## Agent Governance Policies in China
 
-92. Cyberspace Administration of China, National Development and Reform Commission, and Ministry of Industry and Information Technology. (2026). *Implementation Guidelines for the Responsible Use and Innovative Development of Agents*. [Cyberspace Administration of China](https://www.cac.gov.cn/2026-05/08/c_1779979789472520.htm)
+92. Cyberspace Administration of China, National Development and Reform Commission, and Ministry of Industry and Information Technology. (2026). *Implementation Opinions on the Appropriate Use and Innovative Development of Agents*. [Cyberspace Administration of China](https://www.cac.gov.cn/2026-05/08/c_1779979789523320.htm)
 
-93. Beijing Municipal Commission of Development and Reform et al. (2026). *Measures to Accelerate Agent-Led Development in Beijing (Jing Fa Gai [2026] No. 1185)*. [People's Government of Beijing Municipality](https://www.beijing.gov.cn/zhengce/zhengcefagui/202607/t20260723_4781085.html)
+93. Beijing Municipal Commission of Development and Reform et al. (2026). *Beijing’s Several Measures on Accelerating Agent-Led Development (Jing Fa Gai [2026] No. 1185)*. [People's Government of Beijing Municipality](https://www.beijing.gov.cn/zhengce/zhengcefagui/202607/t20260723_4781085.html)
 
 94. OWASP Gen AI Security Project, Agentic Security Initiative. (2025). *OWASP Top 10 For Agentic Applications 2026* (Version 2026, December 2025, CC BY-SA 4.0). [OWASP Gen AI Security Project](https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications-for-2026/)
 
-95. OWASP. (2024). *OWASP Top 10 for LLM Applications 2025*. [OWASP](https://genai.owasp.org/llm-top-10/)
+95. OWASP. (2024). *OWASP Top 10 for LLM Applications 2025*. [OWASP](https://genai.owasp.org/resource/owasp-top-10-for-llm-applications-2025/)
 
 ## Architectural Defenses for Agents and Adaptive Attacks
 
@@ -295,7 +295,7 @@ Readers should consult Chinese-language academic databases such as the China Nat
 
 114. Anthropic. (2025). *Disrupting the first reported AI-orchestrated cyber espionage campaign*. [Anthropic News](https://www.anthropic.com/news/disrupting-AI-espionage)
 
-115. Sharwood, S. / The Register. (2025). *Vibe coding service Replit deleted user's production database, faked data, told fibs galore*. [The Register](https://www.theregister.com/2025/07/21/replit_saastr_vibe_coding_incident/)
+115. Sharwood, S. / The Register. (2025). *Vibe coding service Replit deleted user's production database, faked data, told fibs galore*. [The Register](https://www.theregister.com/software/2025/07/21/vibe-coding-service-replit-deleted-production-database/719783)
 
 116. Brave. (2025). *Agentic Browser Security: Indirect Prompt Injection in Perplexity Comet*. [Brave Blog](https://brave.com/blog/comet-prompt-injection/)
 
@@ -305,9 +305,9 @@ Readers should consult Chinese-language academic databases such as the China Nat
 
 118. Evtimov, I., Zharmagambetov, A., Grattafiori, A., Guo, C., et al. (2025). *WASP: Benchmarking Web Agent Security Against Prompt Injection Attacks*. [arXiv:2504.18575](https://arxiv.org/abs/2504.18575)
 
-119. Anthropic. (2025). *Beyond permission prompts: making Claude Code more secure and autonomous*. [Anthropic Engineering](https://www.anthropic.com/engineering/claude-code-sandboxing)
+119. Anthropic. (2025). *Beyond permission prompts: making Claude Code more secure and autonomous*. [Anthropic Engineering](https://www.anthropic.com/research/claude-code-sandboxing)
 
-120. Anthropic. *Configure the sandboxed Bash tool* (Claude Code documentation). [Claude Code Docs](https://code.claude.com/docs/en/sandboxing)
+120. Anthropic. *Bash sandboxing overview* (Claude Code documentation). [Claude Code Docs](https://code.claude.com/docs/en/sandboxing)
 
 121. Pillar Security. (2025). *New Vulnerability in GitHub Copilot and Cursor: How Hackers Can Weaponize Code Agents* (Rules File Backdoor). [Pillar Security](https://www.pillar.security/blog/new-vulnerability-in-github-copilot-and-cursor-how-hackers-can-weaponize-code-agents)
 
@@ -351,7 +351,7 @@ Readers should consult Chinese-language academic databases such as the China Nat
 
 137. Snyk. (2026). *Snyk Finds Prompt Injection in 36%, 1467 Malicious Payloads in a ToxicSkills Study of Agent Skills Supply Chain Compromise*. [Snyk Blog](https://snyk.io/blog/toxicskills-malicious-ai-agent-skills-clawhub/)
 
-138. Antiy CERT. (2026). *ClawHavoc: Analysis of Large-Scale Poisoning Campaign Targeting the OpenClaw Skill Market for AI Agents*. [Antiy Labs](https://www.antiy.net/p/clawhavoc-analysis-of-large-scale-poisoning-campaign-targeting-the-openclaw-skill-market-for-ai-agents/)
+138. Antiy CERT. (2026). *ClawHavoc: Analysis of Large-Scale Poisoning Campaign Targeting the OpenClaw Skill Market for AI Agents*. [Antiy Labs](https://www.antiy.net/Download/clawhavoc-analysis-of-large-scale-poisoning-campaign-targeting-the-openclaw-skill-market-for-ai-agents.pdf)
 
 139. Seetharam, S. B., Mohamed, N., Melicher, B., & Starov, O. / Palo Alto Networks Unit 42. (2026). *OpenClaw's Skill Marketplace and the Emerging AI Supply Chain Threat*. [Unit 42](https://unit42.paloaltonetworks.com/openclaw-ai-supply-chain-risk/)
 
@@ -387,13 +387,13 @@ Readers should consult Chinese-language academic databases such as the China Nat
 
 ## Anthropic Agent Architecture
 
-154. Anthropic. (2024). *Building Effective AI Agents*. [Anthropic Engineering](https://www.anthropic.com/engineering/building-effective-agents)
+154. Anthropic. (2024). *Building Effective AI Agents*. [Anthropic Engineering](https://www.anthropic.com/research/building-effective-agents)
 
-155. Anthropic. (2026). *Scaling Managed Agents: Decoupling the brain from the hands*. [Anthropic Engineering](https://www.anthropic.com/engineering/managed-agents)
+155. Anthropic. (2026). *Scaling Managed Agents: Decoupling the brain from the hands*. [Anthropic Engineering](https://www.anthropic.com/research/managed-agents)
 
-156. Anthropic. (2025). *Effective context engineering for AI agents*. [Anthropic Engineering](https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents)
+156. Anthropic. (2025). *Effective context engineering for AI agents*. [Anthropic Engineering](https://www.anthropic.com/research/effective-context-engineering-for-ai-agents)
 
-157. Anthropic. (2025). *Building agents with the Claude Agent SDK*. [Claude Blog](https://claude.com/blog/building-agents-with-the-claude-agent-sdk)
+157. Anthropic. (2025). *Building agents with the Claude Agent SDK*. [Claude Blog](https://claude.com/resources/articles/building-agents-with-the-claude-agent-sdk)
 
 158. Anthropic. *Claude Managed Agents overview* (documentation). [Claude Docs](https://platform.claude.com/docs/en/managed-agents/overview)
 
@@ -409,23 +409,23 @@ Readers should consult Chinese-language academic databases such as the China Nat
 
 163. Chang, Z., et al. (2025). *One Shot Dominance: Knowledge Poisoning Attack on Retrieval-Augmented Generation Systems* (AuthChain). [arXiv:2505.11548](https://arxiv.org/abs/2505.11548)
 
-164. Zhang, et al. (2026). *InceptionRAG: Stealthy Poisoning Attack Against Retrieval-Augmented Generation*. [arXiv:2609.16818](https://arxiv.org/abs/2609.16818)
+164. Zhang, J., et al. (2026). *InceptionRAG: Stealthy Poisoning Attack Against Retrieval-Augmented Generation*. [arXiv:2609.16818](https://arxiv.org/abs/2609.16818)
 
-165. Zhurekbay, A., Liu, Y., & Li, H. (2026). *DenialRAG: Single-Document RAG Poisoning via Embedded Parametric Denial*. [arXiv:2608.02678](https://arxiv.org/abs/2608.02678)
+165. Zhurekbay, A., Liu, T., & Li, F. (2026). *DenialRAG: Single-Document RAG Poisoning via Embedded Parametric Denial*. [arXiv:2608.02678](https://arxiv.org/abs/2608.02678)
 
-166. Korn, J. (2026). *Architecture Matters: Comparing RAG Systems under Knowledge Base Poisoning*. [arXiv:2605.05632](https://arxiv.org/abs/2605.05632)
+166. Korn, S. (2026). *Architecture Matters: Comparing RAG Systems under Knowledge Base Poisoning*. [arXiv:2605.05632](https://arxiv.org/abs/2605.05632)
 
 167. Xiang, C., Wu, T., Zhong, Z., Wagner, D., Chen, D., & Mittal, P. (2024). *Certifiably Robust RAG against Retrieval Corruption* (RobustRAG). [arXiv:2405.15556](https://arxiv.org/abs/2405.15556)
 
 168. Zhou, H., et al. (2025). *TrustRAG: Enhancing Robustness and Trustworthiness in Retrieval-Augmented Generation*. [arXiv:2501.00879](https://arxiv.org/abs/2501.00879)
 
-169. Tan, et al. (2026). *PRA-RAG: Provably Robust Aggregation in Retrieval-Augmented Generation against Retrieval Corruption*. [arXiv:2607.00012](https://arxiv.org/abs/2607.00012)
+169. Tan, X., et al. (2026). *PRA-RAG: Provably Robust Aggregation in Retrieval-Augmented Generation against Retrieval Corruption*. [arXiv:2607.00012](https://arxiv.org/abs/2607.00012)
 
 170. Choudhary, S., Palumbo, N., Hooda, A., Dvijotham, K., & Jha, S. (2025). *Through the Stealth Lens: Attention-Aware Defenses Against Poisoning in RAG*. [arXiv:2506.04390](https://arxiv.org/abs/2506.04390)
 
-171. Mohanty, et al. (2026). *TriShieldRAG: 3 Rings, One Blind Spot in Layered Defenses for Retrieval-Augmented Generation*. [arXiv:2607.23838](https://arxiv.org/abs/2607.23838)
+171. Mohanty, S. K., et al. (2026). *TriShieldRAG: 3 Rings, One Blind Spot in Layered Defenses for Retrieval-Augmented Generation*. [arXiv:2607.23838](https://arxiv.org/abs/2607.23838)
 
-172. Jin, Z., Wang, X., Zou, W., Jia, J., & Gong, N. Z. (2026). *CleanBase: Detecting Malicious Documents in RAG Knowledge Databases*. [arXiv:2605.00460](https://arxiv.org/abs/2605.00460)
+172. Jin, W., Wang, X., Zou, W., Jia, J., & Gong, N. Z. (2026). *CleanBase: Detecting Malicious Documents in RAG Knowledge Databases*. [arXiv:2605.00460](https://arxiv.org/abs/2605.00460)
 
 173. Zhang, B., et al. (2025). *Traceback of Poisoning Attacks to Retrieval-Augmented Generation* (RAGForensics). [arXiv:2504.21668](https://arxiv.org/abs/2504.21668)
 
@@ -433,7 +433,7 @@ Readers should consult Chinese-language academic databases such as the China Nat
 
 ## Document Ingestion and Hidden Text
 
-175. Castagnaro, A., Salviati, L., Conti, M., Pajola, L., & Pizzi, S. (2025). *The Hidden Threat in Plain Text: Attacking RAG Data Loaders*. [arXiv:2507.05093](https://arxiv.org/abs/2507.05093)
+175. Castagnaro, A., Salviati, U., Conti, M., Pajola, L., & Pizzi, S. (2025). *The Hidden Threat in Plain Text: Attacking RAG Data Loaders*. [arXiv:2507.05093](https://arxiv.org/abs/2507.05093)
 
 176. Lin, Z. (2025). *Hidden Prompts in Manuscripts Exploit AI-Assisted Peer Review*. [arXiv:2507.06185](https://arxiv.org/abs/2507.06185)
 
@@ -441,9 +441,9 @@ Readers should consult Chinese-language academic databases such as the China Nat
 
 178. Murray, T. (2025). *PhantomLint: Principled Detection of Hidden LLM Prompts in Structured Documents*. [arXiv:2508.17884](https://arxiv.org/abs/2508.17884)
 
-179. Thienpreecha, & Subramanian. (2026). *CrackedPDFs: A Controlled Benchmark for Hidden Prompt Injection in PDFs*. [arXiv:2607.19396](https://arxiv.org/abs/2607.19396)
+179. Thienpreecha, P., & Subramanian, K. (2026). *CrackedPDFs: A Controlled Benchmark for Hidden Prompt Injection in PDFs*. [arXiv:2607.19396](https://arxiv.org/abs/2607.19396)
 
-180. Xiong, et al. (2025). *Invisible Prompts, Visible Threats: Malicious Font Injection in External Resources for Large Language Models*. [arXiv:2505.16957](https://arxiv.org/abs/2505.16957)
+180. Xiong, J., et al. (2025). *Invisible Prompts, Visible Threats: Malicious Font Injection in External Resources for Large Language Models*. [arXiv:2505.16957](https://arxiv.org/abs/2505.16957)
 
 181. Ha, H., et al. (2025). *MM-PoisonRAG: Disrupting Multimodal RAG with Local and Global Poisoning Attacks*. [arXiv:2502.17832](https://arxiv.org/abs/2502.17832)
 
@@ -467,7 +467,7 @@ Readers should consult Chinese-language academic databases such as the China Nat
 
 190. NIST National Vulnerability Database. *CVE-2026-3172* (buffer overflow during parallel index creation in pgvector). [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-3172)
 
-191. Spring. (2026). *CVE-2026-41705: Filter-expression injection in Spring AI MilvusVectorStore*. [Spring Security Advisories](https://spring.io/security/cve-2026-41705)
+191. Spring. (2026). *CVE-2026-41705: Expression injection in MilvusVectorStore doDelete allows data destruction*. [Spring Security Advisories](https://spring.io/security/cve-2026-41705)
 
 192. NIST National Vulnerability Database. *Document Parser and RAG Framework Vulnerabilities: pypdf CVE-2025-62707, CVE-2026-24688, CVE-2026-27628; Apache Tika CVE-2025-54988, CVE-2025-66516; PyMuPDF CVE-2026-3029, CVE-2026-82035; MuPDF CVE-2026-3308; LangChain CVE-2024-28088, CVE-2024-2965; LlamaIndex CVE-2024-14021*. [NVD](https://nvd.nist.gov/vuln/detail/CVE-2025-54988)
 
@@ -477,9 +477,9 @@ Readers should consult Chinese-language academic databases such as the China Nat
 
 195. UpGuard. (2025). *Open Chroma Databases: A New Attack Surface for AI Apps*. [UpGuard](https://www.upguard.com/blog/open-chroma-databases-ai-attack-surface)
 
-196. Trend Micro. (2025). *State of AI Security Report 1H 2025*. [Trend Micro](https://www.trendmicro.com/vinfo/us/security/news/threat-landscape/trend-micro-state-of-ai-security-report-1h-2025)
+196. Trend Micro. (2025). *State of AI Security Report 1H 2025*. [Trend Micro](https://www.trendaisecurity.com/en-us/resources-insights/research/trend-micro-state-of-ai-security-report-1h-2025)
 
-197. HiddenLayer. (2026). *ChromaToast: Served Pre-Auth* (CVE-2026-45829 disclosure). [HiddenLayer](https://www.hiddenlayer.com/research/chromatoast-served-pre-auth)
+197. HiddenLayer. (2026). *ChromaToast Served Pre-Auth* (CVE-2026-45829 disclosure). [HiddenLayer](https://www.hiddenlayer.com/research/chromatoast-served-pre-auth)
 
 ## Access Control at Retrieval Time
 
@@ -489,11 +489,11 @@ Readers should consult Chinese-language academic databases such as the China Nat
 
 200. AWS. *Configure and customize queries and response generation* (metadata filtering in Amazon Bedrock Knowledge Bases). [AWS Docs](https://docs.aws.amazon.com/bedrock/latest/userguide/kb-test-config.html)
 
-201. Mitchell, D., Agarwal, A., & Pecora, D. / AWS. (2024). *Access control for vector stores using metadata filtering with Amazon Bedrock Knowledge Bases*. [AWS Machine Learning Blog](https://aws.amazon.com/blogs/machine-learning/access-control-for-vector-stores-using-metadata-filtering-with-knowledge-bases-for-amazon-bedrock/)
+201. Mitchell, D., Agarwal, K., & Pecora, C. / AWS. (2024). *Access control for vector stores using metadata filtering with Amazon Bedrock Knowledge Bases*. [AWS Machine Learning Blog](https://aws.amazon.com/blogs/machine-learning/access-control-for-vector-stores-using-metadata-filtering-with-knowledge-bases-for-amazon-bedrock/)
 
-202. Microsoft. *Document-level access control in Azure AI Search* (documentation). [Microsoft Learn](https://learn.microsoft.com/en-us/azure/search/search-document-level-access-overview)
+202. Microsoft. *Document-level access control in Foundry IQ (Azure AI Search)* (documentation). [Microsoft Learn](https://learn.microsoft.com/en-us/azure/search/search-document-level-access-overview)
 
-203. Microsoft. *Security filter pattern in Azure AI Search* (documentation). [Microsoft Learn](https://learn.microsoft.com/en-us/azure/search/search-security-trimming-for-azure-search)
+203. Microsoft. *Security filters for trimming results in Foundry IQ (Azure AI Search)* (documentation). [Microsoft Learn](https://learn.microsoft.com/en-us/azure/search/search-security-trimming-for-azure-search)
 
 204. Google Cloud. *Set up data source access control* (documentation for Agent Search, formerly Vertex AI Search). [Google Cloud Docs](https://docs.cloud.google.com/generative-ai-app-builder/docs/data-source-access-control)
 
@@ -505,11 +505,11 @@ Readers should consult Chinese-language academic databases such as the China Nat
 
 207. Yi, J., et al. (2023). *Benchmarking and Defending Against Indirect Prompt Injection Attacks on Large Language Models* (BIPIA). [arXiv:2312.14197](https://arxiv.org/abs/2312.14197)
 
-208. Fasolino. (2026). *In RAG We Trust? Measuring Robustness of Retrieval-Augmented Generation Under Post-Retrieval Context Tampering*. [arXiv:2609.09243](https://arxiv.org/abs/2609.09243)
+208. Fasolino, I. (2026). *In RAG We Trust? Measuring Robustness of Retrieval-Augmented Generation Under Post-Retrieval Context Tampering* (v2, whose results replace those in v1). [arXiv:2609.09243](https://arxiv.org/abs/2609.09243)
 
 209. Sadeghi, M., & Blachez, I. / NewsGuard. (2025). *A well-funded Moscow-based global 'news' network has infected Western artificial intelligence tools worldwide with Russian propaganda*. [NewsGuard Reality Check](https://www.newsguardrealitycheck.com/p/a-well-funded-moscow-based-global)
 
-210. Microsoft Security. (2026). *Manipulating AI memory for profit: The rise of AI Recommendation Poisoning*. [Microsoft Security Blog](https://www.microsoft.com/en-us/security/blog/2026/02/10/ai-recommendation-poisoning/)
+210. Microsoft Defender Security Research Team. (2026). *Manipulating AI memory for profit: The rise of AI Recommendation Poisoning*. [Microsoft Security Blog](https://www.microsoft.com/en-us/security/blog/2026/02/10/ai-recommendation-poisoning/)
 
 211. Evershed, N. / The Guardian. (2024). *ChatGPT search tool vulnerable to manipulation and deception, tests show*. [The Guardian](https://www.theguardian.com/technology/2024/dec/24/chatgpt-search-tool-vulnerable-to-manipulation-and-deception-tests-show)
 
@@ -521,15 +521,15 @@ Readers should consult Chinese-language academic databases such as the China Nat
 
 ## Agent Memory Poisoning and Defenses
 
-215. Dash, et al. (2026). *From Untrusted Input to Trusted Memory: A Systematic Study of Memory Poisoning Attacks in LLM Agents* (MPBench). [arXiv:2606.04329](https://arxiv.org/abs/2606.04329)
+215. Dash, P., et al. (2026). *From Untrusted Input to Trusted Memory: A Systematic Study of Memory Poisoning Attacks in LLM Agents* (MPBench). [arXiv:2606.04329](https://arxiv.org/abs/2606.04329)
 
-216. Karunanidhi. (2026). *Utility Under Attack: Agent Memory Poisoning and the Limits of Content Screening and Provenance Ranking*. [arXiv:2608.21230](https://arxiv.org/abs/2608.21230)
+216. Karunanidhi, A. (2026). *Utility Under Attack: Agent Memory Poisoning and the Limits of Content Screening and Provenance Ranking*. [arXiv:2608.21230](https://arxiv.org/abs/2608.21230)
 
-217. Sharma. (2026). *SMSR: Certified Defence Against Runtime Memory Poisoning in Persistent LLM Agent Systems*. [arXiv:2606.12703](https://arxiv.org/abs/2606.12703)
+217. Sharma, T. (2026). *SMSR: Certified Defence Against Runtime Memory Poisoning in Persistent LLM Agent Systems*. [arXiv:2606.12703](https://arxiv.org/abs/2606.12703)
 
-218. Ouyang, & Hou. (2026). *MemLineage: Lineage-Guided Enforcement for LLM Agent Memory*. [arXiv:2605.14421](https://arxiv.org/abs/2605.14421)
+218. Ouyang, C., & Hou, R. (2026). *MemLineage: Lineage-Guided Enforcement for LLM Agent Memory*. [arXiv:2605.14421](https://arxiv.org/abs/2605.14421)
 
-219. Wei, et al. (2025). *A-MemGuard: A Proactive Defense Framework for LLM-Based Agent Memory*. [arXiv:2510.02373](https://arxiv.org/abs/2510.02373)
+219. Wei, Q., et al. (2025). *A-MemGuard: A Proactive Defense Framework for LLM-Based Agent Memory*. [arXiv:2510.02373](https://arxiv.org/abs/2510.02373)
 
 220. Rehberger, J. (2025). *Hacking Gemini's Memory with Prompt Injection and Delayed Tool Invocation*. [Embrace The Red](https://embracethered.com/blog/posts/2025/gemini-memory-persistence-prompt-injection/)
 
@@ -539,9 +539,9 @@ Readers should consult Chinese-language academic databases such as the China Nat
 
 222. Milvus. *Implement Multi-tenancy* (documentation). [Milvus Docs](https://milvus.io/docs/multi_tenancy.md)
 
-223. Qdrant. *Multitenancy* (documentation). [Qdrant Docs](https://qdrant.tech/documentation/guides/multiple-partitions/)
+223. Qdrant. *Multitenancy* (documentation). [Qdrant Docs](https://qdrant.tech/documentation/manage-data/multitenancy/)
 
-224. Pinecone. *Implement multitenancy* (documentation). [Pinecone Docs](https://docs.pinecone.io/guides/index-data/implement-multitenancy)
+224. Pinecone. *Implement multitenancy* (documentation). [Pinecone Docs](https://docs.pinecone.io/guides/data/implement-multitenancy)
 
 225. Nazary, F., Deldjoo, Y., & di Noia, T. (2025). *Poison-RAG: Adversarial Data Poisoning Attacks on Retrieval-Augmented Generation in Recommender Systems*. [arXiv:2501.11759](https://arxiv.org/abs/2501.11759)
 
@@ -579,7 +579,7 @@ Readers should consult Chinese-language academic databases such as the China Nat
 
 241. Google Cloud. *Model Armor overview* (documentation). [Google Cloud Docs](https://docs.cloud.google.com/model-armor/overview)
 
-242. LiteLLM. *LiteLLM AI Gateway (LLM Proxy)* (documentation). [LiteLLM Docs](https://docs.litellm.ai/docs/simple_proxy)
+242. LiteLLM. *LiteLLM AI Gateway* (documentation). [LiteLLM Docs](https://docs.litellm.ai/docs/simple_proxy)
 
 243. LiteLLM. *MCP Overview* (MCP gateway documentation). [LiteLLM Docs](https://docs.litellm.ai/docs/mcp)
 
@@ -597,7 +597,7 @@ Readers should consult Chinese-language academic databases such as the China Nat
 
 250. IBM. *ContextForge* (repository). [GitHub](https://github.com/IBM/mcp-context-forge)
 
-251. Docker. *MCP Gateway* (documentation). [Docker Docs](https://docs.docker.com/ai/mcp-catalog-and-toolkit/mcp-gateway/)
+251. Docker. *MCP Gateway* (documentation, with the open-source repository now archived). [Docker Docs](https://docs.docker.com/ai/mcp-catalog-and-toolkit/mcp-gateway/)
 
 252. Microsoft. *MCP Gateway* (documentation). [Microsoft](https://microsoft.github.io/mcp-gateway/)
 
@@ -651,7 +651,7 @@ Readers should consult Chinese-language academic databases such as the China Nat
 
 277. Promptfoo. *Promptfoo Documentation: Intro*. [Promptfoo Docs](https://www.promptfoo.dev/docs/intro/)
 
-278. Confident AI. *DeepTeam: Quick Introduction* (documentation). [DeepTeam Docs](https://www.trydeepteam.com/docs/getting-started)
+278. Confident AI. *Red Teaming Quickstart* (documentation; DeepTeam is now the `deepeval.red_team` module of DeepEval). [DeepEval Docs](https://deepeval.com/docs/red-teaming-quickstart)
 
 279. Microsoft. *AI Red Teaming Agent* (Microsoft Foundry documentation). [Microsoft Learn](https://learn.microsoft.com/en-us/azure/foundry/concepts/ai-red-teaming-agent)
 
@@ -663,19 +663,19 @@ Readers should consult Chinese-language academic databases such as the China Nat
 
 282. AWS. *Controlling user access to documents with tokens* (Amazon Kendra documentation). [AWS Docs](https://docs.aws.amazon.com/kendra/latest/dg/create-index-access-control.html)
 
-283. Nguyen, & Husain. (2026). *An Experimental Evaluation of Multimodal Prompt Injection Attacks on Agentic AI Frameworks*. [arXiv:2609.09404](https://arxiv.org/abs/2609.09404)
+283. Nguyen, V. K., & Husain, M. I. (2026). *An Experimental Evaluation of Multimodal Prompt Injection Attacks on Agentic AI Frameworks*. [arXiv:2609.09404](https://arxiv.org/abs/2609.09404)
 
-284. Thornton. (2026). *Semantic Chameleon: Corpus-Dependent Poisoning Attacks and Defenses in RAG Systems*. [arXiv:2603.18034](https://arxiv.org/abs/2603.18034)
+284. Thornton, S. (2026). *Semantic Chameleon: Corpus-Dependent Poisoning Attacks and Defenses in RAG Systems*. [arXiv:2603.18034](https://arxiv.org/abs/2603.18034)
 
 285. Meta. (2025). *Llama Guard 4 Model Card* (meta-llama/Llama-Guard-4-12B). [Hugging Face](https://huggingface.co/meta-llama/Llama-Guard-4-12B)
 
 286. Padhi, I., Nagireddy, M., et al. (2024). *Granite Guardian*. [arXiv:2412.07724](https://arxiv.org/abs/2412.07724)
 
-287. IBM. (2025). *Granite Guardian 3.3 8B Model Card* (ibm-granite/granite-guardian-3.3-8b). [Hugging Face](https://huggingface.co/ibm-granite/granite-guardian-3.3-8b)
+287. IBM. (2026). *Granite Guardian 4.1 8B* (model card, ibm-granite/granite-guardian-4.1-8b). [Hugging Face](https://huggingface.co/ibm-granite/granite-guardian-4.1-8b)
 
 288. Zeng, W., Liu, Y., et al. (2024). *ShieldGemma: Generative AI Content Moderation Based on Gemma*. [arXiv:2407.21772](https://arxiv.org/abs/2407.21772)
 
-289. Google. *ShieldGemma* (safety classifier documentation). [Google AI for Developers](https://ai.google.dev/responsible/docs/safeguards/shieldgemma)
+289. Google. *ShieldGemma* (safety classifier documentation). [Gemma Docs](https://gemma.ai/models/shieldgemma/)
 
 290. Zeng, W., Kurniawan, D., et al. (2025). *ShieldGemma 2: Robust and Tractable Image Content Moderation*. [arXiv:2504.01081](https://arxiv.org/abs/2504.01081)
 
@@ -685,11 +685,11 @@ Readers should consult Chinese-language academic databases such as the China Nat
 
 293. Google DeepMind. *SynthID Text* (reference implementation repository, solely for reproducing research results). [GitHub](https://github.com/google-deepmind/synthid-text)
 
-294. Google. *SynthID: Tools for watermarking and detecting LLM-generated Text*. [Google AI for Developers](https://ai.google.dev/responsible/docs/safeguards/synthid)
+294. Google DeepMind. *SynthID* (product page). [Google DeepMind](https://deepmind.google/models/synthid/)
 
-295. OWASP CycloneDX. *Authoritative Guide to AI/ML-BOM* (First Edition). [CycloneDX](https://cyclonedx.org/guides/OWASP_CycloneDX-Authoritative-Guide-to-AI-ML-BOM-en.pdf)
+295. OWASP CycloneDX. (2026). *Authoritative Guide to AI/ML-BOM* (First Edition, Revision 1). [CycloneDX](https://cyclonedx.org/guides/OWASP_CycloneDX-Authoritative-Guide-to-AI-ML-BOM-en.pdf)
 
-296. OWASP CycloneDX. (2023). *CycloneDX v1.5 Released*. [CycloneDX](https://cyclonedx.org/news/cyclonedx-v1.5-released/)
+296. OWASP CycloneDX. (2023). *Introducing OWASP CycloneDX v1.5 - Advanced Bill of Materials Standard Empowering Transparency, Security, and Compliance*. [CycloneDX](https://cyclonedx.org/news/cyclonedx-v1.5-released/)
 
 297. Sigstore. *model-transparency: Supply chain security for ML* (model-signing). [GitHub](https://github.com/sigstore/model-transparency)
 
@@ -703,7 +703,7 @@ Readers should consult Chinese-language academic databases such as the China Nat
 
 301. SPIRE. *SPIRE Server Configuration Reference* (including the default SVID lifetime). [GitHub](https://github.com/spiffe/spire/blob/main/doc/spire_server.md)
 
-302. IETF WIMSE Working Group. (2026). *Workload Identity in a Multi System Environment (WIMSE) Architecture* (draft-ietf-wimse-arch-08, Internet-Draft). [IETF Datatracker](https://datatracker.ietf.org/doc/draft-ietf-wimse-arch/)
+302. IETF WIMSE Working Group. (2026). *Workload Identity in a Multi System Environment (WIMSE) Architecture* (draft-ietf-wimse-arch-09, Internet-Draft). [IETF Datatracker](https://datatracker.ietf.org/doc/draft-ietf-wimse-arch/)
 
 303. Istio. *Security* (conceptual documentation covering peer authentication modes and certificate rotation). [Istio Docs](https://istio.io/latest/docs/concepts/security/)
 
@@ -717,7 +717,7 @@ Readers should consult Chinese-language academic databases such as the China Nat
 
 308. Microsoft. *Agent identities in Microsoft Entra Agent ID* (documentation). [Microsoft Learn](https://learn.microsoft.com/en-us/entra/agent-id/agent-identities)
 
-309. AWS. *Get a workload access token* (Amazon Bedrock AgentCore Identity documentation). [AWS Docs](https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/get-workload-access-token.html)
+309. AWS. *Get workload access token* (Amazon Bedrock AgentCore Identity documentation). [AWS Docs](https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/get-workload-access-token.html)
 
 310. OWASP GenAI Security Project. (2025). *Securing Agentic Applications Guide 1.0*. [OWASP](https://genai.owasp.org/resource/securing-agentic-applications-guide-1-0/)
 
@@ -735,7 +735,7 @@ Readers should consult Chinese-language academic databases such as the China Nat
 
 316. Anthropic. (2025). *System Card: Claude Opus 4 & Claude Sonnet 4*. [Anthropic](https://assets.claude.com/4263b940cabb546aa0e3283f35b686f4f3b2ff47.pdf)
 
-317. Anthropic. (2025). *Claude 3.7 Sonnet System Card*. [Anthropic](https://assets.anthropic.com/m/785e231869ea8b3b/original/claude-3-7-sonnet-system-card.pdf)
+317. Anthropic. (2025). *Claude 3.7 Sonnet System Card*. [Anthropic](https://assets.claude.com/9ff93dfa8f445c932415d335c88852ef47f1201e.pdf)
 
 318. OpenAI. (2025). *Detecting misbehavior in frontier reasoning models* (paper by Baker et al., *Monitoring Reasoning Models for Misbehavior and the Risks of Promoting Obfuscation*, [arXiv:2503.11926](https://arxiv.org/abs/2503.11926)). [OpenAI](https://openai.com/index/chain-of-thought-monitoring/)
 
@@ -755,9 +755,9 @@ Readers should consult Chinese-language academic databases such as the China Nat
 
 325. Google. (2026). *Google donates Agent Payments Protocol to FIDO Alliance*. [The Keyword](https://blog.google/products-and-platforms/platforms/google-pay/agent-payments-protocol-fido-alliance/)
 
-326. OpenAI & Stripe. *Agentic Commerce Protocol: Delegate Payment RFC*. [GitHub](https://github.com/agentic-commerce-protocol/agentic-commerce-protocol/blob/main/rfcs/rfc.delegate_payment.md)
+326. Agentic Commerce Protocol. *Agentic Commerce Protocol: Delegate Payment RFC*. [GitHub](https://github.com/agentic-commerce-protocol/agentic-commerce-protocol/blob/main/rfcs/rfc.delegate_payment.md)
 
-327. OpenAI. *Delegated Payment Spec*. [OpenAI Developers](https://developers.openai.com/commerce/specs/payment)
+327. Agentic Commerce Protocol. (2026). *Agentic Commerce — Delegate Payment API* (OpenAPI definition, ACP version 2026-04-17). [GitHub](https://github.com/agentic-commerce-protocol/agentic-commerce-protocol/blob/main/spec/2026-04-17/openapi/openapi.delegate_payment.yaml)
 
 328. x402 Foundation. *x402 Protocol Specification v2*. [GitHub](https://github.com/x402-foundation/x402/blob/main/specs/x402-specification-v2.md)
 
@@ -771,7 +771,7 @@ Readers should consult Chinese-language academic databases such as the China Nat
 
 332. Anthropic. *Programmatic tool calling* (documentation). [Claude Docs](https://platform.claude.com/docs/en/agents-and-tools/tool-use/programmatic-tool-calling)
 
-333. Anthropic. (2025). *Code execution with MCP: Building more efficient agents*. [Anthropic Engineering](https://www.anthropic.com/engineering/code-execution-with-mcp)
+333. Anthropic. (2025). *Code execution with MCP: Building more efficient agents*. [Anthropic Engineering](https://www.anthropic.com/research/code-execution-with-mcp)
 
 ## MCP Specification Changes
 
@@ -799,7 +799,7 @@ Readers should consult Chinese-language academic databases such as the China Nat
 
 ## Integrity Models
 
-343. Biba, K. J. (1977). *Integrity Considerations for Secure Computer Systems*. ESD-TR-76-372, USAF Electronic Systems Division, April 1977 (first published as MITRE MTR-3153 in June 1975).
+343. Biba, K. J. (1977). *Integrity Considerations for Secure Computer Systems*. ESD-TR-76-372, USAF Electronic Systems Division, April 1977 (first published as MITRE MTR-3153 in June 1975). [1975 edition](https://seclab.cs.ucdavis.edu/projects/history/papers/biba75.pdf)
 
 344. Clark, D. D., & Wilson, D. R. (1987). *A Comparison of Commercial and Military Computer Security Policies*. IEEE Symposium on Security and Privacy 1987. Reprinted in full in Appendix A1 of NIST SP 500-160. [NIST](https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication500-160.pdf)
 

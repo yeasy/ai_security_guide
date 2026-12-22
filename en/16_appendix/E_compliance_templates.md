@@ -55,9 +55,10 @@ System Information
   □ No personal data processed
 
 □ Data sources:
-  □ Entirely user-provided (risk: internal)
-  □ Retrieved from third-party databases (risk: external)
-  □ Mixed sources
+  □ User input
+  □ Internal systems
+  □ Third-party databases or public web pages
+□ Sources outside the organization’s control, to be treated as untrusted content: ___________
 
 □ Scale of data processing:
   □ < 1000 users
@@ -66,13 +67,15 @@ System Information
 
 ### 1.3 Security Threat Assessment
 
-□ Is the system vulnerable to any of the following?
+□ Attack types to assess (record the ID of any existing test evidence):
   □ Prompt injection attacks
   □ Jailbreak attacks
   □ Data poisoning
   □ Model theft
   □ Privacy breaches
   □ Multimodal attacks
+  □ Tool misuse and unauthorized actions (agents)
+  □ Supply chain attacks
 
 □ Potential consequences of a successful attack:
   □ Financial loss (amount: ___________)
@@ -98,11 +101,12 @@ System Information
 □ Legal/compliance reviewer and evidence ID: ___________
 
 **United States**
-□ Is the system deployed in the United States?
-    □ Yes → Check applicable state laws.
-    □ California SB 53 (frontier models), SB 243 (companion chatbots), and the AI Transparency Act (provenance of generated content) (do not treat SB 1047 as an effective requirement)
+□ Does the organization do business, deploy the system, or serve users in the United States?
+  □ Yes → Check requirements by state of business and system use:
+    □ Frontier model developers: California SB 53; New York’s RAISE Act and Illinois SB 315 (both effective 2027-01-01)
+    □ California SB 243 (companion chatbots) and the AI Transparency Act (provenance of generated content)
     □ Texas HB 149
-    □ Colorado SB 26-189 (signed in May 2026, repeals and rewrites SB 24-205; core ADMT disclosure/transparency obligations apply from 2027-01-01; verify scope and enforcement rules)
+    □ Colorado SB 26-189 (notice, explanation, correction, and human review for automated decision-making technology; applies from 2027-01-01)
     □ Other states: ___________
 
 □ Is the system subject to industry-specific regulation?
@@ -112,16 +116,18 @@ System Information
   □ Other: ___________
 
 **China**
-□ Does the system serve users in China or process data from China?
-  □ Yes → Determine which requirements apply based on the type of service, whether it offers generative AI services to the public, and whether it triggers filing or security assessment requirements:
+□ Does the system serve the public in mainland China or process personal information there?
+  □ Yes → Determine which requirements apply based on the type of service, whether it is offered to the public, and whether it triggers filing or security assessment requirements:
     □ Interim Measures for the Management of Generative Artificial Intelligence Services
+    □ Measures for Labeling AI-Generated and Synthetic Content
+    □ Provisions on algorithmic recommendation and deep synthesis
     □ Interim Measures for the Administration of Anthropomorphic AI Interaction Services (when providing sustained emotional interaction)
-    □ Cybersecurity Law
+    □ Cybersecurity Law and the Measures for the Administration of National Cybersecurity Incident Reporting
     □ Data Security Law
     □ Personal Information Protection Law
     □ Related filing, security assessment, and other requirements (depending on how the service is provided)
 
-  □ No → Consider cross-border data transfers when working with Chinese-funded companies.
+  □ No → Still check whether the system receives data transferred out of mainland China.
 
 ### 2.2 Specific Compliance Requirements
 
@@ -191,8 +197,8 @@ For each item, first record the applicable provisions, roles, conditions, and da
   □ Filter content.
 
 □ Model security
-  □ Safety fine-tuning and alignment
-  □ Adversarial training
+  □ Models trained or fine-tuned in-house: safety fine-tuning, adversarial training, and retesting after every fine-tuning run
+  □ Third-party models: review of the vendor’s evaluation materials, data retention terms, and version change notices
   □ Regular security assessments
 
 □ Output security
@@ -242,9 +248,10 @@ For each item, first record the applicable provisions, roles, conditions, and da
 
 ## Part 4: Assessment Findings
 
-### Overall Risk Score
+### Overall Risk Level
 
-____ / 100
+□ High  □ Medium  □ Low
+Basis and evidence ID: ___________
 
 ### Recommended Action Priorities
 
@@ -274,7 +281,7 @@ Legal reviewer: ________________  Date: ____________
 ### 1.1 Lawful Use of Data
 
 □ Does data collection comply with the law?
-  □ All necessary permissions and consents have been obtained.
+  □ A legal basis has been established, and any required permissions or consents have been obtained.
   □ Data collection complies with local laws and regulations (GDPR/CCPA/PIPL, etc.).
   □ Agreements governing the use of third-party data sources have been reviewed.
   □ Use of open-source data complies with license terms.
@@ -298,9 +305,9 @@ Legal reviewer: ________________  Date: ____________
 
 □ Identifying and masking personal data
   □ Personally identifiable information (PII) in the data has been identified.
-  □ Measures to protect sensitive data have been implemented (encryption/deletion/anonymization).
-  □ The effectiveness of these measures has been verified.
-  □ Mapping tables used for masking are secure.
+  □ Deletion, pseudonymization, or anonymization has been applied according to purpose (encryption protects storage and transmission and does not replace these measures).
+  □ The effectiveness of these measures has been verified, including the risk of reidentification.
+  □ Pseudonymization mapping tables are stored separately with restricted access.
 
 □ Sensitive data categories
   □ Data categories subject to special protections have been identified (race, religion, health, etc.).
@@ -370,7 +377,7 @@ Legal reviewer: ________________  Date: ____________
   □ All data processing operations are logged.
   □ Logs cover data access, modification, and deletion.
   □ Log retention periods meet regulatory requirements.
-  □ Logs are tamper-proof.
+  □ Log integrity is protected, and tampering can be detected.
 
 □ Regular audits
   □ Data governance audits follow the organization’s schedule.
@@ -445,7 +452,7 @@ The incident response template first defines incidents by severity. It then divi
 □ Notify the incident response team.
 □ Collect initial evidence.
 □ Notify relevant departments.
-□ Obtain an initial legal assessment.
+□ Obtain an initial legal assessment and identify the shortest statutory notification deadline.
 
 ### Phase 2: In-Depth Analysis (1-8 Hours)
 
@@ -545,10 +552,16 @@ Follow-up notification (within 1 hour):
 **External notification**
 ```text
 Regulators (as required by applicable laws and regulations):
-□ For data breaches or security incidents that meet statutory thresholds, notify regulators within the statutory deadline.
-  - EU: If the incident qualifies as a personal data breach under Article 33 of the GDPR, the supervisory authority generally must be notified within 72 hours of becoming aware of the breach.
-  - US: Deadlines vary considerably by state and industry-specific law.
-  - China: Determine the notification process based on the incident type, data category, and applicable regulatory requirements.
+□ When statutory thresholds are met, notify regulators within the statutory deadline. (Common deadlines are listed below. Verify conditions and exceptions.)
+  - EU, GDPR Article 33: Notify the supervisory authority of a personal data breach within 72 hours of becoming aware of it,
+    unless it is unlikely to result in a risk to individuals’ rights and freedoms.
+  - EU, AI Act Article 73: Providers report serious incidents involving high-risk AI systems no later than 15 days after becoming aware of them,
+    10 days in the event of a death, and 2 days for a widespread infringement or a serious and irreversible disruption of critical infrastructure.
+  - US: For critical safety incidents involving frontier models, 15 days under California SB 53 and 72 hours in New York and Illinois
+    (from January 1, 2027), or 24 hours in all three where there is an imminent risk of death or serious injury. In California and New York, that
+    24-hour notice goes to a law enforcement or public safety authority. State and industry rules govern data breach notices separately.
+  - China: For cybersecurity incidents rated “relatively major” or above, 1 hour for critical information infrastructure, 2 hours for central Party and state organs,
+    and 4 hours for other network operators, with a summary report within 30 days after handling ends. The Personal Information Protection Law governs notices of personal information leaks separately.
 
 User notification:
 □ Clear, easy-to-understand notice
@@ -559,8 +572,8 @@ User notification:
 
 Media communications:
 □ Prepare a press release.
-□ Communicate openly and honestly.
-□ Emphasize the remedial steps taken.
+□ State only verified facts and note what is still under investigation.
+□ Describe the remedial steps taken.
 ```
 
 ### Phase 5: Post-Incident Review and Improvement (Within 1 Week of the Incident)
@@ -787,8 +800,8 @@ Access and Permission Management
 Logging and Auditing
 □ Logging is complete.
 □ Log retention complies with regulations.
-□ Logs are tamper-proof.
-□ Auditors can trace all operations.
+□ Log integrity is protected, and tampering can be detected.
+□ Auditors can trace key operations.
 
 Incident Response
 □ The incident response plan is up to date.
@@ -828,7 +841,7 @@ Priority 1 - Immediate Remediation (Critical)
 - Direct regulatory violations
 - Active security threats
 - Risk of a large-scale data breach
-Remediation deadline: Within 1 week
+Remediation deadline: Contain immediately and fix within 1 week
 
 Priority 2 - Urgent Remediation (High)
 - Major security vulnerabilities
@@ -847,5 +860,3 @@ Priority 4 - Monitor (Low)
 - Areas for future improvement
 Remediation deadline: As circumstances warrant
 ```
-
-Organizations should tailor audit schedules and checklist items to their systems’ complexity, risk levels, and regulatory requirements. Regular, structured audits are essential to ongoing compliance.

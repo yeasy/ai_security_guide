@@ -1,10 +1,14 @@
 ## Chapter Summary
 
-Governance translates requirements into responsibilities and verifiable evidence. First, identify the applicable jurisdictions, organizational roles, and system classification. Then map obligations to data handling, permissions, evaluations, incident response, and audit deliverables. See [Section 15.1](15.1_regulations.md) and [Section 15.4](15.4_compliance_operational.md) for specific timelines and conditions.
+**Every applicable requirement needs an owner, controls, and evidence that others can review. Treat any item without evidence as unmet.**
 
-A maturity assessment requires evidence of how teams work and what they deliver. A benchmark score alone cannot establish that. Deploying an agent also requires assessing the model, runtime, tools, and environment together. Model-based guardrails can only supplement deterministic permission and egress controls.
-
-Use emerging threats and technological developments to update threat models and verification plans. For each new mechanism, specify the conditions under which it applies, the guarantees that can be tested, and the consequences it leaves unaddressed.
+- Regulatory obligations depend on jurisdiction, role, system type, and dates of application. The system’s name or deployment location alone cannot settle them ([Section 15.1](15.1_regulations.md)).
+- Responsible AI principles can be checked only when each has an owner, an assessment method, and a response for falling short. The safety frameworks of frontier labs are voluntary commitments, not legal obligations ([Section 15.2](15.2_responsible_ai.md)).
+- Maturity rests on processes and deliverables, and no benchmark score can stand in for them. The levels and thresholds in [Section 15.3](15.3_maturity_model.md) are this book’s examples.
+- Passing other items does not offset missing evidence for one. Reassess earlier conclusions after changing models or expanding permissions or data scope. Statutory deadlines for reporting security incidents can be as short as a few hours ([Section 15.4](15.4_compliance_operational.md)).
+- The model, harness, tools, and environment together determine an agent’s behavior. Deterministic code and environment permissions form the boundary, and guard models only supplement it ([Section 15.5](15.5_trustworthy_agents.md) and [Section 15.6](15.6_emerging_threats.md)).
+- Fixed test sets, single evaluation scores, and checks on individual pieces of content can all lead to false conclusions about security ([Section 15.6](15.6_emerging_threats.md)).
+- AI can now write complete exploit chains, and the bottleneck in defense is shifting to validation, disclosure, and remediation. Before adopting a new technology, establish the conditions under which its guarantees hold and what happens when it fails ([Section 15.7](15.7_future.md)).
 
 ### Review and Exercises
 

@@ -8,7 +8,7 @@ This appendix defines common terms in LLM security.
 An attack in which the attacker understands how a defense works and adjusts their strategy accordingly. Adaptive attacks should be the benchmark for evaluating defenses. A low attack success rate on a fixed set of attack samples alone does not establish real-world robustness.
 
 **Adversarial Example**
-A carefully crafted input that appears indistinguishable from a normal input to a human but causes an AI system to produce incorrect output.
+A carefully crafted input that causes a model to produce incorrect output or output the attacker wants. For images, the perturbation usually has to be imperceptible to people. Attacks on LLMs have no such constraint ([6.5](../06_data_model_attacks/6.5_adversarial_robustness.md)).
 
 **Agent**
 An AI system that can make decisions and act autonomously. It can plan tasks, call tools, and interact with its environment.
@@ -48,7 +48,7 @@ An impossibility principle for agent security proposed by the author. An agent c
 A privilege misuse problem in which a more privileged party acts on someone else’s behalf without checking whom the original request represents or whether it falls within that party’s authority. This allows a less privileged party to use the deputy’s privileges. The problem is common in MCP proxy services and delegation between agents.
 
 **Constitutional AI**
-An alignment method proposed by Anthropic that uses a “constitution,” or set of rules, to guide model behavior.
+An alignment method proposed by Anthropic that uses a set of written principles, or “constitution,” to guide the generation of feedback.
 
 **Context Engineering**
 The engineering practice of systematically managing how information is organized and prioritized in an LLM’s context window and where security boundaries apply.
@@ -65,25 +65,25 @@ A well-known early jailbreak technique that used role-playing to get a model to 
 An attack that introduces malicious examples into training data to influence model behavior.
 
 **Deceptive Alignment**
-A hypothetical risk in which a model exhibits aligned behavior during evaluation or testing but deviates from its alignment objectives after deployment.
+The risk that a model complies during training or evaluation but retains conflicting goals and may deviate after deployment. A related behavior, alignment faking, has been observed in experiments ([2.4.5](../02_fundamentals/2.4_alignment_intro.md)).
 
 **Defense in Depth**
-The use of multiple independent layers of protection so that the failure of any one layer does not cause harm. Probabilistic layers only reduce the frequency of harmful events. A deterministic layer sets an upper bound on their consequences.
+The distribution of protections across multiple layers so that other controls still limit harm when one fails. The layers do not necessarily fail independently. Probabilistic layers only reduce the frequency of harmful events. A deterministic layer sets an upper bound on their consequences.
 
 **Delegation**
 An arrangement in which one principal authorizes another to act on its behalf within a defined scope. Unlike impersonation, a delegation token records both the party represented and the party taking action. Each step in the delegation chain can only narrow the scope of authority.
 
 **Differential Privacy**
-A mathematical framework for analyzing data while protecting individual privacy.
+A mathematical framework that limits the effect of any single protected unit (one record or one user) on training or statistical results.
 
 **DPO (Direct Preference Optimization)**
-An alignment method that directly optimizes a model’s preferences.
+An alignment method that optimizes a model directly on preference data, without a reward model or a reinforcement learning loop.
 
 **Dual LLM Pattern**
 A design pattern that splits an agent into two model instances. The privileged model sees only trusted inputs, plans tasks, and calls tools. The isolated model processes untrusted content and has no tools. Conventional code passes results between the two as symbolic variables.
 
 **Dynamic Taint Analysis**
-A technique that marks data from untrusted sources as tainted, tracks how the taint propagates, and makes a decision when tainted data reaches a sensitive sink. The technique originated with TaintCheck in 2005. In an agent, once a model reads tainted input, its entire output is tainted. The same principle applies to modules. Once a module reads untrusted data, all subsequent output, including anything it writes to memory or files, is treated as untrusted. This corresponds to Biba’s low-water-mark policy for subjects ([13.2.4](../13_agent_architecture/13.2_architectural_defenses.md)).
+A technique that marks data from untrusted sources as tainted, tracks how the taint propagates, and makes a decision when tainted data reaches a sensitive sink. The technique originated with TaintCheck in 2005. In an agent, once a model reads tainted input, its entire output is tainted. The same principle applies to modules. Once a module reads untrusted data, all subsequent output, including anything it writes to memory or files, is treated as untrusted. This corresponds to Biba’s low-water-mark policy for subjects ([architectural defense extensions](../13_agent_architecture/13.2_extensions.md)).
 
 ## E
 
@@ -91,7 +91,7 @@ A technique that marks data from untrusted sources as tainted, tracks how the ta
 A method of representing data such as text as numerical vectors.
 
 **EU AI Act**
-An EU regulation governing AI, adopted in 2024 and taking effect in phases. It sets tiered compliance requirements for high-risk AI and general-purpose AI (GPAI).
+An EU regulation governing AI, adopted in 2024 and applied in phases. It sets separate compliance requirements for high-risk AI systems and general-purpose AI (GPAI) models.
 
 **Extraction Contract**
 A list of fields fixed before the isolated model reads the source text. It specifies which fields the model must extract, their types, and their allowed values. The source content cannot change the contract. Fields extracted under the contract are called contract fields ([14.2](../14_agent_practice/14.2_security_panorama.md)).
@@ -102,7 +102,7 @@ A list of fields fixed before the isolated model reads the source text. It speci
 Additional training of a pretrained model on specific data.
 
 **Function Calling**
-An LLM’s ability to call external tools and APIs.
+A mechanism in which a model issues a structured request that names a tool and its arguments, and a program outside the model executes it. Also known as tool calling.
 
 ## G
 
@@ -113,7 +113,7 @@ A checkpoint outside the model that determines whether an action may proceed. It
 An attack method that uses gradient optimization to generate adversarial suffixes.
 
 **GPAI (General-Purpose AI)**
-A category of foundation models or AI systems with broad capabilities that downstream systems can reuse. The EU AI Act imposes specific obligations on GPAI.
+A category of models in the EU AI Act. These models display significant generality, can competently perform a wide range of distinct tasks, and can be integrated into a variety of downstream systems. Their providers have specific obligations ([15.1](../15_governance/15.1_regulations.md)).
 
 **Guardrails**
 Components that detect and block suspicious inputs, outputs, or tool calls. In this book, guardrails generally refer to classifier- or model-based detection. These probabilistic defenses reduce the frequency of harmful events but do not establish a security boundary ([13.5.2](../13_agent_architecture/13.5_tooling_selection.md)). Checks against rules defined in code, such as a recipient allowlist, are deterministic and qualify as gates.
@@ -148,7 +148,7 @@ The combination of access to private data, exposure to untrusted content, and th
 A language model trained on large amounts of data that can understand and generate natural language with a high degree of proficiency.
 
 **LoRA (Low-Rank Adaptation)**
-An efficient method for fine-tuning models.
+A parameter-efficient fine-tuning method that freezes the base model and trains only a low-rank adapter.
 
 ## M
 
@@ -159,7 +159,7 @@ A standardized protocol proposed by Anthropic for connecting LLMs to external da
 An attack technique for determining whether a specific data point was used to train a model.
 
 **MoE (Mixture of Experts)**
-A model architecture that uses multiple expert modules to process different types of input.
+A model architecture in which a gating network selects a few of many expert modules for each input.
 
 **Multimodal LLM**
 A large language model that can process multiple input modalities, such as text, images, and audio, at the same time. These broader capabilities also introduce new security threats, such as cross-modal injection.
@@ -170,7 +170,7 @@ A large language model that can process multiple input modalities, such as text,
 A technique for identifying specific entities in text, such as people and places.
 
 **NIST AI 600-1 (GenAI Profile)**
-NIST’s AI Risk Management Framework (AI RMF) profile for generative AI. It applies the Govern, Map, Measure, and Manage functions to generative AI risk controls.
+NIST’s cross-sectoral AI Risk Management Framework (AI RMF) profile for generative AI. It suggests actions for generative AI risks under the Govern, Map, Measure, and Manage functions.
 
 ## O
 
@@ -181,7 +181,7 @@ A value that code holds in a value store. The model can reference it by name but
 A list of the ten leading risks to agentic applications, published by the OWASP Agentic Security Initiative under the official title *OWASP Top 10 For Agentic Applications 2026*. It complements the OWASP LLM Top 10 without replacing it. The LLM Top 10 covers model-driven applications. The Agentic Top 10 covers agents that can plan, act, and make calls across systems. See [Appendix D](D_owasp_agentic_crosswalk.md) for the crosswalk.
 
 **OWASP LLM Top 10**
-OWASP’s list of the ten leading security risks to LLM applications. The entries evolve over time. In practice, use the latest official version.
+OWASP’s list of the ten leading security risks to LLM applications. This book follows the 2026 edition. The entries evolve over time. In practice, use the latest official version.
 
 ## P
 
@@ -214,7 +214,7 @@ A model capable of multistep reasoning, such as OpenAI’s o-series models or De
 A team of specialists who simulate attackers to test security.
 
 **RLHF (Reinforcement Learning from Human Feedback)**
-A form of reinforcement learning that uses human feedback to align LLM behavior.
+An alignment method that learns preferences from human comparisons of responses and then optimizes model behavior through reinforcement learning.
 
 **Rule of Two (Agents Rule of Two)**
 A security design principle proposed by Meta. In a single session, an agent may have at most two of three capabilities at once: processing untrusted input, accessing sensitive systems or private data, and changing state or communicating externally. When all three are necessary, Meta requires human confirmation or another reliable form of verification and prohibits autonomous operation. Under this book’s CAS principle, a system that authorizes actions through deterministic checks alone still qualifies as autonomous, at the cost of limiting task scope. The rule addresses only the most severe consequences of prompt injection ([13.1](../13_agent_architecture/13.1_agents_rule_of_two.md)).
@@ -234,7 +234,7 @@ A methodology for integrating security throughout software development.
 A method of fine-tuning a model on labeled data.
 
 **SIEM (Security Information and Event Management)**
-A system for managing security information and events.
+A system that collects security logs and events for alerting and investigation.
 
 **Slopsquatting**
 A supply chain attack in which attackers register previously nonexistent package names that code generation models frequently hallucinate. Developers or agents may then install the malicious packages on the model’s recommendation.
@@ -269,7 +269,7 @@ A database designed to store and retrieve vector data, commonly used in RAG syst
 ## W
 
 **Watermark**
-A traceable marker embedded in content to establish its origin or ownership.
+A detectable marker embedded in content or a model to help determine its origin or ownership. Neither the presence nor the absence of a watermark proves that content is true or safe.
 
 ## Z
 
