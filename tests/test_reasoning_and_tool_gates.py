@@ -65,6 +65,16 @@ class ReasoningGateTests(unittest.TestCase):
             with self.assertRaises(ns["StepRejected"]):
                 gate.settle(self.step(ns, output_tokens=601))
 
+    def test_missing_usage_or_reservation_is_rejected(self):
+        for ns in self.each():
+            gate = ns["ReasoningGate"](1000, 600)
+            with self.assertRaises(ns["StepRejected"]):
+                gate.settle(self.step(ns, output_tokens=0))  # nothing reserved
+            gate.reserve()
+            with self.assertRaises(ns["StepRejected"]):
+                gate.settle(self.step(ns, output_tokens=0))
+            self.assertEqual(gate.remaining, 400)
+
     def test_reasoning_is_not_returned(self):
         for ns in self.each():
             gate = ns["ReasoningGate"](1000, 600)

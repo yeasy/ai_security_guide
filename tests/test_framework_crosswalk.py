@@ -82,6 +82,37 @@ EXPECTED_MAPPINGS = {
 }
 
 
+# OWASP Agentic AI - Threats and Mitigations, T1-T17.
+EXPECTED_THREATS = (
+    "Memory Poisoning",
+    "Tool Misuse",
+    "Privilege Compromise",
+    "Resource Overload",
+    "Cascading Hallucination Attacks",
+    "Intent Breaking & Goal Manipulation",
+    "Misaligned & Deceptive Behaviors",
+    "Repudiation & Untraceability",
+    "Identity Spoofing & Impersonation",
+    "Overwhelming Human in the Loop",
+    "Unexpected RCE and Code Attacks",
+    "Agent Communication Poisoning",
+    "Rogue Agents in Multi-Agent Systems",
+    "Human Attacks on Multi-Agent Systems",
+    "Human Manipulation",
+    "Insecure Inter-Agent Protocol Abuse",
+    "Supply Chain Compromise",
+)
+
+
+def editions(chapters):
+    return [prefix + chapter for chapter in chapters for prefix in ("", "en/")]
+
+
+def table_rows(relative):
+    text = (ROOT / relative).read_text(encoding="utf-8")
+    return [line for line in text.splitlines() if line.lstrip().startswith("|")]
+
+
 class FrameworkCrosswalkTests(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
@@ -165,21 +196,40 @@ class FrameworkCrosswalkTests(unittest.TestCase):
 
     def test_chapter_tables_match_registry_identifiers_and_names(self):
         for entry in self.data["entries"]:
-            for relative in entry["chapters"]:
+            for relative in editions(entry["chapters"]):
                 with self.subTest(entry=entry["id"], chapter=relative):
-                    rows = [
-                        line
-                        for line in (ROOT / relative)
-                        .read_text(encoding="utf-8")
-                        .splitlines()
-                        if line.lstrip().startswith("|")
-                    ]
+                    rows = table_rows(relative)
                     self.assertTrue(
                         any(
                             entry["identifier"] in row and entry["name"] in row
                             for row in rows
                         )
                     )
+
+    def test_every_listed_chapter_exists(self):
+        listed = []
+
+        def collect(node):
+            if isinstance(node, dict):
+                listed.extend(node.get("chapters", []))
+                node = node.values()
+            elif not isinstance(node, list):
+                return
+            for child in node:
+                collect(child)
+
+        collect(self.data)
+        self.assertGreater(len(listed), 10)
+        self.assertEqual([page for page in listed if not (ROOT / page).is_file()], [])
+
+    def test_agentic_threat_table_lists_every_official_name(self):
+        for relative in editions(["16_appendix/D_owasp_agentic_crosswalk.md"]):
+            rows = table_rows(relative)
+            for number, name in enumerate(EXPECTED_THREATS, start=1):
+                with self.subTest(chapter=relative, threat=f"T{number}"):
+                    found = [row for row in rows if row.startswith(f"| T{number} ")]
+                    self.assertEqual(len(found), 1)
+                    self.assertIn(name, found[0])
 
     def test_owasp_atlas_crosswalk_relations_are_explicit_and_exact(self):
         actual = {
@@ -190,20 +240,17 @@ class FrameworkCrosswalkTests(unittest.TestCase):
 
         entries = {entry["id"]: entry for entry in self.data["entries"]}
         for mapping in self.data["mappings"]:
-            row_candidates = [
-                line
-                for line in (ROOT / mapping["chapter"])
-                .read_text(encoding="utf-8")
-                .splitlines()
-                if line.lstrip().startswith("|")
-            ]
             identifiers = [entries[mapping["from"]]["identifier"]] + [
                 entries[target]["identifier"] for target in mapping["to"]
             ]
-            self.assertTrue(
-                any(all(identifier in row for identifier in identifiers) for row in row_candidates),
-                mapping["id"],
-            )
+            for relative in editions([mapping["chapter"]]):
+                with self.subTest(mapping=mapping["id"], chapter=relative):
+                    self.assertTrue(
+                        any(
+                            all(identifier in row for identifier in identifiers)
+                            for row in table_rows(relative)
+                        )
+                    )
 
     def test_validator_rejects_duplicate_missing_and_unofficial_entries(self):
         from tools.validate_framework_crosswalk import validate_registry_data

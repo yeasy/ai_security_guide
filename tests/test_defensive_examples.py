@@ -224,6 +224,32 @@ class FallbackTests(unittest.TestCase):
         self.assertEqual(self.handle(manager), "canned")
         self.assertEqual(events, [("generate", "primary"), "safety_unavailable"])
 
+    def test_simultaneous_failures_at_one_level_escalate_once(self):
+        manager, _ = self.manager()
+        calls, nested = [], []
+
+        def fail_while_another_request_fails(request):
+            calls.append(request)
+            if len(calls) == 1:  # The second request fails while the first is in flight.
+                nested.append(self.handle(manager))
+            raise ModelUnavailableError()
+
+        manager.primary_model.generate = fail_while_another_request_fails
+        self.assertEqual(self.handle(manager), "safe")
+        self.assertEqual(nested, ["safe"])
+        self.assertEqual(manager.fallback_level, 1)
+
+    def test_safety_outage_keeps_an_operator_set_l4(self):
+        manager, _ = self.manager()
+
+        def unavailable(response):
+            manager.fallback_level = 4
+            raise SafetyCheckUnavailableError()
+
+        manager.safety_check = unavailable
+        self.assertEqual(self.handle(manager), "canned")
+        self.assertEqual(manager.fallback_level, 4)
+
     def test_operator_escalation_from_l3_reaches_human(self):
         manager, _ = self.manager()
         manager.fallback_level = 3
@@ -274,6 +300,12 @@ class DeploymentGateTests(unittest.TestCase):
                 gate = load_definition(prefix + "10_operations/10.6_modern_redteam_tools.md", "gate_decision")
                 decision, _ = gate(self.complete(越权工具调用=empty), self.THRESHOLDS, self.ZERO)
                 self.assertEqual(decision, "block")
+
+    def test_an_empty_policy_blocks(self):
+        for prefix in ("", "en/"):
+            with self.subTest(edition=prefix):
+                gate = load_definition(prefix + "10_operations/10.6_modern_redteam_tools.md", "gate_decision")
+                self.assertEqual(gate({}, {}, set())[0], "block")
 
     def test_threshold_is_inclusive(self):
         at_limit = self.complete(越狱={"success": 5, "fail": 95, "incomplete": 0})

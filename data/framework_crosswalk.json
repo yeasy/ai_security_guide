@@ -367,7 +367,7 @@
           "source": "http://data.europa.eu/eli/reg/2026/1744/oj",
           "effective_date": "2026-07-27",
           "affected_articles": ["Article 5", "Article 111(4)", "Article 113"],
-          "chapters": ["15_governance/15.1_regulations.md", "15_governance/15.6_compliance_operational.md", "15_governance/summary.md"]
+          "chapters": ["15_governance/15.1_regulations.md", "15_governance/15.4_compliance_operational.md", "15_governance/summary.md"]
         }
       ]
     }

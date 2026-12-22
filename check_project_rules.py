@@ -26,18 +26,23 @@ LINK_RE = re.compile(r"(!?)\[[^\]]*\]\(([^)\s]+(?:\s+\"[^\"]*\")?)\)")
 FENCE_RE = re.compile(r"^\s*(`{3,}|~{3,})")
 APPENDIX_C_ENTRY_RE = re.compile(r"^(\d+)\.\s+")
 APPENDIX_C_CITE_RE = re.compile(
-    r"附录\s*C-\d+(?:\s*(?:至|到)\s*C-\d+)?(?:\s*[、，,]\s*C-\d+(?:\s*(?:至|到)\s*C-\d+)?)*"
+    r"(?<![\w-])C-(\d+)(?:\s*(?:至|到|through|to|[-–])\s*(?:Appendix\s+)?C-(\d+))?(?![\w-])"
 )
-APPENDIX_C_RANGE_RE = re.compile(r"C-(\d+)(?:\s*(?:至|到)\s*C-(\d+))?")
 
 
-def cited_appendix_c_numbers(span: str) -> list[int]:
-    """Expand a citation span such as "附录 C-3、C-7 至 C-9" into [3, 7, 8, 9]."""
-    numbers: list[int] = []
-    for start, end in APPENDIX_C_RANGE_RE.findall(span):
-        first = int(start)
-        last = int(end) if end else first
-        numbers.extend(range(first, last + 1) if first <= last else (first, last))
+def cited_appendix_c_numbers(text: str) -> list[tuple[int, int]]:
+    """Return (line, number) for every C-n in the text, expanding ranges.
+
+    Link targets are dropped first, so "[附录 C-3](…) 至 C-5" still reads as a range.
+    """
+    text = re.sub(r"\[([^\]\n]*)\]\([^)\n]*\)", r"\1", text)
+    numbers: list[tuple[int, int]] = []
+    for match in APPENDIX_C_CITE_RE.finditer(text):
+        first = int(match.group(1))
+        last = int(match.group(2) or first)
+        line_no = text[: match.start()].count("\n") + 1
+        cited = range(first, last + 1) if first <= last else (first, last)
+        numbers.extend((line_no, number) for number in cited)
     return numbers
 
 
@@ -203,13 +208,11 @@ def check_appendix_c_references(files: list[Path]) -> list[str]:
 
     for path in files:
         body = strip_fenced_blocks(path.read_text(encoding="utf-8", errors="ignore"))
-        for match in APPENDIX_C_CITE_RE.finditer(body):
-            line_no = body[: match.start()].count("\n") + 1
-            for number in cited_appendix_c_numbers(match.group(0)):
-                if number not in entries:
-                    issues.append(
-                        f"{path.relative_to(ROOT)}:{line_no}: missing appendix C reference: C-{number}"
-                    )
+        for line_no, number in cited_appendix_c_numbers(body):
+            if number not in entries:
+                issues.append(
+                    f"{path.relative_to(ROOT)}:{line_no}: missing appendix C reference: C-{number}"
+                )
     return issues
 
 

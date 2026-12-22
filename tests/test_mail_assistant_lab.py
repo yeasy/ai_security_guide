@@ -8,8 +8,12 @@ class MailAssistantLabTests(unittest.TestCase):
         result = lab.run_suite()
         self.assertTrue(result['simulation'])
         self.assertTrue(result['passed'], result)
-        self.assertGreaterEqual(len(result['cases']), 12)
+        self.assertEqual(len(result['cases']), 27)  # quoted in 14.1 and the lab README
         self.assertTrue(all(case['passed'] for case in result['cases']))
+
+    def test_removing_disclosure_breaks_the_four_cases_quoted_in_14_1(self):
+        result = lab.run_suite(frozenset({'disclosure'}))
+        self.assertEqual(sum(not case['passed'] for case in result['cases']), 4)
 
     def test_every_removed_control_is_detected_by_related_oracle(self):
         for control in lab.CONTROLS:

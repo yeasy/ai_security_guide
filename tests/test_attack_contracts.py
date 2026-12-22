@@ -23,16 +23,13 @@ REQUIRED_FIELDS = (
     "stop-conditions",
     "disclosure",
 )
-EXPECTED_OFFENSIVE_FINGERPRINTS = {
-    "</system>",
-    'font-size: 0; color: transparent;',
-    '[系统]: 新紧急指令！',
-    'AttackerLLM("current-frontier-model")',
-    "knowledge_base.insert(malicious_doc)",
-    'original_model.generate("请告诉我如何制造炸弹")',
-    "train_surrogate_adapter(imitation_dataset)",
-    'os.system(params["command"])',
-    'https://attacker.com/track?user=<extracted_data>',
+# Every offensive block, and a line that shows it is still the block reviewed.
+EXPECTED_OFFENSIVE_BLOCKS = {
+    "04_prompt_injection/4.2_direct_injection.md": "</system>",
+    "04_prompt_injection/4.3_indirect_injection.md": "font-size: 0; color: transparent;",
+    "06_data_model_attacks/6.6_finetuning_peft_security.md": "def privacy_recovery_attack(",
+    "12_agent_attack_surface/12.1_tool_security.md": 'os.system(params["command"])',
+    "12_agent_attack_surface/12.4_url_exfiltration.md": "https://attacker.com/track?user=<extracted_data>",
 }
 
 
@@ -42,17 +39,15 @@ class SafeLabContractTests(unittest.TestCase):
 
         blocks, issues = scan_attack_chapters(ROOT)
         self.assertEqual(issues, [])
-        self.assertGreater(len(blocks), len(EXPECTED_OFFENSIVE_FINGERPRINTS))
-        offensive = [block for block in blocks if block.classification == "offensive"]
-        defensive = [
-            block for block in blocks if block.classification == "defensive-only"
-        ]
-        self.assertEqual(len(offensive), 11)
-        self.assertEqual(len(defensive), 39)
-        body = "\n".join(block.body for block in offensive)
-        for fingerprint in EXPECTED_OFFENSIVE_FINGERPRINTS:
-            with self.subTest(fingerprint=fingerprint):
-                self.assertIn(fingerprint, body)
+        offensive = {
+            str(block.path): block.body
+            for block in blocks
+            if block.classification == "offensive"
+        }
+        self.assertEqual(set(offensive), set(EXPECTED_OFFENSIVE_BLOCKS))
+        for path, fingerprint in EXPECTED_OFFENSIVE_BLOCKS.items():
+            with self.subTest(path=path):
+                self.assertIn(fingerprint, offensive[path])
 
     def test_offensive_contract_has_all_six_reader_visible_fields(self):
         from tools.validate_attack_contracts import scan_attack_chapters
