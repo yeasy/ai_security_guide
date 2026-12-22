@@ -1,8 +1,11 @@
 ## Chapter Summary
 
-Jailbreak evaluations test whether a model refuses unsafe requests as intended. A result for one input channel does not establish performance on another. Assess text, multimodal combinations, and automated evaluations separately.
+**A jailbreak bypasses a model’s refusal behavior. Detection only lowers the success rate; permissions and review outside the model limit the consequences.**
 
-Combine input processing, model-based detection, access controls, and output review. Track false negatives, false positives, latency, and cost together. Authorized teams can automate recurring evaluations. Reports must state what the evaluator could access, the search budget, and the criteria used to judge outcomes.
+- The attack objective separates jailbreaks from prompt injection. Whether the input arrives directly or indirectly describes only the vector. One attack can combine both.
+- Whether a jailbreak prompt works depends on the model, its version, and the evaluation conditions. Results for one language or modality do not carry over to another.
+- Input filtering, model-side detection, access controls, and output review each have blind spots. Deploy them together, and track false negatives, false positives, latency, and cost together.
+- Authorized teams can use automated attack methods for recurring evaluations. Reports must state the evaluator’s access, the search budget, and the success criteria.
 
 ### Review and Exercises
 

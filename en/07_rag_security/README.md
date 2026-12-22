@@ -1,13 +1,13 @@
 # Chapter 7 RAG and Knowledge Base Security
 
-Retrieval-augmented generation (RAG) retrieves passages from a knowledge base and sends them to a model along with the user’s question. Security depends on who can write to the knowledge base, which passages the user may read, and how the system uses them. Read access to a document grants no authority to execute instructions in it.
+Retrieval-augmented generation (RAG) retrieves passages from a knowledge base and sends them to a model along with the user’s question. The people who write to the knowledge base, the user who asks, and the service that acts are often different parties. Two questions therefore run through this chapter: **Is the current user allowed to read this document? Can the document’s content influence what the model does?** An authorization check can answer the first with certainty. Authorization cannot settle the second. A document the user may read can still be poisoned, and the instructions in it must never gain the authority to act.
 
 ## Learning Objectives
 
 After reading this chapter, you should be able to:
 
 1. Identify the attacks that threaten each stage of a RAG pipeline, from ingestion and storage through authorization, retrieval, and inclusion in the model’s context.
-2. Explain why knowledge base poisoning is a targeted, precise attack that can be optimized and requires little malicious content. Describe the costs of defenses such as isolated aggregation, filtering, offline scanning, and postincident tracing.
+2. Explain why injecting just a few texts per question is enough for poisoning to succeed. Describe the costs of defenses such as isolated aggregation, filtering, offline scanning, and postincident tracing.
 3. Determine whether an ingestion pipeline meets the requirements for handling untrusted input. Does parsing run in a sandbox? Does the pipeline detect hidden text before flattening the document? Does each chunk carry a source label?
 4. Verify that retrieval authorization precedes content delivery. Who generates the filters? Do chunks and caches inherit permissions? Has excessive sharing already been addressed?
 5. Design a RAG security evaluation. Report retrieval success rate, conditional generation success rate, overall attack success rate (ASR), and utility on normal tasks separately. Specify the denominator for each metric.

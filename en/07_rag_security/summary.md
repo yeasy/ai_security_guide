@@ -1,18 +1,22 @@
 ## Chapter Summary
 
-A user’s permission to read a document grants no authority to act on instructions it contains. Derive retrieval filters from the authenticated identity and enforce authorization before delivering content. Even authorized documents can contain poisoned data.
+**“The user may read it” and “the content can be trusted” are separate questions. Authorization before content delivery settles the first. Detection only reduces risk for the second, so the actions that retrieved content can trigger must be limited.**
 
-Evaluate ingestion, storage, retrieval, caching, and generation together. Recheck permissions on cache hits. A model-generated summary inherits the trust limitations of its sources. Report retrieval success, conditional generation success, overall attack success, and benign task utility separately. State the denominator for each metric.
+- A few injected texts per target question are enough for poisoning to succeed, and every existing defense has a clear cost or a limited scope (7.2, 7.3).
+- Vulnerabilities and default settings in parsers and vector databases are part of the attack surface. Isolate these components to the standard required for untrusted input (7.4, 7.5).
+- Authorize before delivering content, derive filters in the application from the authenticated identity, and recheck permissions on cache hits. If source permissions are too broad, a correct filter still returns the wrong result (7.5, 7.6).
+- Retrieved content may carry instructions, or it may simply offer false evidence. The path from the vector database to the model needs the same integrity protection as storage (7.7).
+- Report retrieval success, conditional generation success, overall attack success, and normal task utility separately, and state each denominator (7.8).
 
 ### Pipeline Checklist
 
 | Stage | Key controls |
 |------|--------------|
-| Ingestion | Parse in a sandbox, pin dependency versions, detect hidden text before flattening, label sources, and treat images and metadata as untrusted |
+| Ingestion | Restrict who can write, parse in a sandbox, pin dependency versions, detect hidden text before flattening, label sources, and treat images and metadata as untrusted |
 | Storage | Require vector database authentication, isolate management ports, apply least privilege to snapshots and logs, encrypt data at rest, and use separate indexes or tenant filters |
 | Permissions | Authorize before delivering content, generate filters in the application, synchronize permissions, ensure chunks inherit permissions, and correct oversharing before integration |
 | Retrieval | Weight sources by trustworthiness, use hybrid retrieval and corroboration across sources, set similarity thresholds, and detect anomalies |
-| Generation | Treat retrieval results as untrusted, have a model instance without tools read them, label sources, and validate output |
+| Generation | Treat retrieval results as untrusted, have a model instance without tools read them, and validate output |
 | Verification | Test regularly with benchmarks such as SafeRAG and include adaptive attacks |
 
 ### Review and Exercises

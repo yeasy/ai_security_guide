@@ -1,8 +1,12 @@
 ## Chapter Summary
 
-Prompt injection occurs when a model treats text in task materials as instructions. Model direct user input and external content as separate threats. External content can reach a model through retrieval, tool results, and messages passed between applications.
+**Prompt injection cannot yet be eliminated inside the model, so conclusions about system security must rest on controls that still hold after the model has been deceived.**
 
-System prompts, source labels, and detectors can reduce attack success rates. On their own, they cannot limit the worst-case consequences. When evaluating defenses, assume that an attacker controls the model’s output. Then check whether permissions, execution environment restrictions, and egress controls still hold. Long contexts complicate coverage and increase costs. Low success rates for a handful of static payloads provide insufficient grounds for a security guarantee.
+- **Paths**. Direct injection arrives in user input. Indirect injection arrives in web pages, emails, search results, and other external material, and it can spread further through multistage processing, shared storage, and messages between applications. Model the two paths separately.
+- **Cases**. The consequences depend on the permissions the model held at the time, such as publishing automatically, reading files and credentials, or writing to a shared cache.
+- **Defenses**. System prompt hardening, source marking, detectors, and instruction hierarchy training only lower the success rate. Session isolation, tool parameter validation, least privilege, sandboxes, and human confirmation bound to specific parameters limit the worst case.
+- **Evaluation**. When citing an attack success rate, state whether the attacker knew the defense, how many attempts were allowed, and whether the attacks were static or adaptive. Report utility as well.
+- **Long contexts**. When scanning long text, overlap adjacent segments and record any range left unscanned. Attacks can be missed even when everything has been inspected.
 
 ### Review and Exercises
 

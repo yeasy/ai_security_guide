@@ -1,6 +1,8 @@
 # Chapter 6 Attacks on Data and Models
 
-Training data and model weights are core assets of a large language model (LLM) system. [Chapter 5](../05_jailbreak/README.md) examined jailbreaks at inference time. This chapter covers risks that can persist from training through deployment, including poisoned data, compromised weights and adapters, privacy leaks, and unsafe model files. [Chapter 7](../07_rag_security/README.md) examines poisoning in RAG knowledge bases.
+[Chapter 5](../05_jailbreak/README.md) examined jailbreaks, which use inputs to bypass alignment at inference time. This chapter turns to training data, model weights, fine-tuning, and model files, where problems travel with the model wherever it is distributed. About 250 malicious documents can backdoor a 13B-parameter model, and loading a single malicious model file can execute arbitrary code. [Chapter 7](../07_rag_security/README.md) extends data poisoning to RAG knowledge bases.
+
+One judgment runs through the chapter: **a model that passes routine evaluation has not been proved free of poisoning or backdoors, and a file that passes a scan has not been proved safe to load.** Detection only improves the odds of finding a problem. The dependable controls are verifying sources, restricting writes, isolating loading, and reevaluating after every change.
 
 > **Scope and ethics** — These examples help defenders identify threats and design controls for data review, training, detection, and monitoring. Limit testing to authorized models and datasets. See [Ethical Boundaries and Responsible Disclosure in Chapter 4](../04_prompt_injection/README.md).
 
@@ -8,11 +10,11 @@ Training data and model weights are core assets of a large language model (LLM) 
 
 By the end of this chapter, readers should be able to do the following.
 
-1. Distinguish three types of poisoning: availability attacks, targeted attacks, and backdoor attacks. Explain why the intuition that “larger models and more data require a higher proportion of poisoned samples” does not hold. Describe types of backdoor triggers and approaches to detection.
-2. Describe API query–based model theft and malicious distillation. Explain how fine-tuning, quantization, distillation, and pruning can damage model watermarks.
-3. Distinguish membership inference from training data extraction. Explain the requirements for member and nonmember comparison groups in membership inference evaluations and the scope of differential privacy guarantees.
-4. Compare the GCG and AutoDAN approaches to adversarial attacks. Explain why certified robustness is difficult to achieve in open-ended text generation.
-5. Identify risks introduced by fine-tuning and parameter-efficient fine-tuning (PEFT), including alignment degradation, fine-tuning data poisoning, adapter imitation, and privacy risks. Recognize the risk of code execution when loading model files in formats such as pickle. List the key controls for secure fine-tuning pipelines and safe model loading.
+1. Distinguish availability, targeted, and backdoor poisoning, and explain why more training data does not force an attacker to add proportionally more poisoned examples.
+2. Explain why neither safety fine-tuning nor a clean test set can rule out a backdoor.
+3. Design a credible controlled experiment for membership inference, and state the unit of protection and the scope of a differential privacy guarantee.
+4. Explain why fine-tuning weakens existing safety alignment, and list the evidence required to release a fine-tuned model or adapter.
+5. Judge whether a loading method could execute code, and explain which problem scanners, Safetensors, and model signing each solve.
 
 ## Reading Paths
 
