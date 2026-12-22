@@ -1,16 +1,14 @@
 # Chapter 9 Securing Inputs and Outputs
 
-Validate input format and content before sending data to the model. Review responses, redact sensitive information, and restrict downstream use before releasing them. Enforce retrieval and tool permissions independently to keep unauthorized data out of the model’s context.
+Check the format, length, and content of input before it reaches the model. Before delivering output, review it, mask sensitive information, and restrict how downstream systems use it. Checks at both ends miss some problems and must work together with retrieval authorization and tool permissions. Do not hand unauthorized data to the model and count on output filtering to fix it.
 
 ## Learning Objectives
 
 After reading this chapter, you should be able to:
 
-1. Describe the sequence of input validation steps (format validation, length checks, encoding normalization, and content inspection) and explain why normalization must precede keyword detection.
-2. Distinguish the roles of keyword detection, semantic analysis, and guard models. Explain why each can only reduce attack frequency and cannot replace deterministic controls.
-3. Design an output review process that escalates from lower-cost to higher-cost checks, and identify data exfiltration through rendering channels such as Markdown images and links.
-4. Determine where to protect sensitive information by choosing among input redaction, output filtering, and access control and tenant isolation during retrieval.
-5. Explain the principles and limitations of text watermarking (KGW, SynthID Text), C2PA content provenance, and cascaded classifiers.
+1. Arrange input validation in the right order, and design an output process that reviews content before releasing it, including streamed output and rendering channels.
+2. Decide where to protect sensitive information: input masking, access control during retrieval, or output filtering.
+3. Explain what evidence guard models, cascaded classifiers, text watermarks, and C2PA content provenance can provide, and what they cannot guarantee.
 
 ## Reading Path
 

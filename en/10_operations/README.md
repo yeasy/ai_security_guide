@@ -1,16 +1,16 @@
 # Chapter 10 Security Operations and Monitoring
 
-Security operations teams investigate anomalies, determine when to declare an incident, and verify fixes. Logs must support those decisions, and alerts need clear escalation criteria. Define how the service can operate at reduced capacity during a disruption and how regression tests will detect recurrence.
+Security operations turn an anomaly into an event that can be traced, handled, and verified again. Logs must keep enough evidence to support decisions, and alerts need clear escalation criteria. A failing service needs a way to degrade, and regression tests must check for recurrence after a fix.
+
+Detectors and red teams show only the problems they have found. Quiet alerts and a clean scan do not prove that a system is secure. Attackers can also turn automatic blocking, alert suppression, and service degradation against you, so each needs defined triggers and a defined scope.
 
 ## Learning Objectives
 
 After reading this chapter, you should be able to:
 
-1. Design security alert log fields and use tiered redaction to balance privacy protection with root cause analysis.
-2. Distinguish rule-based, statistical, and machine learning (ML) approaches to anomaly detection, assign alerts priorities from P0 to P3, and explain how noise reduction and baseline calibration control false positives.
-3. Respond to runtime security incidents using a playbook that covers detection and analysis, containment, eradication, recovery, review, and communication. Turn incident payloads into red-team regression cases.
-4. Explain why a red team’s finding of “no vulnerabilities” cannot prove a system is secure, and define a measurement contract and thresholds for attack success rate (ASR) at CI/CD security gates.
-5. Design L1–L4 levels of service degradation and a last-resort fallback. Explain why a single safety refusal should not change the system-wide degradation level.
+1. Design security alert log fields and use tiered redaction to balance privacy with root cause analysis.
+2. Set conditions for alert noise reduction and automatic degradation so that attackers cannot use duplicate alerts, false positives, or a single request to affect the whole system.
+3. Write a measurement contract and thresholds for attack success rate (ASR) at CI/CD security gates, and explain why a red team finding “no vulnerabilities” does not prove that a system is secure.
 
 ## Reading Path
 

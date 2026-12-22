@@ -1,16 +1,15 @@
 # Chapter 8 Security Architecture Design
 
-Security architecture defines how data moves through a system, what each component may do, and which restrictions survive a control failure. The threat model should cover development, data protection, and the supply chain as well as runtime controls.
+Security architecture defines how data moves through a system, what each component may do, and which restrictions survive a control failure. Detection always misses some attacks, and input can mislead a model. Permissions, sandboxes, or approvals outside the model must therefore limit any action with consequences. Development, data protection, and the supply chain need the same thing: boundaries that can be checked.
 
 ## Learning Objectives
 
 After reading this chapter, you should be able to:
 
-1. Explain how independent controls limit the impact of a failure at any one layer. Prioritize defenses for common threats.
-2. Choose a gateway, sandwich, proxy, isolation, zero trust, or multimodel review pattern for the application. Identify when an agent must separate control flow from data flow.
-3. Define permissions for capabilities, tools, and data. Match confirmation requirements to the impact and reversibility of each agent action.
-4. List the security activities required at each stage of the lifecycle, from requirements and design through development, testing, deployment, and operations.
-5. Select a combination of privacy-enhancing technologies based on data sensitivity and establish provenance and integrity checks for models, dependencies, and plugins.
+1. List defenses for common attack categories and tell probabilistic detection from deterministic limits.
+2. Judge when an application needs only input and output checks and when it requires an agent design that separates control flow from data flow.
+3. Decide from reversibility and scope of impact whether an agent action runs automatically, passes a check first, or goes to a human for confirmation.
+4. Explain what differential privacy, confidential computing, signatures, and provenance each do and do not guarantee.
 
 ## Reading Guide
 

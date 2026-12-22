@@ -1,8 +1,12 @@
 ## Chapter Summary
 
-Security operations connect logging, alerting, incident response, and regression testing. Keep enough evidence to trace each decision while limiting access to raw data and how long it is retained. Define baselines, priorities, and owners for alerts.
+**Security operations must make every anomaly traceable, handle it, and turn it into a regression test. Neither quiet alerts nor a clean red team report proves that a system is secure.**
 
-Contain incidents through isolation or rollback, then turn confirmed failures into regression tests. A red team exercise can expose a weakness, but a clean result cannot establish that the system is secure. Define metrics and evaluation criteria before setting release thresholds. Handle individual policy refusals separately from service outages.
+- Logs keep the evidence behind decisions and actions. Raw content is not recorded by default. It is encrypted and stored for a limited time only when enhanced audit mode is triggered.
+- Alert baselines are set by use case and time period. Noise reduction cuts notifications but discards no records, and a person must review a rule before it is downgraded.
+- Incident response preserves evidence during containment, enforces switches where tools execute, and cleans poisoned memory and knowledge bases separately.
+- Red teams judge agents by their tool-call trajectories. A release gate defines its measurement contract before choosing thresholds and does not pass while any result is incomplete.
+- During degradation, a single safety refusal affects only the current request, an unavailable safety checker degrades the whole system, and every model output passes the same safety check.
 
 ### Review and Exercises
 
