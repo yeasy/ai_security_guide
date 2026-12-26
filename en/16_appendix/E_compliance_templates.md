@@ -47,12 +47,14 @@ System Information
 ### 1.2 Data and Privacy Risk Assessment
 
 □ Does the system process any of the following types of data? (Check all that apply.)
+  □ Ordinary personal data (such as names and contact details)
   □ Sensitive personal data (health, race, sexual orientation, etc.)
   □ Financial information
   □ Biometric data
   □ Geolocation data
   □ Children’s data (record age ranges and applicable rules without assuming a universal age threshold)
-  □ No personal data processed
+  □ Other personal data (specify) ___________
+  □ No personal data processed (select alone)
 
 □ Data sources:
   □ User input
@@ -389,6 +391,8 @@ Legal reviewer: ________________  Date: ____________
 
 The incident response template first defines incidents by severity. It then divides the response into five phases: detection and initial response, in-depth analysis, containment and recovery, notification and communication, and post-incident review. It also includes team roles, emergency contacts, and an incident report template.
 
+For external notifications, check the scope and recipients under [GDPR Article 33](https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng), [EU AI Act Article 73](https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-73), and [amended Article 75](https://eur-lex.europa.eu/eli/reg/2026/1744/oj/eng).
+
 ````markdown
 # AI Security Incident Response Plan (Template)
 
@@ -551,12 +555,29 @@ Follow-up notification (within 1 hour):
 
 **External notification**
 ```text
-Regulators (as required by applicable laws and regulations):
+Reporting recipients and deadlines (check each applicable law)
 □ When statutory thresholds are met, notify regulators within the statutory deadline. (Common deadlines are listed below. Verify conditions and exceptions.)
-  - EU, GDPR Article 33: Notify the supervisory authority of a personal data breach within 72 hours of becoming aware of it,
-    unless it is unlikely to result in a risk to individuals’ rights and freedoms.
-  - EU, AI Act Article 73: Providers report serious incidents involving high-risk AI systems no later than 15 days after becoming aware of them,
-    10 days in the event of a death, and 2 days for a widespread infringement or a serious and irreversible disruption of critical infrastructure.
+  - EU GDPR Article 33 (personal data breaches)
+    Awareness time __________  Notification time __________
+    A processor must notify the controller without undue delay after becoming aware.
+    A controller must notify the competent supervisory authority without undue delay
+    and, where feasible, within 72 hours of becoming aware. This duty does not apply
+    if the breach is unlikely to pose a risk to individuals’ rights and freedoms.
+    If more than 72 hours have elapsed, include reasons for the delay __________
+  - EU AI Act Article 73 (serious incidents involving high-risk systems)
+    The provider reports to the market surveillance authorities where the incident
+    occurred, or to the EU AI Office if Article 75(1a) applies.
+    Provider aware at __________  Deployer aware at (if applicable) __________
+    Outer limits run from awareness by the provider or, where applicable, the deployer.
+    Report immediately once the trigger applies, even if time remains.
+    General case — As soon as the provider establishes a causal link or its reasonable
+    likelihood, report immediately. The outer limit is 15 days.
+    Death — Report immediately when the provider or deployer establishes or suspects
+    a causal link. The outer limit is 10 days.
+    Widespread infringement or serious and irreversible disruption to the management
+    or operation of critical infrastructure — Report immediately, within 2 days at most.
+    If necessary, submit a preliminary report and complete it later.
+    Initial report time __________  Follow-up time __________
   - US: For critical safety incidents involving frontier models, 15 days under California SB 53 and 72 hours in New York and Illinois
     (from January 1, 2027). In all three, an imminent risk of death or serious injury requires notice within 24 hours to an appropriate
     authority, such as a law enforcement or public safety agency. State and industry rules govern data breach notices separately.
@@ -644,12 +665,15 @@ External:
 ```text
 Incident ID: SEC-[YYYY]-[NNN] (format: SEC-year-sequence number, e.g., SEC-2026-001)
 Report date: ____________
+Report version __________  Evidence IDs __________
+Owner __________  Reviewer __________
 Severity: □ Critical □ High □ Medium □ Low
 
 Incident summary:
 - Time of occurrence: __________
 - Time of discovery: __________
 - Affected systems: __________
+- Affected versions __________
 - Number of affected users: __________
 - Data types: __________
 
@@ -662,6 +686,8 @@ Root cause:
 Impact assessment:
 - Business impact: __________
 - Regulatory impact: __________
+- Notify □ Yes □ No □ Pending   Decision time __________
+- Decision basis __________  Recipients and deadlines __________
 - User impact: __________
 
 Actions taken:

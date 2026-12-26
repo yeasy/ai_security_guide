@@ -26,11 +26,13 @@ class ReaderNavigationTests(unittest.TestCase):
             "\n## 附录\n\n- [附录入口](appendix/README.md)\n", encoding="utf-8")
         (book / "README.md").write_text(
             "# 首页\n\n[附录导航](SUMMARY.md#附录)\n\n"
-            "[跨页导航](chapter/payment.md#1453-ap2-的安全设计与接入)\n", encoding="utf-8")
+            "[跨页导航](chapter/payment.md#1453-ap2-的安全设计与接入)\n\n"
+            "[另一小节](chapter/payment.md#1454-复核)\n\n"
+            "[整章](chapter/payment.md)\n", encoding="utf-8")
         (book / "chapter/payment.md").write_text(
             "# 支付\n\n[同页导航](#1453-ap2-的安全设计与接入)\n\n"
             "[嵌套附录导航](../SUMMARY.md#附录)\n\n"
-            "## 14.5.3 AP2 的安全设计与接入\n\n正文\n", encoding="utf-8")
+            "## 14.5.3 AP2 的安全设计与接入\n\n正文\n\n## 14.5.4 复核\n", encoding="utf-8")
         (book / "appendix/README.md").write_text("# 附录入口\n", encoding="utf-8")
         output = book / "reader.html"
         subprocess.run([sys.executable, str(ROOT / "tools/build_html_reader.py"),
@@ -56,10 +58,13 @@ class ReaderNavigationTests(unittest.TestCase):
             target = self.target(label)
             self.assertRegex(self.html, rf'<section class="page" id="{target}" data-title="附录入口">')
 
-    def test_cross_file_fragment_keeps_existing_page_navigation(self):
-        target = self.target("跨页导航")
-        self.assertRegex(self.html, rf'<section class="page" id="{target}" data-title="支付">')
-        self.assertIn(f'data-target="{target}"', self.html)
+    def test_cross_file_links_distinguish_two_headings_on_the_same_page(self):
+        page = self.target("整章")
+        self.assertRegex(self.html, rf'<section class="page" id="{page}" data-title="支付">')
+        self.assertIn(f'data-target="{page}"', self.html)
+        for label, anchor in (("跨页导航", "1453-ap2-的安全设计与接入"), ("另一小节", "1454-复核")):
+            self.assertEqual(self.target(label), anchor)
+            self.assertRegex(self.html, rf'<a [^>]*data-page="{page}"[^>]*>{label}</a>')
 
 
 if __name__ == "__main__":
