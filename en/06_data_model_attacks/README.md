@@ -1,6 +1,6 @@
 # Chapter 6 Attacks on Data and Models
 
-[Chapter 5](../05_jailbreak/README.md) examined jailbreaks, which use inputs to bypass alignment at inference time. This chapter turns to training data, model weights, fine-tuning, and model files, where problems travel with the model wherever it is distributed. About 250 malicious documents can backdoor a 13B-parameter model, and loading a single malicious model file can execute arbitrary code. [Chapter 7](../07_rag_security/README.md) extends data poisoning to RAG knowledge bases.
+[Chapter 5](../05_jailbreak/README.md) examined jailbreaks, which use inputs to bypass alignment at inference time. This chapter turns to risks in training data, model weights, fine-tuning, and model files that can spread with the model. In the pretraining experiment described in Section 6.1, 250 malicious documents were enough to make a 13B-parameter model produce gibberish when it encountered a particular phrase. Loading a malicious model file can also cause a program to execute arbitrary code. [Chapter 7](../07_rag_security/README.md) extends data poisoning to RAG knowledge bases.
 
 One judgment runs through the chapter: **a model that passes routine evaluation has not been proved free of poisoning or backdoors, and a file that passes a scan has not been proved safe to load.** Detection only improves the odds of finding a problem. The dependable controls are verifying sources, restricting writes, isolating loading, and reevaluating after every change.
 

@@ -1,6 +1,6 @@
 # Chapter 4 Prompt Injection Attacks and Defenses
 
-The OWASP LLM Top 10 (2026) lists prompt injection as LLM01 (see [Chapter 3](../03_frameworks/README.md)). It arises because models do not distinguish instructions from data. Any text that enters the context, whether it comes from a user, a web page, an email, or a search result, may be followed as an instruction. This cannot yet be eliminated inside the model, so the chapter puts the same question to every defense. If an attacker can already make the model output anything, does the defense still hold?
+The OWASP LLM Top 10 (2026) lists prompt injection as LLM01 (see [Chapter 3](../03_frameworks/README.md)). Models cannot reliably distinguish instructions from data. Any text that enters the context, whether it comes from a user, a web page, an email, or a search result, may be followed as an instruction. This cannot yet be eliminated inside the model, so the chapter puts the same question to every defense. If an attacker can already make the model output anything, does the defense still hold?
 
 [Chapter 5](../05_jailbreak/README.md) covers the related problem of jailbreaking. This chapter concentrates on injection surfaces and context boundaries. Chapter 5 concentrates on how strategies for circumventing safety alignment have evolved.
 

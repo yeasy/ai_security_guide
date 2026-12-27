@@ -53,6 +53,15 @@ def title(name: str) -> str:
 
 
 class BookConsistencyTests(unittest.TestCase):
+    def test_trace_table_identifies_each_span_and_its_parent(self):
+        for edition in EDITIONS:
+            with self.subTest(edition=edition):
+                page = read(edition + "10_operations/10.1_monitoring.md")
+                fields = next(line.split("|")[1] for line in page.splitlines()
+                              if line.startswith("| ") and "`trace_id`" in line)
+                for name in ("trace_id", "span_id", "parent_span_id"):
+                    self.assertIn(f"`{name}`", fields)
+
     def test_contents_match_page_headings(self):
         for edition in EDITIONS:
             entries = re.findall(r"\* \[(.+?)\]\((\S+?\.md)\)", read(edition + "SUMMARY.md"))
