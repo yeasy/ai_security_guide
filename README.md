@@ -6,7 +6,7 @@
 
 [全书目录（GitHub）](https://github.com/yeasy/ai_security_guide/blob/main/SUMMARY.md?plain=0) · [正式 PDF（发布页）](https://github.com/yeasy/ai_security_guide/releases/latest) · [预览版下载](https://github.com/yeasy/ai_security_guide/releases/tag/preview-pdf)
 
-<img src="_images/cover.jpg" width="210" alt="大模型安全权威指南封面">
+<img src="cover.jpg" width="210" alt="大模型安全权威指南封面">
 
 ## 关于本书
 
